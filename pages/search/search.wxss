@@ -1,1 +1,182 @@
-LyogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiAqIOWPkeeOsOmhte+8muaQnOe0oiArIOWOhuWPsiArIOeDreaQnCArIOe7k+aenOWIl+ihqAogKiA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gKi8KCi5zZWFyY2gtYmFyIHsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgcGFkZGluZzogMjRycHg7Cn0KCi5pbnB1dC1ib3ggewogIGZsZXg6IDE7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGhlaWdodDogNzZycHg7CiAgcGFkZGluZzogMCAyMHJweDsKICBib3JkZXItcmFkaXVzOiAzOHJweDsKICBiYWNrZ3JvdW5kOiByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMDYpOwogIGJvcmRlcjogMXJweCBzb2xpZCByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMDgpOwp9Cgouc2VhcmNoLWljb24gewogIHBvc2l0aW9uOiByZWxhdGl2ZTsKICB3aWR0aDogMjJycHg7CiAgaGVpZ2h0OiAyMnJweDsKICBtYXJnaW4tcmlnaHQ6IDE0cnB4OwogIGJvcmRlcjogM3JweCBzb2xpZCAjOEM5M0ExOwogIGJvcmRlci1yYWRpdXM6IDUwJTsKICBmbGV4LXNocmluazogMDsKfQoKLnNlYXJjaC1pY29uOjphZnRlciB7CiAgY29udGVudDogJyc7CiAgcG9zaXRpb246IGFic29sdXRlOwogIHJpZ2h0OiAtOXJweDsKICBib3R0b206IC03cnB4OwogIHdpZHRoOiAxM3JweDsKICBoZWlnaHQ6IDNycHg7CiAgYmFja2dyb3VuZDogIzhDOTNBMTsKICB0cmFuc2Zvcm06IHJvdGF0ZSg0NWRlZyk7Cn0KCi5pbnB1dCB7CiAgZmxleDogMTsKICBoZWlnaHQ6IDc2cnB4OwogIGZvbnQtc2l6ZTogMjZycHg7CiAgY29sb3I6ICNGMkY0Rjg7Cn0KCi5pbnB1dC1wbGFjZWhvbGRlciB7CiAgY29sb3I6ICM2QzcyODA7CiAgZm9udC1zaXplOiAyNnJweDsKfQoKLmNsZWFyLWJ0biB7CiAgcG9zaXRpb246IHJlbGF0aXZlOwogIHdpZHRoOiAzNHJweDsKICBoZWlnaHQ6IDM0cnB4OwogIGJvcmRlci1yYWRpdXM6IDUwJTsKICBiYWNrZ3JvdW5kOiByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMTQpOwogIGZsZXgtc2hyaW5rOiAwOwp9CgouY2xlYXItbGluZSB7CiAgcG9zaXRpb246IGFic29sdXRlOwogIGxlZnQ6IDlycHg7CiAgdG9wOiAxNnJweDsKICB3aWR0aDogMTZycHg7CiAgaGVpZ2h0OiAycnB4OwogIGJhY2tncm91bmQ6ICNDMkM4RDI7CiAgdHJhbnNmb3JtOiByb3RhdGUoNDVkZWcpOwp9CgouY2xlYXItbGluZS0yIHsKICB0cmFuc2Zvcm06IHJvdGF0ZSgtNDVkZWcpOwp9Cgouc2VhcmNoLWJ0biB7CiAgbWFyZ2luLWxlZnQ6IDIwcnB4OwogIGZvbnQtc2l6ZTogMjhycHg7CiAgZm9udC13ZWlnaHQ6IDYwMDsKICBjb2xvcjogI0E5OUJGRjsKfQoKLyogLS0tLS0tLS0tLSDljLrlnZcgLS0tLS0tLS0tLSAqLwouYmxvY2sgewogIHBhZGRpbmc6IDhycHggMjRycHggMjRycHg7Cn0KCi5ibG9jay1oZWFkIHsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBiYXNlbGluZTsKICBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWJldHdlZW47CiAgbWFyZ2luLWJvdHRvbTogMjBycHg7Cn0KCi5ibG9jay10aXRsZSB7CiAgZm9udC1zaXplOiAzMHJweDsKICBmb250LXdlaWdodDogNjAwOwogIGNvbG9yOiAjRjJGNEY4Owp9CgouYmxvY2stYWN0aW9uIHsKICBmb250LXNpemU6IDIycnB4OwogIGNvbG9yOiAjN0M4MjhGOwp9CgouYmxvY2stbm90ZSB7CiAgZm9udC1zaXplOiAyMnJweDsKICBjb2xvcjogIzZDNzI4MDsKfQoKLmNoaXBzIHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtd3JhcDogd3JhcDsKfQoKLmNoaXAgewogIG1heC13aWR0aDogMzIwcnB4OwogIG1hcmdpbjogMCAxNnJweCAxNnJweCAwOwogIHBhZGRpbmc6IDEycnB4IDI2cnB4OwogIGJvcmRlci1yYWRpdXM6IDMwcnB4OwogIGZvbnQtc2l6ZTogMjRycHg7CiAgY29sb3I6ICNCNEJBQzY7CiAgYmFja2dyb3VuZDogcmdiYSgyNTUsIDI1NSwgMjU1LCAwLjA1KTsKICBib3JkZXI6IDFycHggc29saWQgcmdiYSgyNTUsIDI1NSwgMjU1LCAwLjA3KTsKICBvdmVyZmxvdzogaGlkZGVuOwogIHdoaXRlLXNwYWNlOiBub3dyYXA7CiAgdGV4dC1vdmVyZmxvdzogZWxsaXBzaXM7Cn0KCi5jaGlwLWhvdCB7CiAgY29sb3I6ICNGRkM5QTA7CiAgYmFja2dyb3VuZDogcmdiYSgyNTUsIDEzOCwgOTIsIDAuMSk7CiAgYm9yZGVyLWNvbG9yOiByZ2JhKDI1NSwgMTM4LCA5MiwgMC4yNCk7Cn0KCi8qIC0tLS0tLS0tLS0g5o+Q56S6IC0tLS0tLS0tLS0gKi8KLnRpcHMgewogIG1hcmdpbjogMTJycHggMjRycHg7CiAgcGFkZGluZzogMjRycHg7CiAgYm9yZGVyLXJhZGl1czogMjBycHg7CiAgYmFja2dyb3VuZDogcmdiYSgyNTUsIDI1NSwgMjU1LCAwLjAzKTsKICBib3JkZXI6IDFycHggZGFzaGVkIHJnYmEoMjU1LCAyNTUsIDI1NSwgMC4wOSk7Cn0KCi50aXBzLXRpdGxlIHsKICBkaXNwbGF5OiBibG9jazsKICBtYXJnaW4tYm90dG9tOiAxMnJweDsKICBmb250LXNpemU6IDI0cnB4OwogIGNvbG9yOiAjOUFBMUFDOwp9CgoudGlwcy1pdGVtIHsKICBkaXNwbGF5OiBibG9jazsKICBmb250LXNpemU6IDIycnB4OwogIGxpbmUtaGVpZ2h0OiAxLjk7CiAgY29sb3I6ICM2QzcyODA7Cn0KCi8qIC0tLS0tLS0tLS0g57uT5p6cIC0tLS0tLS0tLS0gKi8KLnJlc3VsdC1oZWFkIHsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBiYXNlbGluZTsKICBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWJldHdlZW47CiAgcGFkZGluZzogOHJweCAyOHJweCAyMHJweDsKfQoKLnJlc3VsdC10aXRsZSB7CiAgZm9udC1zaXplOiAzMHJweDsKICBmb250LXdlaWdodDogNjAwOwogIGNvbG9yOiAjRjJGNEY4Owp9CgoucmVzdWx0LWNvdW50IHsKICBmb250LXNpemU6IDIycnB4OwogIGNvbG9yOiAjNkM3MjgwOwp9CgoucmVzdWx0LWxpc3QgewogIHBhZGRpbmc6IDAgMjRycHg7Cn0K
+/* ============================================================
+ * 发现页：搜索 + 历史 + 热搜 + 结果列表
+ * ============================================================ */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  padding: 24rpx;
+}
+
+.input-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  height: 76rpx;
+  padding: 0 20rpx;
+  border-radius: 38rpx;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1rpx solid rgba(255, 255, 255, 0.08);
+}
+
+.search-icon {
+  position: relative;
+  width: 22rpx;
+  height: 22rpx;
+  margin-right: 14rpx;
+  border: 3rpx solid #8C93A1;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.search-icon::after {
+  content: '';
+  position: absolute;
+  right: -9rpx;
+  bottom: -7rpx;
+  width: 13rpx;
+  height: 3rpx;
+  background: #8C93A1;
+  transform: rotate(45deg);
+}
+
+.input {
+  flex: 1;
+  height: 76rpx;
+  font-size: 26rpx;
+  color: #F2F4F8;
+}
+
+.input-placeholder {
+  color: #6C7280;
+  font-size: 26rpx;
+}
+
+.clear-btn {
+  position: relative;
+  width: 34rpx;
+  height: 34rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  flex-shrink: 0;
+}
+
+.clear-line {
+  position: absolute;
+  left: 9rpx;
+  top: 16rpx;
+  width: 16rpx;
+  height: 2rpx;
+  background: #C2C8D2;
+  transform: rotate(45deg);
+}
+
+.clear-line-2 {
+  transform: rotate(-45deg);
+}
+
+.search-btn {
+  margin-left: 20rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #A99BFF;
+}
+
+/* ---------- 区块 ---------- */
+.block {
+  padding: 8rpx 24rpx 24rpx;
+}
+
+.block-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.block-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #F2F4F8;
+}
+
+.block-action {
+  font-size: 22rpx;
+  color: #7C828F;
+}
+
+.block-note {
+  font-size: 22rpx;
+  color: #6C7280;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.chip {
+  max-width: 320rpx;
+  margin: 0 16rpx 16rpx 0;
+  padding: 12rpx 26rpx;
+  border-radius: 30rpx;
+  font-size: 24rpx;
+  color: #B4BAC6;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1rpx solid rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.chip-hot {
+  color: #FFC9A0;
+  background: rgba(255, 138, 92, 0.1);
+  border-color: rgba(255, 138, 92, 0.24);
+}
+
+/* ---------- 提示 ---------- */
+.tips {
+  margin: 12rpx 24rpx;
+  padding: 24rpx;
+  border-radius: 20rpx;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1rpx dashed rgba(255, 255, 255, 0.09);
+}
+
+.tips-title {
+  display: block;
+  margin-bottom: 12rpx;
+  font-size: 24rpx;
+  color: #9AA1AC;
+}
+
+.tips-item {
+  display: block;
+  font-size: 22rpx;
+  line-height: 1.9;
+  color: #6C7280;
+}
+
+/* ---------- 结果 ---------- */
+.result-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 8rpx 28rpx 20rpx;
+}
+
+.result-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #F2F4F8;
+}
+
+.result-count {
+  font-size: 22rpx;
+  color: #6C7280;
+}
+
+.result-list {
+  padding: 0 24rpx;
+}

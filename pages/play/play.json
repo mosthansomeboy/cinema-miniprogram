@@ -1,1 +1,9 @@
-ewogICJuYXZpZ2F0aW9uQmFyVGl0bGVUZXh0IjogIuato+WcqOaSreaUviIsCiAgIm5hdmlnYXRpb25CYXJCYWNrZ3JvdW5kQ29sb3IiOiAiIzBFMTAxNCIsCiAgIm5hdmlnYXRpb25CYXJUZXh0U3R5bGUiOiAid2hpdGUiLAogICJiYWNrZ3JvdW5kQ29sb3IiOiAiIzBFMTAxNCIsCiAgInVzaW5nQ29tcG9uZW50cyI6IHsKICAgICJlbXB0eS1zdGF0ZSI6ICIvY29tcG9uZW50cy9lbXB0eS1zdGF0ZS9pbmRleCIKICB9Cn0K
+{
+  "navigationBarTitleText": "正在播放",
+  "navigationBarBackgroundColor": "#0E1014",
+  "navigationBarTextStyle": "white",
+  "backgroundColor": "#0E1014",
+  "usingComponents": {
+    "empty-state": "/components/empty-state/index"
+  }
+}

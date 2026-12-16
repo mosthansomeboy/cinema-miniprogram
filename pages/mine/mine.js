@@ -1,1 +1,91 @@
-Y29uc3Qgc3RvcmFnZSA9IHJlcXVpcmUoJy4uLy4uL3V0aWxzL3N0b3JhZ2UnKQoKY29uc3QgVkVSU0lPTiA9ICcxLjAuMCcKClBhZ2UoewogIGRhdGE6IHsKICAgIGZhdkNvdW50OiAwLAogICAgaGlzdG9yeUNvdW50OiAwLAogICAgd2F0Y2hNaW51dGVzOiAwLAogICAgZGF5czogMSwKICAgIGNhY2hlU2l6ZTogJzAgS0InLAogICAgdmVyc2lvbjogVkVSU0lPTgogIH0sCgogIG9uU2hvdygpIHsKICAgIHRoaXMucmVmcmVzaCgpCiAgfSwKCiAgcmVmcmVzaCgpIHsKICAgIGNvbnN0IGhpc3RvcnkgPSBzdG9yYWdlLmdldEhpc3RvcnkoKQogICAgY29uc3QgZmF2b3JpdGVzID0gc3RvcmFnZS5nZXRGYXZvcml0ZXMoKQogICAgY29uc3QgdG90YWxTZWNvbmRzID0gaGlzdG9yeS5yZWR1Y2UoKHN1bSwgaXRlbSkgPT4gc3VtICsgKGl0ZW0ucHJvZ3Jlc3MgfHwgMCksIDApCiAgICBjb25zdCByZWNvcmQgPSB3eC5nZXRTdG9yYWdlU3luYygnbGF1bmNoX3JlY29yZCcpIHx8IHt9CiAgICBjb25zdCBkYXlzID0gcmVjb3JkLmZpcnN0QXQgPyBNYXRoLm1heCgxLCBNYXRoLmNlaWwoKERhdGUubm93KCkgLSByZWNvcmQuZmlyc3RBdCkgLyA4NjQwMDAwMCkpIDogMQoKICAgIHRoaXMuc2V0RGF0YSh7CiAgICAgIGZhdkNvdW50OiBmYXZvcml0ZXMubGVuZ3RoLAogICAgICBoaXN0b3J5Q291bnQ6IGhpc3RvcnkubGVuZ3RoLAogICAgICB3YXRjaE1pbnV0ZXM6IE1hdGgucm91bmQodG90YWxTZWNvbmRzIC8gNjApLAogICAgICBkYXlzCiAgICB9KQoKICAgIHd4LmdldFN0b3JhZ2VJbmZvKHsKICAgICAgc3VjY2VzczogKHJlcykgPT4gewogICAgICAgIHRoaXMuc2V0RGF0YSh7IGNhY2hlU2l6ZTogYCR7cmVzLmN1cnJlbnRTaXplfSBLQmAgfSkKICAgICAgfQogICAgfSkKICB9LAoKICBnb0Zhdm9yaXRlcygpIHsKICAgIHd4Lm5hdmlnYXRlVG8oeyB1cmw6ICcvcGFnZXMvbGlicmFyeS9saWJyYXJ5P3RhYj1mYXZvcml0ZScgfSkKICB9LAoKICBnb0hpc3RvcnkoKSB7CiAgICB3eC5uYXZpZ2F0ZVRvKHsgdXJsOiAnL3BhZ2VzL2xpYnJhcnkvbGlicmFyeT90YWI9aGlzdG9yeScgfSkKICB9LAoKICAvKiog5riF6Zmk5pys5Zyw5pWw5o2uICovCiAgY2xlYXJDYWNoZSgpIHsKICAgIHd4LnNob3dNb2RhbCh7CiAgICAgIHRpdGxlOiAn5riF6Zmk57yT5a2YJywKICAgICAgY29udGVudDogJ+Wwhua4hemZpOingueci+WOhuWPsuOAgeaUtuiXj+S4juaQnOe0ouiusOW9le+8jOS4lOaXoOazleaBouWkjScsCiAgICAgIGNvbmZpcm1Db2xvcjogJyNGRjVDN0EnLAogICAgICBzdWNjZXNzOiAocmVzKSA9PiB7CiAgICAgICAgaWYgKCFyZXMuY29uZmlybSkgcmV0dXJuCiAgICAgICAgd3guY2xlYXJTdG9yYWdlU3luYygpCiAgICAgICAgd3guc2V0U3RvcmFnZVN5bmMoJ2xhdW5jaF9yZWNvcmQnLCB7IGNvdW50OiAwLCBmaXJzdEF0OiBEYXRlLm5vdygpLCBsYXN0QXQ6IERhdGUubm93KCkgfSkKICAgICAgICB0aGlzLnJlZnJlc2goKQogICAgICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiAn5bey5riF6ZmkJywgaWNvbjogJ25vbmUnIH0pCiAgICAgIH0KICAgIH0pCiAgfSwKCiAgYWJvdXQoKSB7CiAgICB3eC5zaG93TW9kYWwoewogICAgICB0aXRsZTogJ+WFs+S6juinhueVjOW9semZoicsCiAgICAgIGNvbnRlbnQ6CiAgICAgICAgJ+inhueVjOW9semZoiB2JyArCiAgICAgICAgVkVSU0lPTiArCiAgICAgICAgJ1xu5LiA5Liq5Z+65LqO5b6u5L+h5bCP56iL5bqP5Y6f55Sf5qGG5p625a6e546w55qE6KeG6aKR5pKt5pS+5Zmo77yM5pSv5oyB5YiG57G75rWP6KeI44CB5pCc57Si44CB5YCN6YCf5LiO5riF5pmw5bqm5YiH5o2i44CB5pKt5pS+6L+b5bqm6K6w5b+G44CB6KeC55yL5Y6G5Y+y5LiO5pS26JeP44CCXG5cbuWGheWuueS7heeUqOS6juivvueoi+a8lOekuuOAgicsCiAgICAgIHNob3dDYW5jZWw6IGZhbHNlLAogICAgICBjb25maXJtVGV4dDogJ+efpemBk+S6hicKICAgIH0pCiAgfSwKCiAgZmVlZGJhY2soKSB7CiAgICB3eC5zaG93TW9kYWwoewogICAgICB0aXRsZTogJ+aEj+ingeWPjemmiCcsCiAgICAgIGNvbnRlbnQ6ICflpoLmnInpl67popjmiJblu7rorq7vvIzlj6/pgJrov4for77nqIvnvqTogZTns7vkvZzogIXvvIzmiJblnKjpobnnm67ku5PlupPmj5DkuqQgSXNzdWXjgIInLAogICAgICBzaG93Q2FuY2VsOiBmYWxzZSwKICAgICAgY29uZmlybVRleHQ6ICflpb3nmoQnCiAgICB9KQogIH0sCgogIG9uU2hhcmVBcHBNZXNzYWdlKCkgewogICAgcmV0dXJuIHsKICAgICAgdGl0bGU6ICfop4bnlYzlvbHpmaIgwrcg5aW954mH6ZqP5pe255yLJywKICAgICAgcGF0aDogJy9wYWdlcy9pbmRleC9pbmRleCcKICAgIH0KICB9Cn0pCg==
+const storage = require('../../utils/storage')
+
+const VERSION = '1.0.0'
+
+Page({
+  data: {
+    favCount: 0,
+    historyCount: 0,
+    watchMinutes: 0,
+    days: 1,
+    cacheSize: '0 KB',
+    version: VERSION
+  },
+
+  onShow() {
+    this.refresh()
+  },
+
+  refresh() {
+    const history = storage.getHistory()
+    const favorites = storage.getFavorites()
+    const totalSeconds = history.reduce((sum, item) => sum + (item.progress || 0), 0)
+    const record = wx.getStorageSync('launch_record') || {}
+    const days = record.firstAt ? Math.max(1, Math.ceil((Date.now() - record.firstAt) / 86400000)) : 1
+
+    this.setData({
+      favCount: favorites.length,
+      historyCount: history.length,
+      watchMinutes: Math.round(totalSeconds / 60),
+      days
+    })
+
+    wx.getStorageInfo({
+      success: (res) => {
+        this.setData({ cacheSize: `${res.currentSize} KB` })
+      }
+    })
+  },
+
+  goFavorites() {
+    wx.navigateTo({ url: '/pages/library/library?tab=favorite' })
+  },
+
+  goHistory() {
+    wx.navigateTo({ url: '/pages/library/library?tab=history' })
+  },
+
+  /** 清除本地数据 */
+  clearCache() {
+    wx.showModal({
+      title: '清除缓存',
+      content: '将清除观看历史、收藏与搜索记录，且无法恢复',
+      confirmColor: '#FF5C7A',
+      success: (res) => {
+        if (!res.confirm) return
+        wx.clearStorageSync()
+        wx.setStorageSync('launch_record', { count: 0, firstAt: Date.now(), lastAt: Date.now() })
+        this.refresh()
+        wx.showToast({ title: '已清除', icon: 'none' })
+      }
+    })
+  },
+
+  about() {
+    wx.showModal({
+      title: '关于视界影院',
+      content:
+        '视界影院 v' +
+        VERSION +
+        '\n一个基于微信小程序原生框架实现的视频播放器，支持分类浏览、搜索、倍速与清晰度切换、播放进度记忆、观看历史与收藏。\n\n内容仅用于课程演示。',
+      showCancel: false,
+      confirmText: '知道了'
+    })
+  },
+
+  feedback() {
+    wx.showModal({
+      title: '意见反馈',
+      content: '如有问题或建议，可通过课程群联系作者，或在项目仓库提交 Issue。',
+      showCancel: false,
+      confirmText: '好的'
+    })
+  },
+
+  onShareAppMessage() {
+    return {
+      title: '视界影院 · 好片随时看',
+      path: '/pages/index/index'
+    }
+  }
+})

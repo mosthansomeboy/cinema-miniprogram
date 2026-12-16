@@ -1,1 +1,68 @@
-Y29uc3QgdmlkZW9BcGkgPSByZXF1aXJlKCcuLi8uLi9kYXRhL3ZpZGVvcycpCmNvbnN0IHN0b3JhZ2UgPSByZXF1aXJlKCcuLi8uLi91dGlscy9zdG9yYWdlJykKClBhZ2UoewogIGRhdGE6IHsKICAgIGtleXdvcmQ6ICcnLAogICAgc2VhcmNoZWQ6IGZhbHNlLAogICAgcmVzdWx0czogW10sCiAgICBoaXN0b3J5OiBbXSwKICAgIGhvdFdvcmRzOiBbJ+aYn+mZheWbnuWTjScsICfnuqrlvZXniYcnLCAn5Yqo5ryrJywgJ+a3sea1t+S5i+S4iycsICfnvo7po58nLCAn56eR5bm7J10KICB9LAoKICBvblNob3coKSB7CiAgICB0aGlzLnNldERhdGEoeyBoaXN0b3J5OiBzdG9yYWdlLmdldFNlYXJjaEhpc3RvcnkoKSB9KQogIH0sCgogIC8qKiDovpPlhaXml7blrp7ml7bogZTmg7PvvIjpmLLmipbvvIkgKi8KICBvbklucHV0KGUpIHsKICAgIGNvbnN0IGtleXdvcmQgPSBlLmRldGFpbC52YWx1ZQogICAgdGhpcy5zZXREYXRhKHsga2V5d29yZCB9KQogICAgaWYgKCFrZXl3b3JkKSB7CiAgICAgIHRoaXMuc2V0RGF0YSh7IHNlYXJjaGVkOiBmYWxzZSwgcmVzdWx0czogW10gfSkKICAgIH0KICB9LAoKICAvKiog54K55Ye76ZSu55uYIuaQnOe0oiIgKi8KICBvbkNvbmZpcm0oKSB7CiAgICB0aGlzLmRvU2VhcmNoKHRoaXMuZGF0YS5rZXl3b3JkKQogIH0sCgogIC8qKiDngrnlh7vng63or40gLyDljoblj7Lor40gKi8KICBvbkNoaXBUYXAoZSkgewogICAgY29uc3Qga2V5d29yZCA9IGUuY3VycmVudFRhcmdldC5kYXRhc2V0LmsKICAgIHRoaXMuc2V0RGF0YSh7IGtleXdvcmQgfSkKICAgIHRoaXMuZG9TZWFyY2goa2V5d29yZCkKICB9LAoKICAvKiog5omn6KGM5pCc57SiICovCiAgZG9TZWFyY2goa2V5d29yZCkgewogICAgY29uc3Qga2V5ID0gU3RyaW5nKGtleXdvcmQgfHwgJycpLnRyaW0oKQogICAgaWYgKCFrZXkpIHsKICAgICAgd3guc2hvd1RvYXN0KHsgdGl0bGU6ICfor7fovpPlhaXlhbPplK7or40nLCBpY29uOiAnbm9uZScgfSkKICAgICAgcmV0dXJuCiAgICB9CiAgICBjb25zdCByZXN1bHRzID0gdmlkZW9BcGkuc2VhcmNoKGtleSkKICAgIHRoaXMuc2V0RGF0YSh7IHNlYXJjaGVkOiB0cnVlLCByZXN1bHRzLCBrZXl3b3JkOiBrZXkgfSkKICAgIHN0b3JhZ2UuYWRkU2VhcmNoSGlzdG9yeShrZXkpCiAgICB0aGlzLnNldERhdGEoeyBoaXN0b3J5OiBzdG9yYWdlLmdldFNlYXJjaEhpc3RvcnkoKSB9KQogICAgd3guaGlkZUtleWJvYXJkKCkKICB9LAoKICAvKiog5riF56m66L6T5YWlICovCiAgb25DbGVhcklucHV0KCkgewogICAgdGhpcy5zZXREYXRhKHsga2V5d29yZDogJycsIHNlYXJjaGVkOiBmYWxzZSwgcmVzdWx0czogW10gfSkKICB9LAoKICAvKiog5riF56m65pCc57Si5Y6G5Y+yICovCiAgY2xlYXJIaXN0b3J5KCkgewogICAgc3RvcmFnZS5jbGVhclNlYXJjaEhpc3RvcnkoKQogICAgdGhpcy5zZXREYXRhKHsgaGlzdG9yeTogW10gfSkKICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiAn5bey5riF56m65pCc57Si5Y6G5Y+yJywgaWNvbjogJ25vbmUnIH0pCiAgfSwKCiAgLyoqIOepuue7k+aenOaXtuWbnuWIsOaOqOiNkCAqLwogIGdvSG9tZSgpIHsKICAgIHd4LnN3aXRjaFRhYih7IHVybDogJy9wYWdlcy9pbmRleC9pbmRleCcgfSkKICB9Cn0pCg==
+const videoApi = require('../../data/videos')
+const storage = require('../../utils/storage')
+
+Page({
+  data: {
+    keyword: '',
+    searched: false,
+    results: [],
+    history: [],
+    hotWords: ['星际回响', '纪录片', '动漫', '深海之下', '美食', '科幻']
+  },
+
+  onShow() {
+    this.setData({ history: storage.getSearchHistory() })
+  },
+
+  /** 输入时实时联想（防抖） */
+  onInput(e) {
+    const keyword = e.detail.value
+    this.setData({ keyword })
+    if (!keyword) {
+      this.setData({ searched: false, results: [] })
+    }
+  },
+
+  /** 点击键盘"搜索" */
+  onConfirm() {
+    this.doSearch(this.data.keyword)
+  },
+
+  /** 点击热词 / 历史词 */
+  onChipTap(e) {
+    const keyword = e.currentTarget.dataset.k
+    this.setData({ keyword })
+    this.doSearch(keyword)
+  },
+
+  /** 执行搜索 */
+  doSearch(keyword) {
+    const key = String(keyword || '').trim()
+    if (!key) {
+      wx.showToast({ title: '请输入关键词', icon: 'none' })
+      return
+    }
+    const results = videoApi.search(key)
+    this.setData({ searched: true, results, keyword: key })
+    storage.addSearchHistory(key)
+    this.setData({ history: storage.getSearchHistory() })
+    wx.hideKeyboard()
+  },
+
+  /** 清空输入 */
+  onClearInput() {
+    this.setData({ keyword: '', searched: false, results: [] })
+  },
+
+  /** 清空搜索历史 */
+  clearHistory() {
+    storage.clearSearchHistory()
+    this.setData({ history: [] })
+    wx.showToast({ title: '已清空搜索历史', icon: 'none' })
+  },
+
+  /** 空结果时回到推荐 */
+  goHome() {
+    wx.switchTab({ url: '/pages/index/index' })
+  }
+})

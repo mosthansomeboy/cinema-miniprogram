@@ -1,1 +1,46 @@
-ewogICJwYWdlcyI6IFsKICAgICJwYWdlcy9pbmRleC9pbmRleCIsCiAgICAicGFnZXMvcGxheS9wbGF5IiwKICAgICJwYWdlcy9zZWFyY2gvc2VhcmNoIiwKICAgICJwYWdlcy9saWJyYXJ5L2xpYnJhcnkiLAogICAgInBhZ2VzL21pbmUvbWluZSIKICBdLAogICJ3aW5kb3ciOiB7CiAgICAiYmFja2dyb3VuZFRleHRTdHlsZSI6ICJsaWdodCIsCiAgICAibmF2aWdhdGlvbkJhckJhY2tncm91bmRDb2xvciI6ICIjMEUxMDE0IiwKICAgICJuYXZpZ2F0aW9uQmFyVGl0bGVUZXh0IjogIuinhueVjOW9semZoiIsCiAgICAibmF2aWdhdGlvbkJhclRleHRTdHlsZSI6ICJ3aGl0ZSIsCiAgICAiYmFja2dyb3VuZENvbG9yIjogIiMwRTEwMTQiLAogICAgImVuYWJsZVB1bGxEb3duUmVmcmVzaCI6IGZhbHNlCiAgfSwKICAidGFiQmFyIjogewogICAgImNvbG9yIjogIiM3QzgyOEYiLAogICAgInNlbGVjdGVkQ29sb3IiOiAiIzdCNjFGRiIsCiAgICAiYmFja2dyb3VuZENvbG9yIjogIiMxMjE1MUIiLAogICAgImJvcmRlclN0eWxlIjogImJsYWNrIiwKICAgICJsaXN0IjogWwogICAgICB7CiAgICAgICAgInBhZ2VQYXRoIjogInBhZ2VzL2luZGV4L2luZGV4IiwKICAgICAgICAidGV4dCI6ICLpppbpobUiLAogICAgICAgICJpY29uUGF0aCI6ICJpbWFnZXMvdGFiLWhvbWUucG5nIiwKICAgICAgICAic2VsZWN0ZWRJY29uUGF0aCI6ICJpbWFnZXMvdGFiLWhvbWUtYWN0aXZlLnBuZyIKICAgICAgfSwKICAgICAgewogICAgICAgICJwYWdlUGF0aCI6ICJwYWdlcy9zZWFyY2gvc2VhcmNoIiwKICAgICAgICAidGV4dCI6ICLlj5HnjrAiLAogICAgICAgICJpY29uUGF0aCI6ICJpbWFnZXMvdGFiLXNlYXJjaC5wbmciLAogICAgICAgICJzZWxlY3RlZEljb25QYXRoIjogImltYWdlcy90YWItc2VhcmNoLWFjdGl2ZS5wbmciCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAicGFnZVBhdGgiOiAicGFnZXMvbWluZS9taW5lIiwKICAgICAgICAidGV4dCI6ICLmiJHnmoQiLAogICAgICAgICJpY29uUGF0aCI6ICJpbWFnZXMvdGFiLW1pbmUucG5nIiwKICAgICAgICAic2VsZWN0ZWRJY29uUGF0aCI6ICJpbWFnZXMvdGFiLW1pbmUtYWN0aXZlLnBuZyIKICAgICAgfQogICAgXQogIH0sCiAgInN0eWxlIjogInYyIiwKICAic2l0ZW1hcExvY2F0aW9uIjogInNpdGVtYXAuanNvbiIsCiAgImxhenlDb2RlTG9hZGluZyI6ICJyZXF1aXJlZENvbXBvbmVudHMiCn0K
+{
+  "pages": [
+    "pages/index/index",
+    "pages/play/play",
+    "pages/search/search",
+    "pages/library/library",
+    "pages/mine/mine"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#0E1014",
+    "navigationBarTitleText": "视界影院",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0E1014",
+    "enablePullDownRefresh": false
+  },
+  "tabBar": {
+    "color": "#7C828F",
+    "selectedColor": "#7B61FF",
+    "backgroundColor": "#12151B",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "images/tab-home.png",
+        "selectedIconPath": "images/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/search/search",
+        "text": "发现",
+        "iconPath": "images/tab-search.png",
+        "selectedIconPath": "images/tab-search-active.png"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的",
+        "iconPath": "images/tab-mine.png",
+        "selectedIconPath": "images/tab-mine-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

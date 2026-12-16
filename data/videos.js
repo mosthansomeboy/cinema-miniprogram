@@ -1,1 +1,320 @@
-LyoqCiAqIOW9seeJh+aVsOaNrua6kO+8iOacrOWcsCBNb2NrIOaVsOaNru+8iQogKiAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICog6K+05piO77ya5q2j5byP6aG555uu5Lit6K+l5paH5Lu25bqU5pu/5o2i5Li6IHd4LnJlcXVlc3Qg5ouJ5Y+W55qE5o6l5Y+j5pWw5o2u77yMCiAqIOinhumikeWcsOWdgOmcgOWcqOWwj+eoi+W6j+euoeeQhuWQjuWPsOOAjOW8gOWPkeiuvue9riAtIOacjeWKoeWZqOWfn+WQjeOAjeS4remFjee9ruS4uuWQiOazleWfn+WQje+8jAogKiDmnKzlnLDosIPor5Xlj6/lnKjlvIDlj5HogIXlt6XlhbfkuK3li77pgInjgIzkuI3moKHpqozlkIjms5Xln5/lkI3jgI3jgIIKICog5q+P5Liq5pKt5pS+5rqQ5Z2H5o+Q5L6b5aSH55So5Zyw5Z2A77yM5pKt5pS+5aSx6LSl5pe26Ieq5Yqo5YiH5o2i57q/6Lev44CCCiAqLwoKY29uc3QgU09VUkNFID0gewogIHNpbnRlbDogJ2h0dHBzOi8vbWVkaWEudzMub3JnLzIwMTAvMDUvc2ludGVsL3RyYWlsZXIubXA0JywKICBidW5ueTogJ2h0dHBzOi8vbWVkaWEudzMub3JnLzIwMTAvMDUvYnVubnkvdHJhaWxlci5tcDQnLAogIGJ1bm55RnVsbDogJ2h0dHBzOi8vbWVkaWEudzMub3JnLzIwMTAvMDUvYnVubnkvbW92aWUubXA0JywKICBtb3ZpZTMwMDogJ2h0dHBzOi8vbWVkaWEudzMub3JnLzIwMTAvMDUvdmlkZW8vbW92aWVfMzAwLm1wNCcsCiAgdzNjOiAnaHR0cHM6Ly93d3cudzNzY2hvb2xzLmNvbS9odG1sL21vdl9iYmIubXA0Jwp9CgovKiog5b+r6YCf5p6E6YCg5LiA6ZuGICovCmZ1bmN0aW9uIGVwaXNvZGUoaWQsIHRpdGxlLCBtYWluLCBiYWNrdXApIHsKICByZXR1cm4geyBpZCwgdGl0bGUsIHVybDogU09VUkNFW21haW5dLCBiYWNrdXA6IFNPVVJDRVtiYWNrdXBdIH0KfQoKLyoqIOW/q+mAn+aehOmAoOWJp+mbhuWIl+ihqCAqLwpmdW5jdGlvbiBzZXJpZXMocHJlZml4LCBjb3VudCwgdGl0bGVzLCBtYWluLCBiYWNrdXApIHsKICBjb25zdCBsaXN0ID0gW10KICBmb3IgKGxldCBpID0gMDsgaSA8IGNvdW50OyBpKyspIHsKICAgIGxpc3QucHVzaChlcGlzb2RlKGAke3ByZWZpeH1lcCR7aSArIDF9YCwgdGl0bGVzW2ldIHx8IGDnrKwke2kgKyAxfembhmAsIG1haW4sIGJhY2t1cCkpCiAgfQogIHJldHVybiBsaXN0Cn0KCmNvbnN0IFZJREVPUyA9IFsKICB7CiAgICBpZDogJ3YwMDEnLAogICAgdGl0bGU6ICfmmJ/pmYXlm57lk40nLAogICAgc3VidGl0bGU6ICflvZPkv6Hlj7fnqb/ov4fkuInnmb7lubTvvIzkurrnsbvnu4jkuo7lkKzop4Hkuoblm57lo7AnLAogICAgY292ZXI6ICcvaW1hZ2VzL2NvdmVycy9jMDEuanBnJywKICAgIGNhdGVnb3J5OiAnbW92aWUnLAogICAgY2F0ZWdvcnlOYW1lOiAn55S15b2xJywKICAgIHRhZ3M6IFsn56eR5bm7JywgJ+WGkumZqSddLAogICAgc2NvcmU6IDkuNCwKICAgIHllYXI6IDIwMjQsCiAgICByZWdpb246ICfkuK3lm73lpKfpmYYnLAogICAgZHVyYXRpb246IDcwODAsCiAgICB2aWV3czogMTI4NjAwMCwKICAgIGxpa2VzOiA1MjQwMCwKICAgIGJhZGdlOiAn5bm05bqm56eR5bm75beo5Yi2JywKICAgIGRlc2M6CiAgICAgICfmt7Hnqbrnm5HlkKznq5nnmoTlgLznj63lkZjlnKjkuIDmrKHkvovooYzmiavmj4/kuK3mjZXmjYnliLDkuIDmrrXph43lpI3kv6Hlj7fvvIzkv6Hlj7fnmoTnvJbnoIHmlrnlvI/kuI7kurrnsbvkuIPljYHlubTliY3lj5HlsITnmoTnrKzkuIDpopfljavmmJ/lrozlhajkuIDoh7TjgIInICsKICAgICAgJ+S4uuS6huehruiupOS/oeWPt+eahOadpea6kO+8jOS4gOaUr+eUseWkqeS9k+eJqeeQhuWtpuWutuOAgeivreiogOWtpuWutuS4jumAgOW9ueWuh+iIquWRmOe7hOaIkOeahOmYn+S8jei4j+S4iui/nOW+ge+8jOiAjOS7luS7rOimgeWcqOaXheeoi+WwveWktOmdouWvueeahO+8jOaYr+S4gOauteiiq+WIu+aEj+makOiXj+eahOWOhuWPsuOAgicsCiAgICBlcGlzb2RlczogWwogICAgICBlcGlzb2RlKCd2MDAxZXAxJywgJ+ato+eJhycsICdzaW50ZWwnLCAnYnVubnknKSwKICAgICAgZXBpc29kZSgndjAwMWVwMicsICfpooTlkYrniYcnLCAnYnVubnknLCAnc2ludGVsJyksCiAgICAgIGVwaXNvZGUoJ3YwMDFlcDMnLCAn5bmV5ZCO54m56L6RJywgJ21vdmllMzAwJywgJ3czYycpCiAgICBdCiAgfSwKICB7CiAgICBpZDogJ3YwMDInLAogICAgdGl0bGU6ICflsbHosLfph4znmoTkv6Hlj7cnLAogICAgc3VidGl0bGU6ICfkuIDluqfljbPlsIblhbPpl63nmoTlub/mkq3nq5nvvIzlkozmnIDlkI7kuIDkvY3lrojlj7DkuronLAogICAgY292ZXI6ICcvaW1hZ2VzL2NvdmVycy9jMDIuanBnJywKICAgIGNhdGVnb3J5OiAnbW92aWUnLAogICAgY2F0ZWdvcnlOYW1lOiAn55S15b2xJywKICAgIHRhZ3M6IFsn5Ymn5oOFJywgJ+S6uuaWhyddLAogICAgc2NvcmU6IDguOCwKICAgIHllYXI6IDIwMjMsCiAgICByZWdpb246ICfkuK3lm73lpKfpmYYnLAogICAgZHVyYXRpb246IDYyNDAsCiAgICB2aWV3czogNzY0MDAwLAogICAgbGlrZXM6IDIzMTAwLAogICAgYmFkZ2U6ICflj6PnopHkvbPkvZwnLAogICAgZGVzYzoKICAgICAgJ+WcqOWxseiwt+a3seWkhOeahOiAgeW5v+aSreermemHjO+8jOWuiOWPsOS6uuiAgeWRqOW3sue7j+eLrOiHquW3peS9nOS6huS6jOWNgeS4g+W5tOOAguW9k+aSpOermemAmuefpeS4i+i+vu+8jOS7luWGs+WumuWcqOacgOWQjuS4gOS4quaciOmHjO+8jOaKiui/h+WOu+S6jOWNgeS4g+W5tOaUtuWIsOeahOeCueaSreS/oeS7tuS4gOWwgeS4gOWwgeW/teWujOOAgicsCiAgICBlcGlzb2RlczogW2VwaXNvZGUoJ3YwMDJlcDEnLCAn5q2j54mHJywgJ2J1bm55JywgJ3NpbnRlbCcpXQogIH0sCiAgewogICAgaWQ6ICd2MDAzJywKICAgIHRpdGxlOiAn5Z+O5biC5ryr5ri46ICFJywKICAgIHN1YnRpdGxlOiAn56ys5LiA5a2jIMK3IOWFreS4quWfjuW4gu+8jOWFreenjea0u+azlScsCiAgICBjb3ZlcjogJy9pbWFnZXMvY292ZXJzL2MwMy5qcGcnLAogICAgY2F0ZWdvcnk6ICdzZXJpZXMnLAogICAgY2F0ZWdvcnlOYW1lOiAn5Ymn6ZuGJywKICAgIHRhZ3M6IFsn6YO95biCJywgJ+e+pOWDjyddLAogICAgc2NvcmU6IDkuMSwKICAgIHllYXI6IDIwMjQsCiAgICByZWdpb246ICfkuK3lm73lpKfpmYYnLAogICAgZHVyYXRpb246IDI3MDAsCiAgICB2aWV3czogMjE1MDAwMCwKICAgIGxpa2VzOiA4ODYwMCwKICAgIGJhZGdlOiAn54Ot5pKt5Ymn6ZuGJywKICAgIGRlc2M6CiAgICAgICflha3kuKrpmYznlJ/kurrlnKjlkIzkuIDluqfln47luILph4zku6XkuI3lkIznmoTmlrnlvI/nlJ/mtLvvvJrlh4zmmajlm5vngrnnmoTml6nppJDmkYrkuLvjgIHnmb3lpKnlhpnku6PnoIHlpJzph4zot5HljZXnmoTnqIvluo/lkZjjgIHmiorlpKnlj7DmlLnpgKDmiJDoirHlm63nmoTpgIDkvJHmlZnluIjjgIInICsKICAgICAgJ+S7luS7rOeahOi9qOi/ueWcqOafkOS4qumbqOWknOS6pOaxh++8jOS7juatpOW9vOatpOeahOeUn+a0u+mDveiiq+aUueWGmeS6huS4gOeCueeCueOAgicsCiAgICBlcGlzb2Rlczogc2VyaWVzKCd2MDAzJywgOCwgWyfpm6jlpJwnLCAn5aSp5Y+wJywgJ+aXqeePrScsICfov7fot68nLCAn5pma6auY5bOwJywgJ+aXp+eFp+eJhycsICfpmaTlpJUnLCAn5b2S6YCUJ10sICdidW5ueUZ1bGwnLCAnbW92aWUzMDAnKQogIH0sCiAgewogICAgaWQ6ICd2MDA0JywKICAgIHRpdGxlOiAn5p6B5Zyw56yU6K6wJywKICAgIHN1YnRpdGxlOiAn5Zyo6Zu25LiL5Zub5Y2B5bqm77yM6K6w5b2V5Zyw55CD55qE5ZG85ZC4JywKICAgIGNvdmVyOiAnL2ltYWdlcy9jb3ZlcnMvYzA0LmpwZycsCiAgICBjYXRlZ29yeTogJ2RvYycsCiAgICBjYXRlZ29yeU5hbWU6ICfnuqrlvZXniYcnLAogICAgdGFnczogWyfoh6rnhLYnLCAn56eR5a2mJ10sCiAgICBzY29yZTogOS42LAogICAgeWVhcjogMjAyMywKICAgIHJlZ2lvbjogJ+S4reWbveWkp+mZhicsCiAgICBkdXJhdGlvbjogMzAwMCwKICAgIHZpZXdzOiA5ODYwMDAsCiAgICBsaWtlczogNDEyMDAsCiAgICBiYWRnZTogJ+mrmOWIhue6quW9leeJhycsCiAgICBkZXNjOgogICAgICAn5pGE5Yi257uE6Lef6ZqP56eR6ICD6Zif5Zyo5Y2X5p6B6am755WZ5LiA55m+5LqM5Y2B5aSp77yM55So5bu25pe25LiO5b6u6Led6ZWc5aS06K6w5b2V5Yaw55uW55qE56e75Yqo44CB5p6B5YWJ55qE55Sf5oiQ5Lul5Y+K5p6B56uv546v5aKD5LiL55Sf5ZG955qE6Z+n5oCn44CCJywKICAgIGVwaXNvZGVzOiBzZXJpZXMoJ3YwMDQnLCA0LCBbJ+aKtei+vicsICflhrDnm5YnLCAn5p6B5aScJywgJ+i/lOiIqiddLCAnc2ludGVsJywgJ21vdmllMzAwJykKICB9LAogIHsKICAgIGlkOiAndjAwNScsCiAgICB0aXRsZTogJ+Wkj+aXpeWkp+S9nOaImCcsCiAgICBzdWJ0aXRsZTogJ+i/meS4quWkj+Wkqe+8jOaIkeS7rOWGs+WumuS4jeWbnuWuticsCiAgICBjb3ZlcjogJy9pbWFnZXMvY292ZXJzL2MwNS5qcGcnLAogICAgY2F0ZWdvcnk6ICdhbmltZScsCiAgICBjYXRlZ29yeU5hbWU6ICfliqjmvKsnLAogICAgdGFnczogWyfpnZLmmKUnLCAn54Ot6KGAJ10sCiAgICBzY29yZTogOC45LAogICAgeWVhcjogMjAyNCwKICAgIHJlZ2lvbjogJ+aXpeacrCcsCiAgICBkdXJhdGlvbjogMTQ0MCwKICAgIHZpZXdzOiAzMzIwMDAwLAogICAgbGlrZXM6IDE1MjAwMCwKICAgIGJhZGdlOiAn5Lq65rCU5Yqo55S7JywKICAgIGRlc2M6CiAgICAgICflm5vkuKrpq5jkuK3nlJ/lnKjmmpHlgYfnrKzkuIDlpKnlvITkuKLkuobnpL7lm6LnmoTmtLvliqjlrqTpkqXljJnvvIzkuLrkuobkuI3ooqvop6PmlaPvvIzku5bku6zlhrPlrprnlKjkuIDkuKrlpI/lpKnlgZrlh7rlsZ7kuo7oh6rlt7HnmoTnrKzkuIDpg6jliqjnlLvnn63niYfjgIInLAogICAgZXBpc29kZXM6IHNlcmllcygndjAwNScsIDYsIFsn5pqR5YGH56ys5LiA5aSpJywgJ+WIhumVnCcsICfnrKzkuIDmrKHlkLXmnrYnLCAn6YCa5a61JywgJ+ivleaYoCcsICflpI/lpKnnu5PmnZ8nXSwgJ2J1bm55JywgJ2J1bm55RnVsbCcpCiAgfSwKICB7CiAgICBpZDogJ3YwMDYnLAogICAgdGl0bGU6ICfkuIDliIbpkp/mlpnnkIYnLAogICAgc3VidGl0bGU6ICfkuIvnj63lkI7vvIznu5noh6rlt7HlgZrkuIDpob/lg4/moLfnmoTppa0nLAogICAgY292ZXI6ICcvaW1hZ2VzL2NvdmVycy9jMDYuanBnJywKICAgIGNhdGVnb3J5OiAnc2hvcnQnLAogICAgY2F0ZWdvcnlOYW1lOiAn55+t54mHJywKICAgIHRhZ3M6IFsn55Sf5rS7JywgJ+e+jumjnyddLAogICAgc2NvcmU6IDguNSwKICAgIHllYXI6IDIwMjQsCiAgICByZWdpb246ICfkuK3lm73lpKfpmYYnLAogICAgZHVyYXRpb246IDYwMCwKICAgIHZpZXdzOiAxNTYwMDAwLAogICAgbGlrZXM6IDYzNDAwLAogICAgYmFkZ2U6ICfkuIvppa3nn63niYcnLAogICAgZGVzYzogJ+avj+mbhuS4gOWIhumSn++8jOeUqOacgOWwkeeahOWOqOWFt+WujOaIkOS4gOmBk+WutuW4uOiPnO+8jOmZhOWujOaVtOmFjeaWmeihqOS4jueBq+WAmeaPkOekuuOAgicsCiAgICBlcGlzb2Rlczogc2VyaWVzKCd2MDA2JywgNSwgWyfnlarojITpuKHom4vpnaInLCAn6JGx5rK55ouM6aWtJywgJ+iSuOibi+e+uScsICflh4nmi4zpu4Tnk5wnLCAn5LiA5Lq66aOf54Gr6ZSFJ10sICdtb3ZpZTMwMCcsICd3M2MnKQogIH0sCiAgewogICAgaWQ6ICd2MDA3JywKICAgIHRpdGxlOiAn5rex5rW35LmL5LiLJywKICAgIHN1YnRpdGxlOiAn5YWJ54Wn5LiN5Yiw55qE5Zyw5pa577yM55Sf5ZG95L6d54S25oul5oykJywKICAgIGNvdmVyOiAnL2ltYWdlcy9jb3ZlcnMvYzA3LmpwZycsCiAgICBjYXRlZ29yeTogJ2RvYycsCiAgICBjYXRlZ29yeU5hbWU6ICfnuqrlvZXniYcnLAogICAgdGFnczogWyfoh6rnhLYnLCAn5o6i57SiJ10sCiAgICBzY29yZTogOS4zLAogICAgeWVhcjogMjAyMiwKICAgIHJlZ2lvbjogJ+iLseWbvScsCiAgICBkdXJhdGlvbjogMzMwMCwKICAgIHZpZXdzOiA2NDIwMDAsCiAgICBsaWtlczogMjc4MDAsCiAgICBiYWRnZTogJ+inhuinieebm+WutCcsCiAgICBkZXNjOiAn5rex5r2c5Zmo5LiL5r2c6Iez5Zub5Y2D57Gz77yM5Zyo5a6M5YWo6buR5pqX55qE5rW35Z+f6K6w5b2V5Y+R5YWJ55Sf54mp576k6JC95LiO54Ot5ray5Za35Y+j5ZGo5Zu055qE55Sf5oCB57O757uf44CCJywKICAgIGVwaXNvZGVzOiBzZXJpZXMoJ3YwMDcnLCAzLCBbJ+S4i+a9nCcsICfng63mtrInLCAn5LiK5rWuJ10sICdzaW50ZWwnLCAnYnVubnknKQogIH0sCiAgewogICAgaWQ6ICd2MDA4JywKICAgIHRpdGxlOiAn6YCG5YWJ6aOe6KGMJywKICAgIHN1YnRpdGxlOiAn5LiA5Liq5YWz5LqO6YeN5paw6LW36aOe55qE5pmu6YCa5pWF5LqLJywKICAgIGNvdmVyOiAnL2ltYWdlcy9jb3ZlcnMvYzA4LmpwZycsCiAgICBjYXRlZ29yeTogJ21vdmllJywKICAgIGNhdGVnb3J5TmFtZTogJ+eUteW9sScsCiAgICB0YWdzOiBbJ+WKseW/lycsICfliafmg4UnXSwKICAgIHNjb3JlOiA4LjYsCiAgICB5ZWFyOiAyMDIzLAogICAgcmVnaW9uOiAn5Lit5Zu95aSn6ZmGJywKICAgIGR1cmF0aW9uOiA2NjAwLAogICAgdmlld3M6IDg5MjAwMCwKICAgIGxpa2VzOiAzMTUwMCwKICAgIGJhZGdlOiAn5rK75oSI5o6o6I2QJywKICAgIGRlc2M6ICflm6DkvKTpgIDlvbnnmoTpo57ooYzlkZjlm57liLDlrrbkuaHlsI/plYfvvIzlnKjkuIDmiYDoiKrmqKHlhbTotqPnj63ph4zph43mlrDmib7lm57kuoblr7nlpKnnqbrnmoTmhJ/op4njgIInLAogICAgZXBpc29kZXM6IFtlcGlzb2RlKCd2MDA4ZXAxJywgJ+ato+eJhycsICdtb3ZpZTMwMCcsICdzaW50ZWwnKV0KICB9LAogIHsKICAgIGlkOiAndjAwOScsCiAgICB0aXRsZTogJ+a3seWknOmjn+WggiDCtyDlhqzoh7MnLAogICAgc3VidGl0bGU6ICfkuIDnopfng63msaTvvIzmirXlvpfov4fmlbTkuKrlhqzlpKknLAogICAgY292ZXI6ICcvaW1hZ2VzL2NvdmVycy9jMDkuanBnJywKICAgIGNhdGVnb3J5OiAnc2VyaWVzJywKICAgIGNhdGVnb3J5TmFtZTogJ+WJp+mbhicsCiAgICB0YWdzOiBbJ+e+jumjnycsICfmuKnmg4UnXSwKICAgIHNjb3JlOiA5LjAsCiAgICB5ZWFyOiAyMDIzLAogICAgcmVnaW9uOiAn5Lit5Zu95aSn6ZmGJywKICAgIGR1cmF0aW9uOiAyNDAwLAogICAgdmlld3M6IDExODAwMDAsCiAgICBsaWtlczogNDcyMDAsCiAgICBiYWRnZTogJ+WGrOaXpeaaluW/gycsCiAgICBkZXNjOiAn5Yas6Iez6L+Z5aSp77yM5bCP5bqX5q+U5bmz5pe25pma5YWz6Zeo5Lik5bCP5pe277yM562J55qE5piv5YWt5Liq5q+P5bm05Y+q5p2l5LiA5qyh55qE5a6i5Lq644CCJywKICAgIGVwaXNvZGVzOiBzZXJpZXMoJ3YwMDknLCA0LCBbJ+esrOS4gOeilycsICfnrKzkuoznopcnLCAn56ys5LiJ56KXJywgJ+acgOWQjuS4gOeilyddLCAnYnVubnlGdWxsJywgJ21vdmllMzAwJykKICB9LAogIHsKICAgIGlkOiAndjAxMCcsCiAgICB0aXRsZTogJ+acuuaisOS5i+W/gycsCiAgICBzdWJ0aXRsZTogJ+Wug+WtpuS8muS6huS/ruWkjeS4gOWIh++8jOmZpOS6huiHquW3sScsCiAgICBjb3ZlcjogJy9pbWFnZXMvY292ZXJzL2MxMC5qcGcnLAogICAgY2F0ZWdvcnk6ICdhbmltZScsCiAgICBjYXRlZ29yeU5hbWU6ICfliqjmvKsnLAogICAgdGFnczogWyfnp5HlubsnLCAn5rK75oSIJ10sCiAgICBzY29yZTogOS4yLAogICAgeWVhcjogMjAyNCwKICAgIHJlZ2lvbjogJ+aXpeacrCcsCiAgICBkdXJhdGlvbjogMTUwMCwKICAgIHZpZXdzOiAyNzYwMDAwLAogICAgbGlrZXM6IDEyMTAwMCwKICAgIGJhZGdlOiAn5paw55Wq5b+F55yLJywKICAgIGRlc2M6ICflup/lnJ/kuYvkuIrvvIzkuIDlj7Dnu7Tkv67mnLrlmajkurrlm7rmiaflnLDkv67nkIbnnYDlt7Lnu4/msqHmnInkurrkvb/nlKjnmoTln47luILorr7mlr3vvIznm7TliLDpgYfop4Hlj6bkuIDkuKrov5jlnKjov5DovaznmoTlkIznsbvjgIInLAogICAgZXBpc29kZXM6IHNlcmllcygndjAxMCcsIDYsIFsn6IuP6YaSJywgJ+i3r+eBrycsICflub/mkq0nLCAn5ZCM57G7JywgJ+mbtuS7ticsICfph43lkK8nXSwgJ2J1bm55JywgJ3NpbnRlbCcpCiAgfSwKICB7CiAgICBpZDogJ3YwMTEnLAogICAgdGl0bGU6ICflsbHmtbfkuYvpl7QnLAogICAgc3VidGl0bGU6ICfkuIDmnaHlhazot6/vvIzkuLLotbfkuIDnmb7np43nlJ/mtLsnLAogICAgY292ZXI6ICcvaW1hZ2VzL2NvdmVycy9jMTEuanBnJywKICAgIGNhdGVnb3J5OiAnZG9jJywKICAgIGNhdGVnb3J5TmFtZTogJ+e6quW9leeJhycsCiAgICB0YWdzOiBbJ+S6uuaWhycsICfml4XooYwnXSwKICAgIHNjb3JlOiA4LjcsCiAgICB5ZWFyOiAyMDIyLAogICAgcmVnaW9uOiAn5Lit5Zu95aSn6ZmGJywKICAgIGR1cmF0aW9uOiAyODgwLAogICAgdmlld3M6IDQ1MjAwMCwKICAgIGxpa2VzOiAxODYwMCwKICAgIGJhZGdlOiAn5YWs6Lev57qq5b2VJywKICAgIGRlc2M6ICfmsr/nnYDkuIDmnaHkuInljYPlhazph4znmoTlm73pgZPvvIzorrDlvZXmsr/pgJTnmoTmnZHluoTjgIHpm4bluILjgIHmiYvoibrkurrkuI7ku5bku6znmoTml6XluLjjgIInLAogICAgZXBpc29kZXM6IHNlcmllcygndjAxMScsIDQsIFsn5Ye65Y+RJywgJ+WxsScsICfmtbcnLCAn5oq16L6+J10sICdtb3ZpZTMwMCcsICdidW5ueScpCiAgfSwKICB7CiAgICBpZDogJ3YwMTInLAogICAgdGl0bGU6ICfpm6jlpJzlh7rnp5/ovaYnLAogICAgc3VidGl0bGU6ICfku4rmmZrnmoTnrKzkupTkvY3kuZjlrqLvvIzlnZDkuoblvojkuYUnLAogICAgY292ZXI6ICcvaW1hZ2VzL2NvdmVycy9jMTIuanBnJywKICAgIGNhdGVnb3J5OiAnc2hvcnQnLAogICAgY2F0ZWdvcnlOYW1lOiAn55+t54mHJywKICAgIHRhZ3M6IFsn5oKs55aRJywgJ+efreeJhyddLAogICAgc2NvcmU6IDguNCwKICAgIHllYXI6IDIwMjQsCiAgICByZWdpb246ICfkuK3lm73lpKfpmYYnLAogICAgZHVyYXRpb246IDc4MCwKICAgIHZpZXdzOiA3MjYwMDAsCiAgICBsaWtlczogMjk0MDAsCiAgICBiYWRnZTogJ+WtpueUn+efreeJhycsCiAgICBkZXNjOiAn5YeM5pmo5Lik54K555qE6Zuo6YeM77yM5Ye656ef6L2m5Y+45py66L295LiK5LiA5L2N5LiN6K+055uu55qE5Zyw55qE5LmY5a6i77yM6L2m6LS56KGo5LiA55u05Zyo6Lez44CCJywKICAgIGVwaXNvZGVzOiBbZXBpc29kZSgndjAxMmVwMScsICfmraPniYcnLCAndzNjJywgJ21vdmllMzAwJyldCiAgfQpdCgovKiog6aaW6aG15YiG57G7ICovCmNvbnN0IENBVEVHT1JJRVMgPSBbCiAgeyBrZXk6ICdhbGwnLCBuYW1lOiAn5o6o6I2QJyB9LAogIHsga2V5OiAnbW92aWUnLCBuYW1lOiAn55S15b2xJyB9LAogIHsga2V5OiAnc2VyaWVzJywgbmFtZTogJ+WJp+mbhicgfSwKICB7IGtleTogJ2RvYycsIG5hbWU6ICfnuqrlvZXniYcnIH0sCiAgeyBrZXk6ICdhbmltZScsIG5hbWU6ICfliqjmvKsnIH0sCiAgeyBrZXk6ICdzaG9ydCcsIG5hbWU6ICfnn63niYcnIH0KXQoKLyoqIOmmlumhtei9ruaSre+8iOWPluivhOWIhuacgOmrmOeahOS4iemDqO+8iSAqLwpjb25zdCBCQU5ORVJfSURTID0gWyd2MDAxJywgJ3YwMDQnLCAndjAwMyddCgpmdW5jdGlvbiBnZXRCeUlkKGlkKSB7CiAgcmV0dXJuIFZJREVPUy5maW5kKChpdGVtKSA9PiBpdGVtLmlkID09PSBpZCkgfHwgbnVsbAp9CgpmdW5jdGlvbiBnZXRCeUNhdGVnb3J5KGNhdGVnb3J5KSB7CiAgaWYgKCFjYXRlZ29yeSB8fCBjYXRlZ29yeSA9PT0gJ2FsbCcpIHJldHVybiBWSURFT1Muc2xpY2UoKQogIHJldHVybiBWSURFT1MuZmlsdGVyKChpdGVtKSA9PiBpdGVtLmNhdGVnb3J5ID09PSBjYXRlZ29yeSkKfQoKZnVuY3Rpb24gZ2V0QmFubmVycygpIHsKICByZXR1cm4gQkFOTkVSX0lEUy5tYXAoZ2V0QnlJZCkuZmlsdGVyKEJvb2xlYW4pCn0KCi8qKiDlhbPplK7or43mkJzntKLvvJrmoIfpopggLyDmoIfnrb4gLyDnsbvlnosgLyDlnLDljLogKi8KZnVuY3Rpb24gc2VhcmNoKGtleXdvcmQpIHsKICBjb25zdCBrZXkgPSBTdHJpbmcoa2V5d29yZCB8fCAnJykudHJpbSgpLnRvTG93ZXJDYXNlKCkKICBpZiAoIWtleSkgcmV0dXJuIFtdCiAgcmV0dXJuIFZJREVPUy5maWx0ZXIoKGl0ZW0pID0+IHsKICAgIGNvbnN0IGhheXN0YWNrID0gW2l0ZW0udGl0bGUsIGl0ZW0uc3VidGl0bGUsIGl0ZW0uY2F0ZWdvcnlOYW1lLCBpdGVtLnJlZ2lvbl0KICAgICAgLmNvbmNhdChpdGVtLnRhZ3MgfHwgW10pCiAgICAgIC5qb2luKCcgJykKICAgICAgLnRvTG93ZXJDYXNlKCkKICAgIHJldHVybiBoYXlzdGFjay5pbmRleE9mKGtleSkgPj0gMAogIH0pCn0KCi8qKiDnm7jlhbPmjqjojZDvvJrlkIzliIbnsbvkvJjlhYjvvIzkuI3otrPml7bnlKjpq5jor4TliIbooaXpvZAgKi8KZnVuY3Rpb24gZ2V0UmVsYXRlZCh2aWRlbywgbGltaXQpIHsKICBpZiAoIXZpZGVvKSByZXR1cm4gW10KICBjb25zdCBzaXplID0gbGltaXQgfHwgNAogIGNvbnN0IHNhbWVDYXRlZ29yeSA9IFZJREVPUy5maWx0ZXIoKGl0ZW0pID0+IGl0ZW0uaWQgIT09IHZpZGVvLmlkICYmIGl0ZW0uY2F0ZWdvcnkgPT09IHZpZGVvLmNhdGVnb3J5KQogIGNvbnN0IG90aGVycyA9IFZJREVPUy5maWx0ZXIoKGl0ZW0pID0+IGl0ZW0uaWQgIT09IHZpZGVvLmlkICYmIGl0ZW0uY2F0ZWdvcnkgIT09IHZpZGVvLmNhdGVnb3J5KS5zb3J0KAogICAgKGEsIGIpID0+IGIuc2NvcmUgLSBhLnNjb3JlCiAgKQogIHJldHVybiBzYW1lQ2F0ZWdvcnkuY29uY2F0KG90aGVycykuc2xpY2UoMCwgc2l6ZSkKfQoKbW9kdWxlLmV4cG9ydHMgPSB7CiAgdmlkZW9zOiBWSURFT1MsCiAgY2F0ZWdvcmllczogQ0FURUdPUklFUywKICBnZXRCeUlkLAogIGdldEJ5Q2F0ZWdvcnksCiAgZ2V0QmFubmVycywKICBzZWFyY2gsCiAgZ2V0UmVsYXRlZAp9Cg==
+/**
+ * 影片数据源（本地 Mock 数据）
+ * ------------------------------------------------------------------
+ * 说明：正式项目中该文件应替换为 wx.request 拉取的接口数据，
+ * 视频地址需在小程序管理后台「开发设置 - 服务器域名」中配置为合法域名，
+ * 本地调试可在开发者工具中勾选「不校验合法域名」。
+ * 每个播放源均提供备用地址，播放失败时自动切换线路。
+ */
+
+const SOURCE = {
+  sintel: 'https://media.w3.org/2010/05/sintel/trailer.mp4',
+  bunny: 'https://media.w3.org/2010/05/bunny/trailer.mp4',
+  bunnyFull: 'https://media.w3.org/2010/05/bunny/movie.mp4',
+  movie300: 'https://media.w3.org/2010/05/video/movie_300.mp4',
+  w3c: 'https://www.w3schools.com/html/mov_bbb.mp4'
+}
+
+/** 快速构造一集 */
+function episode(id, title, main, backup) {
+  return { id, title, url: SOURCE[main], backup: SOURCE[backup] }
+}
+
+/** 快速构造剧集列表 */
+function series(prefix, count, titles, main, backup) {
+  const list = []
+  for (let i = 0; i < count; i++) {
+    list.push(episode(`${prefix}ep${i + 1}`, titles[i] || `第${i + 1}集`, main, backup))
+  }
+  return list
+}
+
+const VIDEOS = [
+  {
+    id: 'v001',
+    title: '星际回响',
+    subtitle: '当信号穿过三百年，人类终于听见了回声',
+    cover: '/images/covers/c01.jpg',
+    category: 'movie',
+    categoryName: '电影',
+    tags: ['科幻', '冒险'],
+    score: 9.4,
+    year: 2024,
+    region: '中国大陆',
+    duration: 7080,
+    views: 1286000,
+    likes: 52400,
+    badge: '年度科幻巨制',
+    desc:
+      '深空监听站的值班员在一次例行扫描中捕捉到一段重复信号，信号的编码方式与人类七十年前发射的第一颗卫星完全一致。' +
+      '为了确认信号的来源，一支由天体物理学家、语言学家与退役宇航员组成的队伍踏上远征，而他们要在旅程尽头面对的，是一段被刻意隐藏的历史。',
+    episodes: [
+      episode('v001ep1', '正片', 'sintel', 'bunny'),
+      episode('v001ep2', '预告片', 'bunny', 'sintel'),
+      episode('v001ep3', '幕后特辑', 'movie300', 'w3c')
+    ]
+  },
+  {
+    id: 'v002',
+    title: '山谷里的信号',
+    subtitle: '一座即将关闭的广播站，和最后一位守台人',
+    cover: '/images/covers/c02.jpg',
+    category: 'movie',
+    categoryName: '电影',
+    tags: ['剧情', '人文'],
+    score: 8.8,
+    year: 2023,
+    region: '中国大陆',
+    duration: 6240,
+    views: 764000,
+    likes: 23100,
+    badge: '口碑佳作',
+    desc:
+      '在山谷深处的老广播站里，守台人老周已经独自工作了二十七年。当撤站通知下达，他决定在最后一个月里，把过去二十七年收到的点播信件一封一封念完。',
+    episodes: [episode('v002ep1', '正片', 'bunny', 'sintel')]
+  },
+  {
+    id: 'v003',
+    title: '城市漫游者',
+    subtitle: '第一季 · 六个城市，六种活法',
+    cover: '/images/covers/c03.jpg',
+    category: 'series',
+    categoryName: '剧集',
+    tags: ['都市', '群像'],
+    score: 9.1,
+    year: 2024,
+    region: '中国大陆',
+    duration: 2700,
+    views: 2150000,
+    likes: 88600,
+    badge: '热播剧集',
+    desc:
+      '六个陌生人在同一座城市里以不同的方式生活：凌晨四点的早餐摊主、白天写代码夜里跑单的程序员、把天台改造成花园的退休教师。' +
+      '他们的轨迹在某个雨夜交汇，从此彼此的生活都被改写了一点点。',
+    episodes: series('v003', 8, ['雨夜', '天台', '早班', '迷路', '晚高峰', '旧照片', '除夕', '归途'], 'bunnyFull', 'movie300')
+  },
+  {
+    id: 'v004',
+    title: '极地笔记',
+    subtitle: '在零下四十度，记录地球的呼吸',
+    cover: '/images/covers/c04.jpg',
+    category: 'doc',
+    categoryName: '纪录片',
+    tags: ['自然', '科学'],
+    score: 9.6,
+    year: 2023,
+    region: '中国大陆',
+    duration: 3000,
+    views: 986000,
+    likes: 41200,
+    badge: '高分纪录片',
+    desc:
+      '摄制组跟随科考队在南极驻留一百二十天，用延时与微距镜头记录冰盖的移动、极光的生成以及极端环境下生命的韧性。',
+    episodes: series('v004', 4, ['抵达', '冰盖', '极夜', '返航'], 'sintel', 'movie300')
+  },
+  {
+    id: 'v005',
+    title: '夏日大作战',
+    subtitle: '这个夏天，我们决定不回家',
+    cover: '/images/covers/c05.jpg',
+    category: 'anime',
+    categoryName: '动漫',
+    tags: ['青春', '热血'],
+    score: 8.9,
+    year: 2024,
+    region: '日本',
+    duration: 1440,
+    views: 3320000,
+    likes: 152000,
+    badge: '人气动画',
+    desc:
+      '四个高中生在暑假第一天弄丢了社团的活动室钥匙，为了不被解散，他们决定用一个夏天做出属于自己的第一部动画短片。',
+    episodes: series('v005', 6, ['暑假第一天', '分镜', '第一次吵架', '通宵', '试映', '夏天结束'], 'bunny', 'bunnyFull')
+  },
+  {
+    id: 'v006',
+    title: '一分钟料理',
+    subtitle: '下班后，给自己做一顿像样的饭',
+    cover: '/images/covers/c06.jpg',
+    category: 'short',
+    categoryName: '短片',
+    tags: ['生活', '美食'],
+    score: 8.5,
+    year: 2024,
+    region: '中国大陆',
+    duration: 600,
+    views: 1560000,
+    likes: 63400,
+    badge: '下饭短片',
+    desc: '每集一分钟，用最少的厨具完成一道家常菜，附完整配料表与火候提示。',
+    episodes: series('v006', 5, ['番茄鸡蛋面', '葱油拌饭', '蒸蛋羹', '凉拌黄瓜', '一人食火锅'], 'movie300', 'w3c')
+  },
+  {
+    id: 'v007',
+    title: '深海之下',
+    subtitle: '光照不到的地方，生命依然拥挤',
+    cover: '/images/covers/c07.jpg',
+    category: 'doc',
+    categoryName: '纪录片',
+    tags: ['自然', '探索'],
+    score: 9.3,
+    year: 2022,
+    region: '英国',
+    duration: 3300,
+    views: 642000,
+    likes: 27800,
+    badge: '视觉盛宴',
+    desc: '深潜器下潜至四千米，在完全黑暗的海域记录发光生物群落与热液喷口周围的生态系统。',
+    episodes: series('v007', 3, ['下潜', '热液', '上浮'], 'sintel', 'bunny')
+  },
+  {
+    id: 'v008',
+    title: '逆光飞行',
+    subtitle: '一个关于重新起飞的普通故事',
+    cover: '/images/covers/c08.jpg',
+    category: 'movie',
+    categoryName: '电影',
+    tags: ['励志', '剧情'],
+    score: 8.6,
+    year: 2023,
+    region: '中国大陆',
+    duration: 6600,
+    views: 892000,
+    likes: 31500,
+    badge: '治愈推荐',
+    desc: '因伤退役的飞行员回到家乡小镇，在一所航模兴趣班里重新找回了对天空的感觉。',
+    episodes: [episode('v008ep1', '正片', 'movie300', 'sintel')]
+  },
+  {
+    id: 'v009',
+    title: '深夜食堂 · 冬至',
+    subtitle: '一碗热汤，抵得过整个冬天',
+    cover: '/images/covers/c09.jpg',
+    category: 'series',
+    categoryName: '剧集',
+    tags: ['美食', '温情'],
+    score: 9.0,
+    year: 2023,
+    region: '中国大陆',
+    duration: 2400,
+    views: 1180000,
+    likes: 47200,
+    badge: '冬日暖心',
+    desc: '冬至这天，小店比平时晚关门两小时，等的是六个每年只来一次的客人。',
+    episodes: series('v009', 4, ['第一碗', '第二碗', '第三碗', '最后一碗'], 'bunnyFull', 'movie300')
+  },
+  {
+    id: 'v010',
+    title: '机械之心',
+    subtitle: '它学会了修复一切，除了自己',
+    cover: '/images/covers/c10.jpg',
+    category: 'anime',
+    categoryName: '动漫',
+    tags: ['科幻', '治愈'],
+    score: 9.2,
+    year: 2024,
+    region: '日本',
+    duration: 1500,
+    views: 2760000,
+    likes: 121000,
+    badge: '新番必看',
+    desc: '废土之上，一台维修机器人固执地修理着已经没有人使用的城市设施，直到遇见另一个还在运转的同类。',
+    episodes: series('v010', 6, ['苏醒', '路灯', '广播', '同类', '零件', '重启'], 'bunny', 'sintel')
+  },
+  {
+    id: 'v011',
+    title: '山海之间',
+    subtitle: '一条公路，串起一百种生活',
+    cover: '/images/covers/c11.jpg',
+    category: 'doc',
+    categoryName: '纪录片',
+    tags: ['人文', '旅行'],
+    score: 8.7,
+    year: 2022,
+    region: '中国大陆',
+    duration: 2880,
+    views: 452000,
+    likes: 18600,
+    badge: '公路纪录',
+    desc: '沿着一条三千公里的国道，记录沿途的村庄、集市、手艺人与他们的日常。',
+    episodes: series('v011', 4, ['出发', '山', '海', '抵达'], 'movie300', 'bunny')
+  },
+  {
+    id: 'v012',
+    title: '雨夜出租车',
+    subtitle: '今晚的第五位乘客，坐了很久',
+    cover: '/images/covers/c12.jpg',
+    category: 'short',
+    categoryName: '短片',
+    tags: ['悬疑', '短片'],
+    score: 8.4,
+    year: 2024,
+    region: '中国大陆',
+    duration: 780,
+    views: 726000,
+    likes: 29400,
+    badge: '学生短片',
+    desc: '凌晨两点的雨里，出租车司机载上一位不说目的地的乘客，车费表一直在跳。',
+    episodes: [episode('v012ep1', '正片', 'w3c', 'movie300')]
+  }
+]
+
+/** 首页分类 */
+const CATEGORIES = [
+  { key: 'all', name: '推荐' },
+  { key: 'movie', name: '电影' },
+  { key: 'series', name: '剧集' },
+  { key: 'doc', name: '纪录片' },
+  { key: 'anime', name: '动漫' },
+  { key: 'short', name: '短片' }
+]
+
+/** 首页轮播（取评分最高的三部） */
+const BANNER_IDS = ['v001', 'v004', 'v003']
+
+function getById(id) {
+  return VIDEOS.find((item) => item.id === id) || null
+}
+
+function getByCategory(category) {
+  if (!category || category === 'all') return VIDEOS.slice()
+  return VIDEOS.filter((item) => item.category === category)
+}
+
+function getBanners() {
+  return BANNER_IDS.map(getById).filter(Boolean)
+}
+
+/** 关键词搜索：标题 / 标签 / 类型 / 地区 */
+function search(keyword) {
+  const key = String(keyword || '').trim().toLowerCase()
+  if (!key) return []
+  return VIDEOS.filter((item) => {
+    const haystack = [item.title, item.subtitle, item.categoryName, item.region]
+      .concat(item.tags || [])
+      .join(' ')
+      .toLowerCase()
+    return haystack.indexOf(key) >= 0
+  })
+}
+
+/** 相关推荐：同分类优先，不足时用高评分补齐 */
+function getRelated(video, limit) {
+  if (!video) return []
+  const size = limit || 4
+  const sameCategory = VIDEOS.filter((item) => item.id !== video.id && item.category === video.category)
+  const others = VIDEOS.filter((item) => item.id !== video.id && item.category !== video.category).sort(
+    (a, b) => b.score - a.score
+  )
+  return sameCategory.concat(others).slice(0, size)
+}
+
+module.exports = {
+  videos: VIDEOS,
+  categories: CATEGORIES,
+  getById,
+  getByCategory,
+  getBanners,
+  search,
+  getRelated
+}

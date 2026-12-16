@@ -1,1 +1,45 @@
-LyoqCiAqIOinhueVjOW9semZoiAtIOinhumikeaSreaUvuWZqOWwj+eoi+W6jwogKiDlhaXlj6Pmlofku7bvvJrotJ/otKPlhajlsYDliJ3lp4vljJbjgIHlhrflkK/liqjmlbDmja7muIXnkIbkuI7lhajlsYDnirbmgIHnu7TmiqQKICovCmNvbnN0IHN0b3JhZ2UgPSByZXF1aXJlKCcuL3V0aWxzL3N0b3JhZ2UnKQoKQXBwKHsKICBnbG9iYWxEYXRhOiB7CiAgICAvKiog5pyA6L+R5LiA5qyh6L+b5YWl5pKt5pS+6aG155qE5b2x54mH77yM55So5LqO5YiG5Lqr5Y2h54mH5YWc5bqVICovCiAgICBsYXN0VmlkZW86IG51bGwsCiAgICAvKiog57O757uf5L+h5oGv77yM5L6b6aG16Z2i6Ieq6YCC5bqU5L2/55SoICovCiAgICBzdGF0dXNCYXJIZWlnaHQ6IDIwCiAgfSwKCiAgb25MYXVuY2goKSB7CiAgICB0aGlzLmluaXRTeXN0ZW1JbmZvKCkKICAgIHRoaXMuaW5pdExhdW5jaFJlY29yZCgpCiAgICAvLyDmr4/mrKHlhrflkK/liqjmuIXnkIbov4fmnJ/op4LnnIvljoblj7LvvIjpu5jorqTkv53nlZkgMzAg5aSp77yJCiAgICBzdG9yYWdlLnBydW5lRXhwaXJlZEhpc3RvcnkoMzApCiAgfSwKCiAgb25FcnJvcihlcnIpIHsKICAgIC8vIOe7n+S4gOmUmeivr+mHh+mbhu+8jOS+v+S6juWumuS9jee6v+S4iumXrumimAogICAgY29uc29sZS5lcnJvcignW0FwcCBvbkVycm9yXScsIGVycikKICB9LAoKICAvKiog6K+75Y+W56qX5Y+j5L+h5oGv77yM6K6h566X54q25oCB5qCP6auY5bqmICovCiAgaW5pdFN5c3RlbUluZm8oKSB7CiAgICB0cnkgewogICAgICBjb25zdCBpbmZvID0gd3guZ2V0V2luZG93SW5mbyA/IHd4LmdldFdpbmRvd0luZm8oKSA6IHd4LmdldFN5c3RlbUluZm9TeW5jKCkKICAgICAgdGhpcy5nbG9iYWxEYXRhLnN0YXR1c0JhckhlaWdodCA9IGluZm8uc3RhdHVzQmFySGVpZ2h0IHx8IDIwCiAgICB9IGNhdGNoIChlKSB7CiAgICAgIHRoaXMuZ2xvYmFsRGF0YS5zdGF0dXNCYXJIZWlnaHQgPSAyMAogICAgfQogIH0sCgogIC8qKiDorrDlvZXlkK/liqjmrKHmlbDvvIznlKjkuo4i5oiR55qEIumhtemdouWxleekuuS9v+eUqOWkqeaVsCAqLwogIGluaXRMYXVuY2hSZWNvcmQoKSB7CiAgICBjb25zdCBub3cgPSBEYXRlLm5vdygpCiAgICBjb25zdCByZWNvcmQgPSB3eC5nZXRTdG9yYWdlU3luYygnbGF1bmNoX3JlY29yZCcpIHx8IHsgY291bnQ6IDAsIGZpcnN0QXQ6IG5vdyB9CiAgICByZWNvcmQuY291bnQgKz0gMQogICAgcmVjb3JkLmxhc3RBdCA9IG5vdwogICAgd3guc2V0U3RvcmFnZVN5bmMoJ2xhdW5jaF9yZWNvcmQnLCByZWNvcmQpCiAgfQp9KQo=
+/**
+ * 视界影院 - 视频播放器小程序
+ * 入口文件：负责全局初始化、冷启动数据清理与全局状态维护
+ */
+const storage = require('./utils/storage')
+
+App({
+  globalData: {
+    /** 最近一次进入播放页的影片，用于分享卡片兜底 */
+    lastVideo: null,
+    /** 系统信息，供页面自适应使用 */
+    statusBarHeight: 20
+  },
+
+  onLaunch() {
+    this.initSystemInfo()
+    this.initLaunchRecord()
+    // 每次冷启动清理过期观看历史（默认保留 30 天）
+    storage.pruneExpiredHistory(30)
+  },
+
+  onError(err) {
+    // 统一错误采集，便于定位线上问题
+    console.error('[App onError]', err)
+  },
+
+  /** 读取窗口信息，计算状态栏高度 */
+  initSystemInfo() {
+    try {
+      const info = wx.getWindowInfo ? wx.getWindowInfo() : wx.getSystemInfoSync()
+      this.globalData.statusBarHeight = info.statusBarHeight || 20
+    } catch (e) {
+      this.globalData.statusBarHeight = 20
+    }
+  },
+
+  /** 记录启动次数，用于"我的"页面展示使用天数 */
+  initLaunchRecord() {
+    const now = Date.now()
+    const record = wx.getStorageSync('launch_record') || { count: 0, firstAt: now }
+    record.count += 1
+    record.lastAt = now
+    wx.setStorageSync('launch_record', record)
+  }
+})

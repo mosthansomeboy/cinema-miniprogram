@@ -1,1 +1,71 @@
-PHZpZXcgY2xhc3M9InBhZ2UiPgogIDwhLS0g6aG26YOo5YiH5o2iIC0tPgogIDx2aWV3IGNsYXNzPSJ0YWJzIj4KICAgIDx2aWV3IGNsYXNzPSJ0YWIge3t0YWIgPT09ICdoaXN0b3J5JyA/ICd0YWItYWN0aXZlJyA6ICcnfX0iIGJpbmR0YXA9InN3aXRjaFRhYiIgZGF0YS10YWI9Imhpc3RvcnkiPgogICAgICA8dGV4dCBjbGFzcz0idGFiLXRleHQiPuingueci+WOhuWPsjwvdGV4dD4KICAgICAgPHRleHQgY2xhc3M9InRhYi1jb3VudCI+e3toaXN0b3J5Lmxlbmd0aH19PC90ZXh0PgogICAgPC92aWV3PgogICAgPHZpZXcgY2xhc3M9InRhYiB7e3RhYiA9PT0gJ2Zhdm9yaXRlJyA/ICd0YWItYWN0aXZlJyA6ICcnfX0iIGJpbmR0YXA9InN3aXRjaFRhYiIgZGF0YS10YWI9ImZhdm9yaXRlIj4KICAgICAgPHRleHQgY2xhc3M9InRhYi10ZXh0Ij7miJHnmoTmlLbol488L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJ0YWItY291bnQiPnt7ZmF2b3JpdGVzLmxlbmd0aH19PC90ZXh0PgogICAgPC92aWV3PgogIDwvdmlldz4KCiAgPCEtLSDlt6XlhbfmnaEgLS0+CiAgPHZpZXcgY2xhc3M9InRvb2xiYXIiIHd4OmlmPSJ7e3RhYiA9PT0gJ2hpc3RvcnknID8gaGlzdG9yeS5sZW5ndGggOiBmYXZvcml0ZXMubGVuZ3RofX0iPgogICAgPHRleHQgY2xhc3M9InRvb2xiYXItdGV4dCI+CiAgICAgIOWFsSB7e3RhYiA9PT0gJ2hpc3RvcnknID8gaGlzdG9yeS5sZW5ndGggOiBmYXZvcml0ZXMubGVuZ3RofX0g5p2h6K6w5b2VCiAgICA8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0idG9vbGJhci1hY3Rpb24iIGJpbmR0YXA9Im9uQ2xlYXJBbGwiPua4heepujwvdGV4dD4KICA8L3ZpZXc+CgogIDwhLS0g5Y6G5Y+y5YiX6KGoIC0tPgogIDx2aWV3IGNsYXNzPSJsaXN0IiB3eDppZj0ie3t0YWIgPT09ICdoaXN0b3J5JyAmJiBoaXN0b3J5Lmxlbmd0aH19Ij4KICAgIDx2aWV3IGNsYXNzPSJyb3ciIHd4OmZvcj0ie3toaXN0b3J5fX0iIHd4OmtleT0idmlkZW9JZCI+CiAgICAgIDx2aWV3IGNsYXNzPSJyb3ctbWFpbiIgYmluZHRhcD0ib25JdGVtVGFwIiBkYXRhLWlkPSJ7e2l0ZW0udmlkZW9JZH19IiBkYXRhLWVwPSJ7e2l0ZW0uZXBpc29kZUluZGV4fX0iPgogICAgICAgIDx2aWV3IGNsYXNzPSJjb3Zlci1ib3giPgogICAgICAgICAgPGltYWdlIGNsYXNzPSJjb3ZlciIgc3JjPSJ7e2l0ZW0uY292ZXJ9fSIgbW9kZT0iYXNwZWN0RmlsbCIgbGF6eS1sb2FkPSJ7e3RydWV9fSIgLz4KICAgICAgICAgIDx2aWV3IGNsYXNzPSJwcm9ncmVzcyI+PHZpZXcgY2xhc3M9InByb2dyZXNzLWlubmVyIiBzdHlsZT0id2lkdGg6IHt7aXRlbS5wZXJjZW50fX0lIj48L3ZpZXc+PC92aWV3PgogICAgICAgIDwvdmlldz4KICAgICAgICA8dmlldyBjbGFzcz0icm93LWluZm8iPgogICAgICAgICAgPHRleHQgY2xhc3M9InJvdy10aXRsZSI+e3tpdGVtLnRpdGxlfX08L3RleHQ+CiAgICAgICAgICA8dGV4dCBjbGFzcz0icm93LXN1YiI+55yL5YiwIHt7aXRlbS5wcm9ncmVzc1RleHR9fSAvIHt7aXRlbS5kdXJhdGlvblRleHR9fTwvdGV4dD4KICAgICAgICAgIDx0ZXh0IGNsYXNzPSJyb3ctdGltZSI+e3tpdGVtLnRpbWVUZXh0fX08L3RleHQ+CiAgICAgICAgPC92aWV3PgogICAgICA8L3ZpZXc+CiAgICAgIDx2aWV3IGNsYXNzPSJyb3ctZGVsIiBiaW5kdGFwPSJvbkRlbGV0ZSIgZGF0YS1pZD0ie3tpdGVtLnZpZGVvSWR9fSIgZGF0YS10eXBlPSJoaXN0b3J5Ij4KICAgICAgICA8dmlldyBjbGFzcz0iZGVsLWxpbmUiPjwvdmlldz4KICAgICAgICA8dmlldyBjbGFzcz0iZGVsLWxpbmUgZGVsLWxpbmUtMiI+PC92aWV3PgogICAgICA8L3ZpZXc+CiAgICA8L3ZpZXc+CiAgPC92aWV3PgoKICA8IS0tIOaUtuiXj+WIl+ihqCAtLT4KICA8dmlldyBjbGFzcz0ibGlzdCIgd3g6aWY9Int7dGFiID09PSAnZmF2b3JpdGUnICYmIGZhdm9yaXRlcy5sZW5ndGh9fSI+CiAgICA8dmlldyBjbGFzcz0icm93IiB3eDpmb3I9Int7ZmF2b3JpdGVzfX0iIHd4OmtleT0idmlkZW9JZCI+CiAgICAgIDx2aWV3IGNsYXNzPSJyb3ctbWFpbiIgYmluZHRhcD0ib25JdGVtVGFwIiBkYXRhLWlkPSJ7e2l0ZW0udmlkZW9JZH19IiBkYXRhLWVwPSIwIj4KICAgICAgICA8aW1hZ2UgY2xhc3M9ImNvdmVyIGNvdmVyLWZhdiIgc3JjPSJ7e2l0ZW0uY292ZXJ9fSIgbW9kZT0iYXNwZWN0RmlsbCIgbGF6eS1sb2FkPSJ7e3RydWV9fSIgLz4KICAgICAgICA8dmlldyBjbGFzcz0icm93LWluZm8iPgogICAgICAgICAgPHRleHQgY2xhc3M9InJvdy10aXRsZSI+e3tpdGVtLnRpdGxlfX08L3RleHQ+CiAgICAgICAgICA8dmlldyBjbGFzcz0icm93LW1ldGEiPgogICAgICAgICAgICA8dGV4dCBjbGFzcz0icm93LXRhZyIgd3g6aWY9Int7aXRlbS50YWdUZXh0fX0iPnt7aXRlbS50YWdUZXh0fX08L3RleHQ+CiAgICAgICAgICAgIDx0ZXh0IGNsYXNzPSJyb3ctc2NvcmUiPuivhOWIhiB7e2l0ZW0uc2NvcmV9fTwvdGV4dD4KICAgICAgICAgIDwvdmlldz4KICAgICAgICAgIDx0ZXh0IGNsYXNzPSJyb3ctdGltZSI+5pS26JeP5LqOIHt7aXRlbS50aW1lVGV4dH19PC90ZXh0PgogICAgICAgIDwvdmlldz4KICAgICAgPC92aWV3PgogICAgICA8dmlldyBjbGFzcz0icm93LWRlbCIgYmluZHRhcD0ib25EZWxldGUiIGRhdGEtaWQ9Int7aXRlbS52aWRlb0lkfX0iIGRhdGEtdHlwZT0iZmF2b3JpdGUiPgogICAgICAgIDx2aWV3IGNsYXNzPSJkZWwtbGluZSI+PC92aWV3PgogICAgICAgIDx2aWV3IGNsYXNzPSJkZWwtbGluZSBkZWwtbGluZS0yIj48L3ZpZXc+CiAgICAgIDwvdmlldz4KICAgIDwvdmlldz4KICA8L3ZpZXc+CgogIDxlbXB0eS1zdGF0ZQogICAgd3g6aWY9Int7dGFiID09PSAnaGlzdG9yeScgPyAhaGlzdG9yeS5sZW5ndGggOiAhZmF2b3JpdGVzLmxlbmd0aH19IgogICAgdGV4dD0ie3tlbXB0eVRleHR9fSIKICAgIHN1Yj0ie3tlbXB0eVN1Yn19IgogICAgYWN0aW9uLXRleHQ9IuWOu+mmlumhtemAm+mAmyIKICAgIGJpbmQ6YWN0aW9uPSJnb0hvbWUiCiAgLz4KPC92aWV3Pgo=
+<view class="page">
+  <!-- 顶部切换 -->
+  <view class="tabs">
+    <view class="tab {{tab === 'history' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="history">
+      <text class="tab-text">观看历史</text>
+      <text class="tab-count">{{history.length}}</text>
+    </view>
+    <view class="tab {{tab === 'favorite' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="favorite">
+      <text class="tab-text">我的收藏</text>
+      <text class="tab-count">{{favorites.length}}</text>
+    </view>
+  </view>
+
+  <!-- 工具条 -->
+  <view class="toolbar" wx:if="{{tab === 'history' ? history.length : favorites.length}}">
+    <text class="toolbar-text">
+      共 {{tab === 'history' ? history.length : favorites.length}} 条记录
+    </text>
+    <text class="toolbar-action" bindtap="onClearAll">清空</text>
+  </view>
+
+  <!-- 历史列表 -->
+  <view class="list" wx:if="{{tab === 'history' && history.length}}">
+    <view class="row" wx:for="{{history}}" wx:key="videoId">
+      <view class="row-main" bindtap="onItemTap" data-id="{{item.videoId}}" data-ep="{{item.episodeIndex}}">
+        <view class="cover-box">
+          <image class="cover" src="{{item.cover}}" mode="aspectFill" lazy-load="{{true}}" />
+          <view class="progress"><view class="progress-inner" style="width: {{item.percent}}%"></view></view>
+        </view>
+        <view class="row-info">
+          <text class="row-title">{{item.title}}</text>
+          <text class="row-sub">看到 {{item.progressText}} / {{item.durationText}}</text>
+          <text class="row-time">{{item.timeText}}</text>
+        </view>
+      </view>
+      <view class="row-del" bindtap="onDelete" data-id="{{item.videoId}}" data-type="history">
+        <view class="del-line"></view>
+        <view class="del-line del-line-2"></view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 收藏列表 -->
+  <view class="list" wx:if="{{tab === 'favorite' && favorites.length}}">
+    <view class="row" wx:for="{{favorites}}" wx:key="videoId">
+      <view class="row-main" bindtap="onItemTap" data-id="{{item.videoId}}" data-ep="0">
+        <image class="cover cover-fav" src="{{item.cover}}" mode="aspectFill" lazy-load="{{true}}" />
+        <view class="row-info">
+          <text class="row-title">{{item.title}}</text>
+          <view class="row-meta">
+            <text class="row-tag" wx:if="{{item.tagText}}">{{item.tagText}}</text>
+            <text class="row-score">评分 {{item.score}}</text>
+          </view>
+          <text class="row-time">收藏于 {{item.timeText}}</text>
+        </view>
+      </view>
+      <view class="row-del" bindtap="onDelete" data-id="{{item.videoId}}" data-type="favorite">
+        <view class="del-line"></view>
+        <view class="del-line del-line-2"></view>
+      </view>
+    </view>
+  </view>
+
+  <empty-state
+    wx:if="{{tab === 'history' ? !history.length : !favorites.length}}"
+    text="{{emptyText}}"
+    sub="{{emptySub}}"
+    action-text="去首页逛逛"
+    bind:action="goHome"
+  />
+</view>

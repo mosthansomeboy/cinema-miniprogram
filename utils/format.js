@@ -1,1 +1,64 @@
-LyoqCiAqIOmAmueUqOagvOW8j+WMluW3peWFtwogKi8KCi8qKiDnp5IgLT4gbW06c3MgLyBoaDptbTpzcyAqLwpmdW5jdGlvbiBmb3JtYXREdXJhdGlvbihzZWNvbmRzKSB7CiAgY29uc3QgdG90YWwgPSBNYXRoLm1heCgwLCBNYXRoLmZsb29yKE51bWJlcihzZWNvbmRzKSB8fCAwKSkKICBjb25zdCBoID0gTWF0aC5mbG9vcih0b3RhbCAvIDM2MDApCiAgY29uc3QgbSA9IE1hdGguZmxvb3IoKHRvdGFsICUgMzYwMCkgLyA2MCkKICBjb25zdCBzID0gdG90YWwgJSA2MAogIGNvbnN0IHBhZCA9IChuKSA9PiAobiA8IDEwID8gJzAnICsgbiA6ICcnICsgbikKICByZXR1cm4gaCA+IDAgPyBgJHtwYWQoaCl9OiR7cGFkKG0pfToke3BhZChzKX1gIDogYCR7cGFkKG0pfToke3BhZChzKX1gCn0KCi8qKiDnp5IgLT4g5Lit5paH5pe26ZW/77yM5aaCIDHlsI/ml7Y1OOWIhiAqLwpmdW5jdGlvbiBmb3JtYXREdXJhdGlvbkNOKHNlY29uZHMpIHsKICBjb25zdCB0b3RhbCA9IE1hdGgubWF4KDAsIE1hdGguZmxvb3IoTnVtYmVyKHNlY29uZHMpIHx8IDApKQogIGNvbnN0IGggPSBNYXRoLmZsb29yKHRvdGFsIC8gMzYwMCkKICBjb25zdCBtID0gTWF0aC5mbG9vcigodG90YWwgJSAzNjAwKSAvIDYwKQogIGlmIChoID4gMCkgcmV0dXJuIGAke2h95bCP5pe2JHttfeWIhmAKICByZXR1cm4gYCR7bX3liIbpkp9gCn0KCi8qKiDmlbDlrZcgLT4gMS4y5LiHIC8gMy405Lq/ICovCmZ1bmN0aW9uIGZvcm1hdENvdW50KG51bSkgewogIGNvbnN0IG4gPSBOdW1iZXIobnVtKSB8fCAwCiAgaWYgKG4gPj0gMTAwMDAwMDAwKSByZXR1cm4gKG4gLyAxMDAwMDAwMDApLnRvRml4ZWQoMSkgKyAn5Lq/JwogIGlmIChuID49IDEwMDAwKSByZXR1cm4gKG4gLyAxMDAwMCkudG9GaXhlZCgxKSArICfkuIcnCiAgcmV0dXJuIFN0cmluZyhuKQp9CgovKiog5pe26Ze05oizIC0+IDIwMjQtMDYtMTggKi8KZnVuY3Rpb24gZm9ybWF0RGF0ZSh0aW1lc3RhbXApIHsKICBjb25zdCBkID0gbmV3IERhdGUoTnVtYmVyKHRpbWVzdGFtcCkgfHwgRGF0ZS5ub3coKSkKICBjb25zdCBwYWQgPSAobikgPT4gKG4gPCAxMCA/ICcwJyArIG4gOiAnJyArIG4pCiAgcmV0dXJuIGAke2QuZ2V0RnVsbFllYXIoKX0tJHtwYWQoZC5nZXRNb250aCgpICsgMSl9LSR7cGFkKGQuZ2V0RGF0ZSgpKX1gCn0KCi8qKiDml7bpl7TmiLMgLT4g5Yia5YiaIC8gMTLliIbpkp/liY0gLyAz5aSp5YmNIC8gMjAyNC0wNi0xOCAqLwpmdW5jdGlvbiBmb3JtYXRSZWxhdGl2ZSh0aW1lc3RhbXApIHsKICBjb25zdCBkaWZmID0gRGF0ZS5ub3coKSAtIChOdW1iZXIodGltZXN0YW1wKSB8fCAwKQogIGNvbnN0IG1pbnV0ZSA9IDYwICogMTAwMAogIGNvbnN0IGhvdXIgPSA2MCAqIG1pbnV0ZQogIGNvbnN0IGRheSA9IDI0ICogaG91cgogIGlmIChkaWZmIDwgbWludXRlKSByZXR1cm4gJ+WImuWImicKICBpZiAoZGlmZiA8IGhvdXIpIHJldHVybiBNYXRoLmZsb29yKGRpZmYgLyBtaW51dGUpICsgJ+WIhumSn+WJjScKICBpZiAoZGlmZiA8IGRheSkgcmV0dXJuIE1hdGguZmxvb3IoZGlmZiAvIGhvdXIpICsgJ+Wwj+aXtuWJjScKICBpZiAoZGlmZiA8IGRheSAqIDcpIHJldHVybiBNYXRoLmZsb29yKGRpZmYgLyBkYXkpICsgJ+WkqeWJjScKICByZXR1cm4gZm9ybWF0RGF0ZSh0aW1lc3RhbXApCn0KCi8qKiDmlbDlgLzljLrpl7Too4HliaogKi8KZnVuY3Rpb24gY2xhbXAodmFsdWUsIG1pbiwgbWF4KSB7CiAgcmV0dXJuIE1hdGgubWluKE1hdGgubWF4KHZhbHVlLCBtaW4pLCBtYXgpCn0KCm1vZHVsZS5leHBvcnRzID0gewogIGZvcm1hdER1cmF0aW9uLAogIGZvcm1hdER1cmF0aW9uQ04sCiAgZm9ybWF0Q291bnQsCiAgZm9ybWF0RGF0ZSwKICBmb3JtYXRSZWxhdGl2ZSwKICBjbGFtcAp9Cg==
+/**
+ * 通用格式化工具
+ */
+
+/** 秒 -> mm:ss / hh:mm:ss */
+function formatDuration(seconds) {
+  const total = Math.max(0, Math.floor(Number(seconds) || 0))
+  const h = Math.floor(total / 3600)
+  const m = Math.floor((total % 3600) / 60)
+  const s = total % 60
+  const pad = (n) => (n < 10 ? '0' + n : '' + n)
+  return h > 0 ? `${pad(h)}:${pad(m)}:${pad(s)}` : `${pad(m)}:${pad(s)}`
+}
+
+/** 秒 -> 中文时长，如 1小时58分 */
+function formatDurationCN(seconds) {
+  const total = Math.max(0, Math.floor(Number(seconds) || 0))
+  const h = Math.floor(total / 3600)
+  const m = Math.floor((total % 3600) / 60)
+  if (h > 0) return `${h}小时${m}分`
+  return `${m}分钟`
+}
+
+/** 数字 -> 1.2万 / 3.4亿 */
+function formatCount(num) {
+  const n = Number(num) || 0
+  if (n >= 100000000) return (n / 100000000).toFixed(1) + '亿'
+  if (n >= 10000) return (n / 10000).toFixed(1) + '万'
+  return String(n)
+}
+
+/** 时间戳 -> 2024-06-18 */
+function formatDate(timestamp) {
+  const d = new Date(Number(timestamp) || Date.now())
+  const pad = (n) => (n < 10 ? '0' + n : '' + n)
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`
+}
+
+/** 时间戳 -> 刚刚 / 12分钟前 / 3天前 / 2024-06-18 */
+function formatRelative(timestamp) {
+  const diff = Date.now() - (Number(timestamp) || 0)
+  const minute = 60 * 1000
+  const hour = 60 * minute
+  const day = 24 * hour
+  if (diff < minute) return '刚刚'
+  if (diff < hour) return Math.floor(diff / minute) + '分钟前'
+  if (diff < day) return Math.floor(diff / hour) + '小时前'
+  if (diff < day * 7) return Math.floor(diff / day) + '天前'
+  return formatDate(timestamp)
+}
+
+/** 数值区间裁剪 */
+function clamp(value, min, max) {
+  return Math.min(Math.max(value, min), max)
+}
+
+module.exports = {
+  formatDuration,
+  formatDurationCN,
+  formatCount,
+  formatDate,
+  formatRelative,
+  clamp
+}

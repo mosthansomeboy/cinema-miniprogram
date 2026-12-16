@@ -1,1 +1,51 @@
-LmVtcHR5IHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBwYWRkaW5nOiAxMjBycHggNDBycHg7Cn0KCi8qIOeUqCBDU1Mg5Yu+5YuS5LiA5Y+wIuaYvuekuuWZqCLvvIzpgb/lhY3lvJXlhaXpop3lpJblm77niYfotYTmupAgKi8KLmVtcHR5LWljb24gewogIGRpc3BsYXk6IGZsZXg7CiAgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIG1hcmdpbi1ib3R0b206IDMycnB4Owp9CgouZW1wdHktc2NyZWVuIHsKICB3aWR0aDogMTMycnB4OwogIGhlaWdodDogOTJycHg7CiAgYm9yZGVyLXJhZGl1czogMTRycHg7CiAgYm9yZGVyOiA0cnB4IHNvbGlkICMyQzMyM0M7CiAgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDEzNWRlZywgcmdiYSgxMjMsIDk3LCAyNTUsIDAuMTgpLCByZ2JhKDUzLCAyMDAsIDI1NSwgMC4xMikpOwp9CgouZW1wdHktc3RhbmQgewogIHdpZHRoOiA1NnJweDsKICBoZWlnaHQ6IDhycHg7CiAgbWFyZ2luLXRvcDogMTBycHg7CiAgYm9yZGVyLXJhZGl1czogNHJweDsKICBiYWNrZ3JvdW5kOiAjMkMzMjNDOwp9CgouZW1wdHktdGV4dCB7CiAgZm9udC1zaXplOiAyOHJweDsKICBjb2xvcjogI0I0QkFDNjsKfQoKLmVtcHR5LXN1YiB7CiAgbWFyZ2luLXRvcDogMTJycHg7CiAgZm9udC1zaXplOiAyNHJweDsKICBjb2xvcjogIzZDNzI4MDsKICB0ZXh0LWFsaWduOiBjZW50ZXI7Cn0KCi5lbXB0eS1hY3Rpb24gewogIG1hcmdpbi10b3A6IDM2cnB4OwogIHBhZGRpbmc6IDE2cnB4IDQ4cnB4OwogIGJvcmRlci1yYWRpdXM6IDM2cnB4OwogIGZvbnQtc2l6ZTogMjZycHg7CiAgY29sb3I6ICNGRkZGRkY7CiAgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDEzNWRlZywgIzdCNjFGRiwgIzM1QzhGRik7Cn0K
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120rpx 40rpx;
+}
+
+/* 用 CSS 勾勒一台"显示器"，避免引入额外图片资源 */
+.empty-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 32rpx;
+}
+
+.empty-screen {
+  width: 132rpx;
+  height: 92rpx;
+  border-radius: 14rpx;
+  border: 4rpx solid #2C323C;
+  background: linear-gradient(135deg, rgba(123, 97, 255, 0.18), rgba(53, 200, 255, 0.12));
+}
+
+.empty-stand {
+  width: 56rpx;
+  height: 8rpx;
+  margin-top: 10rpx;
+  border-radius: 4rpx;
+  background: #2C323C;
+}
+
+.empty-text {
+  font-size: 28rpx;
+  color: #B4BAC6;
+}
+
+.empty-sub {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: #6C7280;
+  text-align: center;
+}
+
+.empty-action {
+  margin-top: 36rpx;
+  padding: 16rpx 48rpx;
+  border-radius: 36rpx;
+  font-size: 26rpx;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #7B61FF, #35C8FF);
+}

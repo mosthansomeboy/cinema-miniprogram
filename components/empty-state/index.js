@@ -1,1 +1,26 @@
-Q29tcG9uZW50KHsKICBvcHRpb25zOiB7CiAgICBhZGRHbG9iYWxDbGFzczogdHJ1ZQogIH0sCgogIHByb3BlcnRpZXM6IHsKICAgIHRleHQ6IHsKICAgICAgdHlwZTogU3RyaW5nLAogICAgICB2YWx1ZTogJ+aaguaXoOWGheWuuScKICAgIH0sCiAgICBzdWI6IHsKICAgICAgdHlwZTogU3RyaW5nLAogICAgICB2YWx1ZTogJycKICAgIH0sCiAgICBhY3Rpb25UZXh0OiB7CiAgICAgIHR5cGU6IFN0cmluZywKICAgICAgdmFsdWU6ICcnCiAgICB9CiAgfSwKCiAgbWV0aG9kczogewogICAgb25BY3Rpb24oKSB7CiAgICAgIHRoaXMudHJpZ2dlckV2ZW50KCdhY3Rpb24nKQogICAgfQogIH0KfSkK
+Component({
+  options: {
+    addGlobalClass: true
+  },
+
+  properties: {
+    text: {
+      type: String,
+      value: '暂无内容'
+    },
+    sub: {
+      type: String,
+      value: ''
+    },
+    actionText: {
+      type: String,
+      value: ''
+    }
+  },
+
+  methods: {
+    onAction() {
+      this.triggerEvent('action')
+    }
+  }
+})

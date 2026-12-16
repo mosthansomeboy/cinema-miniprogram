@@ -1,1 +1,169 @@
-LmNhcmQgewogIHBvc2l0aW9uOiByZWxhdGl2ZTsKICBtYXJnaW4tYm90dG9tOiAzMnJweDsKICBwYWRkaW5nOiAxOHJweDsKICBib3JkZXItcmFkaXVzOiAyOHJweDsKICBiYWNrZ3JvdW5kOiByZ2JhKDIzLCAyNywgMzQsIDAuOTIpOwogIGJvcmRlcjogMXJweCBzb2xpZCByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMDYpOwogIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjE2cyBlYXNlOwp9CgouY2FyZC1ob3ZlciB7CiAgdHJhbnNmb3JtOiBzY2FsZSgwLjk4NSk7Cn0KCi8qIC0tLS0tLS0tLS0g5bCB6Z2iIC0tLS0tLS0tLS0gKi8KLmNvdmVyLWJveCB7CiAgcG9zaXRpb246IHJlbGF0aXZlOwogIHdpZHRoOiAxMDAlOwogIGhlaWdodDogMzgwcnB4OwogIGJvcmRlci1yYWRpdXM6IDIwcnB4OwogIG92ZXJmbG93OiBoaWRkZW47CiAgYmFja2dyb3VuZDogIzFCMUYyNzsKfQoKLmNvdmVyIHsKICB3aWR0aDogMTAwJTsKICBoZWlnaHQ6IDEwMCU7CiAgZGlzcGxheTogYmxvY2s7Cn0KCi5jb3Zlci1zaGFkZSB7CiAgcG9zaXRpb246IGFic29sdXRlOwogIGxlZnQ6IDA7CiAgcmlnaHQ6IDA7CiAgYm90dG9tOiAwOwogIGhlaWdodDogMTgwcnB4OwogIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxODBkZWcsIHJnYmEoMCwgMCwgMCwgMCkgMCUsIHJnYmEoMCwgMCwgMCwgMC43MikgMTAwJSk7Cn0KCi8qIC0tLS0tLS0tLS0g6K+E5YiG6KeS5qCHIC0tLS0tLS0tLS0gKi8KLnNjb3JlIHsKICBwb3NpdGlvbjogYWJzb2x1dGU7CiAgdG9wOiAxOHJweDsKICBsZWZ0OiAxOHJweDsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgaGVpZ2h0OiA0NHJweDsKICBwYWRkaW5nOiAwIDE2cnB4IDAgMTJycHg7CiAgYm9yZGVyLXJhZGl1czogMjJycHg7CiAgYmFja2dyb3VuZDogcmdiYSgxMiwgMTQsIDE4LCAwLjY4KTsKICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoOHJweCk7Cn0KCi5zY29yZS1zdGFyIHsKICBtYXJnaW4tcmlnaHQ6IDZycHg7CiAgZm9udC1zaXplOiAyMnJweDsKICBsaW5lLWhlaWdodDogMTsKICBjb2xvcjogI0ZGQzI0QjsKfQoKLnNjb3JlLXRleHQgewogIGZvbnQtc2l6ZTogMjRycHg7CiAgZm9udC13ZWlnaHQ6IDYwMDsKICBjb2xvcjogI0ZGQzI0QjsKICBsZXR0ZXItc3BhY2luZzogMC41cnB4Owp9CgovKiAtLS0tLS0tLS0tIOaXtumVvyAtLS0tLS0tLS0tICovCi5kdXJhdGlvbiB7CiAgcG9zaXRpb246IGFic29sdXRlOwogIHJpZ2h0OiAxOHJweDsKICBib3R0b206IDE4cnB4OwogIHBhZGRpbmc6IDRycHggMTRycHg7CiAgYm9yZGVyLXJhZGl1czogMTBycHg7CiAgZm9udC1zaXplOiAyMnJweDsKICBjb2xvcjogI0ZGRkZGRjsKICBiYWNrZ3JvdW5kOiByZ2JhKDAsIDAsIDAsIDAuNik7Cn0KCi8qIC0tLS0tLS0tLS0g5pKt5pS+5oyJ6ZKuIC0tLS0tLS0tLS0gKi8KLnBsYXkgewogIHBvc2l0aW9uOiBhYnNvbHV0ZTsKICB0b3A6IDUwJTsKICBsZWZ0OiA1MCU7CiAgd2lkdGg6IDkycnB4OwogIGhlaWdodDogOTJycHg7CiAgbWFyZ2luOiAtNDZycHggMCAwIC00NnJweDsKICBib3JkZXItcmFkaXVzOiA1MCU7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGp1c3RpZnktY29udGVudDogY2VudGVyOwogIGJhY2tncm91bmQ6IHJnYmEoMjU1LCAyNTUsIDI1NSwgMC4xNik7CiAgYm9yZGVyOiAxcnB4IHNvbGlkIHJnYmEoMjU1LCAyNTUsIDI1NSwgMC40NSk7Cn0KCi5wbGF5LXRyaSB7CiAgd2lkdGg6IDA7CiAgaGVpZ2h0OiAwOwogIG1hcmdpbi1sZWZ0OiA4cnB4OwogIGJvcmRlci10b3A6IDE2cnB4IHNvbGlkIHRyYW5zcGFyZW50OwogIGJvcmRlci1ib3R0b206IDE2cnB4IHNvbGlkIHRyYW5zcGFyZW50OwogIGJvcmRlci1sZWZ0OiAyNHJweCBzb2xpZCAjRkZGRkZGOwp9CgovKiAtLS0tLS0tLS0tIOaWh+acrOS/oeaBryAtLS0tLS0tLS0tICovCi5pbmZvIHsKICBwYWRkaW5nOiAyMHJweCA4cnB4IDhycHg7Cn0KCi50aXRsZSB7CiAgZGlzcGxheTogYmxvY2s7CiAgZm9udC1zaXplOiAzMnJweDsKICBmb250LXdlaWdodDogNjAwOwogIGNvbG9yOiAjRjJGNEY4OwogIGxpbmUtaGVpZ2h0OiAxLjQ7Cn0KCi5tZXRhIHsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgbWFyZ2luLXRvcDogMTBycHg7Cn0KCi50YWcgewogIHBhZGRpbmc6IDJycHggMTJycHg7CiAgYm9yZGVyLXJhZGl1czogNnJweDsKICBmb250LXNpemU6IDIwcnB4OwogIGNvbG9yOiAjQjhBN0ZGOwogIGJhY2tncm91bmQ6IHJnYmEoMTIzLCA5NywgMjU1LCAwLjE2KTsKICBib3JkZXI6IDFycHggc29saWQgcmdiYSgxMjMsIDk3LCAyNTUsIDAuMyk7Cn0KCi5kb3QgewogIG1hcmdpbjogMCAxMHJweDsKICBjb2xvcjogIzRBNTA1QzsKICBmb250LXNpemU6IDIycnB4Owp9CgoubWV0YS10ZXh0IHsKICBmb250LXNpemU6IDIycnB4OwogIGNvbG9yOiAjOEM5M0ExOwp9CgouZGVzYyB7CiAgZGlzcGxheTogYmxvY2s7CiAgbWFyZ2luLXRvcDogMTBycHg7CiAgZm9udC1zaXplOiAyNHJweDsKICBjb2xvcjogIzdDODI4RjsKICBvdmVyZmxvdzogaGlkZGVuOwogIHdoaXRlLXNwYWNlOiBub3dyYXA7CiAgdGV4dC1vdmVyZmxvdzogZWxsaXBzaXM7Cn0KCi8qIC0tLS0tLS0tLS0g5qac5Y2V5bqP5Y+3IC0tLS0tLS0tLS0gKi8KLnJhbmsgewogIHBvc2l0aW9uOiBhYnNvbHV0ZTsKICB0b3A6IDI2cnB4OwogIGxlZnQ6IDI2cnB4OwogIHotaW5kZXg6IDM7CiAgd2lkdGg6IDQ0cnB4OwogIGhlaWdodDogNDRycHg7CiAgbGluZS1oZWlnaHQ6IDQ0cnB4OwogIHRleHQtYWxpZ246IGNlbnRlcjsKICBib3JkZXItcmFkaXVzOiA1MCU7CiAgZm9udC1zaXplOiAyNHJweDsKICBmb250LXdlaWdodDogNzAwOwogIGNvbG9yOiAjMEUxMDE0OwogIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxMzVkZWcsICNGRkQzNkUsICNGRjlGNDUpOwp9Cg==
+.card {
+  position: relative;
+  margin-bottom: 32rpx;
+  padding: 18rpx;
+  border-radius: 28rpx;
+  background: rgba(23, 27, 34, 0.92);
+  border: 1rpx solid rgba(255, 255, 255, 0.06);
+  transition: transform 0.16s ease;
+}
+
+.card-hover {
+  transform: scale(0.985);
+}
+
+/* ---------- 封面 ---------- */
+.cover-box {
+  position: relative;
+  width: 100%;
+  height: 380rpx;
+  border-radius: 20rpx;
+  overflow: hidden;
+  background: #1B1F27;
+}
+
+.cover {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.cover-shade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 180rpx;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.72) 100%);
+}
+
+/* ---------- 评分角标 ---------- */
+.score {
+  position: absolute;
+  top: 18rpx;
+  left: 18rpx;
+  display: flex;
+  align-items: center;
+  height: 44rpx;
+  padding: 0 16rpx 0 12rpx;
+  border-radius: 22rpx;
+  background: rgba(12, 14, 18, 0.68);
+  backdrop-filter: blur(8rpx);
+}
+
+.score-star {
+  margin-right: 6rpx;
+  font-size: 22rpx;
+  line-height: 1;
+  color: #FFC24B;
+}
+
+.score-text {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #FFC24B;
+  letter-spacing: 0.5rpx;
+}
+
+/* ---------- 时长 ---------- */
+.duration {
+  position: absolute;
+  right: 18rpx;
+  bottom: 18rpx;
+  padding: 4rpx 14rpx;
+  border-radius: 10rpx;
+  font-size: 22rpx;
+  color: #FFFFFF;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- 播放按钮 ---------- */
+.play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 92rpx;
+  height: 92rpx;
+  margin: -46rpx 0 0 -46rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1rpx solid rgba(255, 255, 255, 0.45);
+}
+
+.play-tri {
+  width: 0;
+  height: 0;
+  margin-left: 8rpx;
+  border-top: 16rpx solid transparent;
+  border-bottom: 16rpx solid transparent;
+  border-left: 24rpx solid #FFFFFF;
+}
+
+/* ---------- 文本信息 ---------- */
+.info {
+  padding: 20rpx 8rpx 8rpx;
+}
+
+.title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #F2F4F8;
+  line-height: 1.4;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  margin-top: 10rpx;
+}
+
+.tag {
+  padding: 2rpx 12rpx;
+  border-radius: 6rpx;
+  font-size: 20rpx;
+  color: #B8A7FF;
+  background: rgba(123, 97, 255, 0.16);
+  border: 1rpx solid rgba(123, 97, 255, 0.3);
+}
+
+.dot {
+  margin: 0 10rpx;
+  color: #4A505C;
+  font-size: 22rpx;
+}
+
+.meta-text {
+  font-size: 22rpx;
+  color: #8C93A1;
+}
+
+.desc {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #7C828F;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* ---------- 榜单序号 ---------- */
+.rank {
+  position: absolute;
+  top: 26rpx;
+  left: 26rpx;
+  z-index: 3;
+  width: 44rpx;
+  height: 44rpx;
+  line-height: 44rpx;
+  text-align: center;
+  border-radius: 50%;
+  font-size: 24rpx;
+  font-weight: 700;
+  color: #0E1014;
+  background: linear-gradient(135deg, #FFD36E, #FF9F45);
+}

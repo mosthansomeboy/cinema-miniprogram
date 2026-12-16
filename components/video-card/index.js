@@ -1,1 +1,49 @@
-Y29uc3QgeyBmb3JtYXREdXJhdGlvbkNOLCBmb3JtYXRDb3VudCB9ID0gcmVxdWlyZSgnLi4vLi4vdXRpbHMvZm9ybWF0JykKCkNvbXBvbmVudCh7CiAgb3B0aW9uczogewogICAgYWRkR2xvYmFsQ2xhc3M6IHRydWUKICB9LAoKICBwcm9wZXJ0aWVzOiB7CiAgICB2aWRlbzogewogICAgICB0eXBlOiBPYmplY3QsCiAgICAgIHZhbHVlOiBudWxsCiAgICB9LAogICAgLyoqIOaYr+WQpuWxleekuuW3puS+p+aOkuWQjeW6j+WPtyAqLwogICAgcmFuazogewogICAgICB0eXBlOiBOdW1iZXIsCiAgICAgIHZhbHVlOiAwCiAgICB9CiAgfSwKCiAgZGF0YTogewogICAgZHVyYXRpb25UZXh0OiAnJywKICAgIHZpZXdzVGV4dDogJycsCiAgICBzY29yZVRleHQ6ICcnLAogICAgdGFnVGV4dDogJycKICB9LAoKICBvYnNlcnZlcnM6IHsKICAgIHZpZGVvKHZpZGVvKSB7CiAgICAgIGlmICghdmlkZW8pIHJldHVybgogICAgICB0aGlzLnNldERhdGEoewogICAgICAgIGR1cmF0aW9uVGV4dDogZm9ybWF0RHVyYXRpb25DTih2aWRlby5kdXJhdGlvbiksCiAgICAgICAgdmlld3NUZXh0OiBmb3JtYXRDb3VudCh2aWRlby52aWV3cyksCiAgICAgICAgc2NvcmVUZXh0OiBOdW1iZXIodmlkZW8uc2NvcmUgfHwgMCkudG9GaXhlZCgxKSwKICAgICAgICB0YWdUZXh0OiAodmlkZW8udGFncyAmJiB2aWRlby50YWdzWzBdKSB8fCB2aWRlby5jYXRlZ29yeU5hbWUgfHwgJycKICAgICAgfSkKICAgIH0KICB9LAoKICBtZXRob2RzOiB7CiAgICAvKiog54K55Ye75Y2h54mH6L+b5YWl5pKt5pS+6aG1ICovCiAgICBvblRhcCgpIHsKICAgICAgY29uc3QgeyB2aWRlbyB9ID0gdGhpcy5kYXRhCiAgICAgIGlmICghdmlkZW8pIHJldHVybgogICAgICB3eC5uYXZpZ2F0ZVRvKHsKICAgICAgICB1cmw6IGAvcGFnZXMvcGxheS9wbGF5P2lkPSR7dmlkZW8uaWR9YAogICAgICB9KQogICAgfQogIH0KfSkK
+const { formatDurationCN, formatCount } = require('../../utils/format')
+
+Component({
+  options: {
+    addGlobalClass: true
+  },
+
+  properties: {
+    video: {
+      type: Object,
+      value: null
+    },
+    /** 是否展示左侧排名序号 */
+    rank: {
+      type: Number,
+      value: 0
+    }
+  },
+
+  data: {
+    durationText: '',
+    viewsText: '',
+    scoreText: '',
+    tagText: ''
+  },
+
+  observers: {
+    video(video) {
+      if (!video) return
+      this.setData({
+        durationText: formatDurationCN(video.duration),
+        viewsText: formatCount(video.views),
+        scoreText: Number(video.score || 0).toFixed(1),
+        tagText: (video.tags && video.tags[0]) || video.categoryName || ''
+      })
+    }
+  },
+
+  methods: {
+    /** 点击卡片进入播放页 */
+    onTap() {
+      const { video } = this.data
+      if (!video) return
+      wx.navigateTo({
+        url: `/pages/play/play?id=${video.id}`
+      })
+    }
+  }
+})

@@ -1,1 +1,166 @@
-LyoqCiAqIOacrOWcsOWtmOWCqOWwgeijhe+8muingueci+WOhuWPsiAvIOaUtuiXjyAvIOaQnOe0ouWOhuWPsgogKiDnu5/kuIDlnKjov5nph4zlgZrljrvph43jgIHlrrnph4/kuIrpmZDkuI7ov4fmnJ/muIXnkIbvvIzpgb/lhY3lkITpobXpnaLph43lpI3lrp7njrAKICovCmNvbnN0IEhJU1RPUllfS0VZID0gJ3dhdGNoX2hpc3RvcnknCmNvbnN0IEZBVk9SSVRFX0tFWSA9ICdmYXZvcml0ZV9saXN0Jwpjb25zdCBTRUFSQ0hfS0VZID0gJ3NlYXJjaF9oaXN0b3J5JwoKY29uc3QgSElTVE9SWV9MSU1JVCA9IDYwCmNvbnN0IEZBVk9SSVRFX0xJTUlUID0gMjAwCmNvbnN0IFNFQVJDSF9MSU1JVCA9IDEyCgovKiog5a6J5YWo6K+75Y+W5pWw57uE77yM6ISP5pWw5o2u55u05o6l5Lii5byDICovCmZ1bmN0aW9uIHJlYWRBcnJheShrZXkpIHsKICB0cnkgewogICAgY29uc3QgdmFsdWUgPSB3eC5nZXRTdG9yYWdlU3luYyhrZXkpCiAgICByZXR1cm4gQXJyYXkuaXNBcnJheSh2YWx1ZSkgPyB2YWx1ZSA6IFtdCiAgfSBjYXRjaCAoZSkgewogICAgY29uc29sZS53YXJuKCdbc3RvcmFnZV0gcmVhZCBmYWlsJywga2V5LCBlKQogICAgcmV0dXJuIFtdCiAgfQp9CgpmdW5jdGlvbiB3cml0ZUFycmF5KGtleSwgbGlzdCkgewogIHRyeSB7CiAgICB3eC5zZXRTdG9yYWdlU3luYyhrZXksIGxpc3QpCiAgfSBjYXRjaCAoZSkgewogICAgY29uc29sZS53YXJuKCdbc3RvcmFnZV0gd3JpdGUgZmFpbCcsIGtleSwgZSkKICB9Cn0KCi8qIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g6KeC55yL5Y6G5Y+yIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gKi8KCi8qKiDor7vlj5blhajpg6jljoblj7LvvIjmjInmm7TmlrDml7bpl7TlgJLluo/vvIkgKi8KZnVuY3Rpb24gZ2V0SGlzdG9yeSgpIHsKICByZXR1cm4gcmVhZEFycmF5KEhJU1RPUllfS0VZKS5zb3J0KChhLCBiKSA9PiBiLnVwZGF0ZWRBdCAtIGEudXBkYXRlZEF0KQp9CgovKiog5p+l6K+i5p+Q6YOo5b2x54mH55qE6KeC55yL6K6w5b2VICovCmZ1bmN0aW9uIGZpbmRIaXN0b3J5KHZpZGVvSWQpIHsKICByZXR1cm4gZ2V0SGlzdG9yeSgpLmZpbmQoKGl0ZW0pID0+IGl0ZW0udmlkZW9JZCA9PT0gdmlkZW9JZCkgfHwgbnVsbAp9CgovKioKICog5YaZ5YWlIC8g5pu05paw5LiA5p2h6KeC55yL6K6w5b2VCiAqIEBwYXJhbSB7b2JqZWN0fSBwYXlsb2FkIHsgdmlkZW9JZCwgdGl0bGUsIGNvdmVyLCBlcGlzb2RlSW5kZXgsIGVwaXNvZGVUaXRsZSwgcHJvZ3Jlc3MsIGR1cmF0aW9uIH0KICovCmZ1bmN0aW9uIHVwc2VydEhpc3RvcnkocGF5bG9hZCkgewogIGlmICghcGF5bG9hZCB8fCAhcGF5bG9hZC52aWRlb0lkKSByZXR1cm4KICBjb25zdCBsaXN0ID0gcmVhZEFycmF5KEhJU1RPUllfS0VZKS5maWx0ZXIoKGl0ZW0pID0+IGl0ZW0udmlkZW9JZCAhPT0gcGF5bG9hZC52aWRlb0lkKQogIGxpc3QudW5zaGlmdCh7CiAgICB2aWRlb0lkOiBwYXlsb2FkLnZpZGVvSWQsCiAgICB0aXRsZTogcGF5bG9hZC50aXRsZSB8fCAnJywKICAgIGNvdmVyOiBwYXlsb2FkLmNvdmVyIHx8ICcnLAogICAgZXBpc29kZUluZGV4OiBwYXlsb2FkLmVwaXNvZGVJbmRleCB8fCAwLAogICAgZXBpc29kZVRpdGxlOiBwYXlsb2FkLmVwaXNvZGVUaXRsZSB8fCAnJywKICAgIHByb2dyZXNzOiBNYXRoLm1heCgwLCBNYXRoLmZsb29yKHBheWxvYWQucHJvZ3Jlc3MgfHwgMCkpLAogICAgZHVyYXRpb246IE1hdGgubWF4KDAsIE1hdGguZmxvb3IocGF5bG9hZC5kdXJhdGlvbiB8fCAwKSksCiAgICB1cGRhdGVkQXQ6IERhdGUubm93KCkKICB9KQogIHdyaXRlQXJyYXkoSElTVE9SWV9LRVksIGxpc3Quc2xpY2UoMCwgSElTVE9SWV9MSU1JVCkpCn0KCi8qKiDlj6rmm7TmlrDmkq3mlL7ov5vluqbvvIzkuI3mlLnlj5jmjpLluo/vvIjnlKjkuo4gdGltZXVwZGF0ZSDpq5jpopHlhpnlhaXvvIkgKi8KZnVuY3Rpb24gdXBkYXRlUHJvZ3Jlc3ModmlkZW9JZCwgcHJvZ3Jlc3MsIGR1cmF0aW9uKSB7CiAgY29uc3QgbGlzdCA9IHJlYWRBcnJheShISVNUT1JZX0tFWSkKICBjb25zdCB0YXJnZXQgPSBsaXN0LmZpbmQoKGl0ZW0pID0+IGl0ZW0udmlkZW9JZCA9PT0gdmlkZW9JZCkKICBpZiAoIXRhcmdldCkgcmV0dXJuCiAgdGFyZ2V0LnByb2dyZXNzID0gTWF0aC5tYXgoMCwgTWF0aC5mbG9vcihwcm9ncmVzcyB8fCAwKSkKICB0YXJnZXQuZHVyYXRpb24gPSBNYXRoLm1heCgwLCBNYXRoLmZsb29yKGR1cmF0aW9uIHx8IHRhcmdldC5kdXJhdGlvbiB8fCAwKSkKICB3cml0ZUFycmF5KEhJU1RPUllfS0VZLCBsaXN0KQp9CgovKiog5Yig6Zmk5Y2V5p2h5Y6G5Y+yICovCmZ1bmN0aW9uIHJlbW92ZUhpc3RvcnkodmlkZW9JZCkgewogIHdyaXRlQXJyYXkoCiAgICBISVNUT1JZX0tFWSwKICAgIHJlYWRBcnJheShISVNUT1JZX0tFWSkuZmlsdGVyKChpdGVtKSA9PiBpdGVtLnZpZGVvSWQgIT09IHZpZGVvSWQpCiAgKQp9CgovKiog5riF56m65Y6G5Y+yICovCmZ1bmN0aW9uIGNsZWFySGlzdG9yeSgpIHsKICB3eC5yZW1vdmVTdG9yYWdlU3luYyhISVNUT1JZX0tFWSkKfQoKLyoqIOa4heeQhui2hei/hyBOIOWkqeeahOWOhuWPsuiusOW9lSAqLwpmdW5jdGlvbiBwcnVuZUV4cGlyZWRIaXN0b3J5KGRheXMpIHsKICBjb25zdCBkZWFkbGluZSA9IERhdGUubm93KCkgLSAoTnVtYmVyKGRheXMpIHx8IDMwKSAqIDI0ICogNjAgKiA2MCAqIDEwMDAKICBjb25zdCBsaXN0ID0gcmVhZEFycmF5KEhJU1RPUllfS0VZKS5maWx0ZXIoKGl0ZW0pID0+IGl0ZW0udXBkYXRlZEF0ID49IGRlYWRsaW5lKQogIHdyaXRlQXJyYXkoSElTVE9SWV9LRVksIGxpc3QpCn0KCi8qIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5pS26JePIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gKi8KCmZ1bmN0aW9uIGdldEZhdm9yaXRlcygpIHsKICByZXR1cm4gcmVhZEFycmF5KEZBVk9SSVRFX0tFWSkuc29ydCgoYSwgYikgPT4gYi5jcmVhdGVkQXQgLSBhLmNyZWF0ZWRBdCkKfQoKZnVuY3Rpb24gaXNGYXZvcml0ZSh2aWRlb0lkKSB7CiAgcmV0dXJuIGdldEZhdm9yaXRlcygpLnNvbWUoKGl0ZW0pID0+IGl0ZW0udmlkZW9JZCA9PT0gdmlkZW9JZCkKfQoKLyoqCiAqIOWIh+aNouaUtuiXj+eKtuaAgQogKiBAcmV0dXJucyB7Ym9vbGVhbn0g5YiH5o2i5ZCO55qE5pS26JeP54q25oCB77yMdHJ1ZSDooajnpLrlt7LmlLbol48KICovCmZ1bmN0aW9uIHRvZ2dsZUZhdm9yaXRlKHZpZGVvKSB7CiAgaWYgKCF2aWRlbyB8fCAhdmlkZW8uaWQpIHJldHVybiBmYWxzZQogIGNvbnN0IGxpc3QgPSByZWFkQXJyYXkoRkFWT1JJVEVfS0VZKQogIGNvbnN0IGluZGV4ID0gbGlzdC5maW5kSW5kZXgoKGl0ZW0pID0+IGl0ZW0udmlkZW9JZCA9PT0gdmlkZW8uaWQpCiAgaWYgKGluZGV4ID49IDApIHsKICAgIGxpc3Quc3BsaWNlKGluZGV4LCAxKQogICAgd3JpdGVBcnJheShGQVZPUklURV9LRVksIGxpc3QpCiAgICByZXR1cm4gZmFsc2UKICB9CiAgbGlzdC51bnNoaWZ0KHsKICAgIHZpZGVvSWQ6IHZpZGVvLmlkLAogICAgdGl0bGU6IHZpZGVvLnRpdGxlLAogICAgY292ZXI6IHZpZGVvLmNvdmVyLAogICAgc2NvcmU6IHZpZGVvLnNjb3JlLAogICAgdGFnczogdmlkZW8udGFncyB8fCBbXSwKICAgIGNyZWF0ZWRBdDogRGF0ZS5ub3coKQogIH0pCiAgd3JpdGVBcnJheShGQVZPUklURV9LRVksIGxpc3Quc2xpY2UoMCwgRkFWT1JJVEVfTElNSVQpKQogIHJldHVybiB0cnVlCn0KCmZ1bmN0aW9uIGNsZWFyRmF2b3JpdGVzKCkgewogIHd4LnJlbW92ZVN0b3JhZ2VTeW5jKEZBVk9SSVRFX0tFWSkKfQoKLyogLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDmkJzntKLljoblj7IgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSAqLwoKZnVuY3Rpb24gZ2V0U2VhcmNoSGlzdG9yeSgpIHsKICByZXR1cm4gcmVhZEFycmF5KFNFQVJDSF9LRVkpCn0KCmZ1bmN0aW9uIGFkZFNlYXJjaEhpc3Rvcnkoa2V5d29yZCkgewogIGNvbnN0IHdvcmQgPSBTdHJpbmcoa2V5d29yZCB8fCAnJykudHJpbSgpCiAgaWYgKCF3b3JkKSByZXR1cm4KICBjb25zdCBsaXN0ID0gcmVhZEFycmF5KFNFQVJDSF9LRVkpLmZpbHRlcigoaXRlbSkgPT4gaXRlbSAhPT0gd29yZCkKICBsaXN0LnVuc2hpZnQod29yZCkKICB3cml0ZUFycmF5KFNFQVJDSF9LRVksIGxpc3Quc2xpY2UoMCwgU0VBUkNIX0xJTUlUKSkKfQoKZnVuY3Rpb24gY2xlYXJTZWFyY2hIaXN0b3J5KCkgewogIHd4LnJlbW92ZVN0b3JhZ2VTeW5jKFNFQVJDSF9LRVkpCn0KCm1vZHVsZS5leHBvcnRzID0gewogIGdldEhpc3RvcnksCiAgZmluZEhpc3RvcnksCiAgdXBzZXJ0SGlzdG9yeSwKICB1cGRhdGVQcm9ncmVzcywKICByZW1vdmVIaXN0b3J5LAogIGNsZWFySGlzdG9yeSwKICBwcnVuZUV4cGlyZWRIaXN0b3J5LAogIGdldEZhdm9yaXRlcywKICBpc0Zhdm9yaXRlLAogIHRvZ2dsZUZhdm9yaXRlLAogIGNsZWFyRmF2b3JpdGVzLAogIGdldFNlYXJjaEhpc3RvcnksCiAgYWRkU2VhcmNoSGlzdG9yeSwKICBjbGVhclNlYXJjaEhpc3RvcnkKfQo=
+/**
+ * 本地存储封装：观看历史 / 收藏 / 搜索历史
+ * 统一在这里做去重、容量上限与过期清理，避免各页面重复实现
+ */
+const HISTORY_KEY = 'watch_history'
+const FAVORITE_KEY = 'favorite_list'
+const SEARCH_KEY = 'search_history'
+
+const HISTORY_LIMIT = 60
+const FAVORITE_LIMIT = 200
+const SEARCH_LIMIT = 12
+
+/** 安全读取数组，脏数据直接丢弃 */
+function readArray(key) {
+  try {
+    const value = wx.getStorageSync(key)
+    return Array.isArray(value) ? value : []
+  } catch (e) {
+    console.warn('[storage] read fail', key, e)
+    return []
+  }
+}
+
+function writeArray(key, list) {
+  try {
+    wx.setStorageSync(key, list)
+  } catch (e) {
+    console.warn('[storage] write fail', key, e)
+  }
+}
+
+/* ------------------------- 观看历史 ------------------------- */
+
+/** 读取全部历史（按更新时间倒序） */
+function getHistory() {
+  return readArray(HISTORY_KEY).sort((a, b) => b.updatedAt - a.updatedAt)
+}
+
+/** 查询某部影片的观看记录 */
+function findHistory(videoId) {
+  return getHistory().find((item) => item.videoId === videoId) || null
+}
+
+/**
+ * 写入 / 更新一条观看记录
+ * @param {object} payload { videoId, title, cover, episodeIndex, episodeTitle, progress, duration }
+ */
+function upsertHistory(payload) {
+  if (!payload || !payload.videoId) return
+  const list = readArray(HISTORY_KEY).filter((item) => item.videoId !== payload.videoId)
+  list.unshift({
+    videoId: payload.videoId,
+    title: payload.title || '',
+    cover: payload.cover || '',
+    episodeIndex: payload.episodeIndex || 0,
+    episodeTitle: payload.episodeTitle || '',
+    progress: Math.max(0, Math.floor(payload.progress || 0)),
+    duration: Math.max(0, Math.floor(payload.duration || 0)),
+    updatedAt: Date.now()
+  })
+  writeArray(HISTORY_KEY, list.slice(0, HISTORY_LIMIT))
+}
+
+/** 只更新播放进度，不改变排序（用于 timeupdate 高频写入） */
+function updateProgress(videoId, progress, duration) {
+  const list = readArray(HISTORY_KEY)
+  const target = list.find((item) => item.videoId === videoId)
+  if (!target) return
+  target.progress = Math.max(0, Math.floor(progress || 0))
+  target.duration = Math.max(0, Math.floor(duration || target.duration || 0))
+  writeArray(HISTORY_KEY, list)
+}
+
+/** 删除单条历史 */
+function removeHistory(videoId) {
+  writeArray(
+    HISTORY_KEY,
+    readArray(HISTORY_KEY).filter((item) => item.videoId !== videoId)
+  )
+}
+
+/** 清空历史 */
+function clearHistory() {
+  wx.removeStorageSync(HISTORY_KEY)
+}
+
+/** 清理超过 N 天的历史记录 */
+function pruneExpiredHistory(days) {
+  const deadline = Date.now() - (Number(days) || 30) * 24 * 60 * 60 * 1000
+  const list = readArray(HISTORY_KEY).filter((item) => item.updatedAt >= deadline)
+  writeArray(HISTORY_KEY, list)
+}
+
+/* ------------------------- 收藏 ------------------------- */
+
+function getFavorites() {
+  return readArray(FAVORITE_KEY).sort((a, b) => b.createdAt - a.createdAt)
+}
+
+function isFavorite(videoId) {
+  return getFavorites().some((item) => item.videoId === videoId)
+}
+
+/**
+ * 切换收藏状态
+ * @returns {boolean} 切换后的收藏状态，true 表示已收藏
+ */
+function toggleFavorite(video) {
+  if (!video || !video.id) return false
+  const list = readArray(FAVORITE_KEY)
+  const index = list.findIndex((item) => item.videoId === video.id)
+  if (index >= 0) {
+    list.splice(index, 1)
+    writeArray(FAVORITE_KEY, list)
+    return false
+  }
+  list.unshift({
+    videoId: video.id,
+    title: video.title,
+    cover: video.cover,
+    score: video.score,
+    tags: video.tags || [],
+    createdAt: Date.now()
+  })
+  writeArray(FAVORITE_KEY, list.slice(0, FAVORITE_LIMIT))
+  return true
+}
+
+function clearFavorites() {
+  wx.removeStorageSync(FAVORITE_KEY)
+}
+
+/* ------------------------- 搜索历史 ------------------------- */
+
+function getSearchHistory() {
+  return readArray(SEARCH_KEY)
+}
+
+function addSearchHistory(keyword) {
+  const word = String(keyword || '').trim()
+  if (!word) return
+  const list = readArray(SEARCH_KEY).filter((item) => item !== word)
+  list.unshift(word)
+  writeArray(SEARCH_KEY, list.slice(0, SEARCH_LIMIT))
+}
+
+function clearSearchHistory() {
+  wx.removeStorageSync(SEARCH_KEY)
+}
+
+module.exports = {
+  getHistory,
+  findHistory,
+  upsertHistory,
+  updateProgress,
+  removeHistory,
+  clearHistory,
+  pruneExpiredHistory,
+  getFavorites,
+  isFavorite,
+  toggleFavorite,
+  clearFavorites,
+  getSearchHistory,
+  addSearchHistory,
+  clearSearchHistory
+}

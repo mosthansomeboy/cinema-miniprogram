@@ -1,1 +1,175 @@
-PHZpZXcgY2xhc3M9InBhZ2UiIHd4OmlmPSJ7e3ZpZGVvfX0iPgogIDwhLS0gPT09PT09PT09PT09IOaSreaUvuWZqCA9PT09PT09PT09PT0gLS0+CiAgPHZpZXcgY2xhc3M9InBsYXllciI+CiAgICA8dmlkZW8KICAgICAgaWQ9InBsYXllciIKICAgICAgY2xhc3M9InZpZGVvIgogICAgICBzcmM9Int7c3JjfX0iCiAgICAgIHBvc3Rlcj0ie3twb3N0ZXJ9fSIKICAgICAgYXV0b3BsYXk9Int7YXV0b3BsYXl9fSIKICAgICAgaW5pdGlhbC10aW1lPSJ7e2luaXRpYWxUaW1lfX0iCiAgICAgIGNvbnRyb2xzPSJ7e2ZhbHNlfX0iCiAgICAgIHNob3ctY2VudGVyLXBsYXktYnRuPSJ7e2ZhbHNlfX0iCiAgICAgIHNob3ctZnVsbHNjcmVlbi1idG49Int7ZmFsc2V9fSIKICAgICAgb2JqZWN0LWZpdD0iY29udGFpbiIKICAgICAgZW5hYmxlLXByb2dyZXNzLWdlc3R1cmU9Int7ZmFsc2V9fSIKICAgICAgYmluZHBsYXk9Im9uUGxheSIKICAgICAgYmluZHBhdXNlPSJvblBhdXNlIgogICAgICBiaW5kdGltZXVwZGF0ZT0ib25UaW1lVXBkYXRlIgogICAgICBiaW5kZW5kZWQ9Im9uRW5kZWQiCiAgICAgIGJpbmRlcnJvcj0ib25FcnJvciIKICAgICAgYmluZGxvYWRlZG1ldGFkYXRhPSJvbkxvYWRlZE1ldGFkYXRhIgogICAgICBiaW5kd2FpdGluZz0ib25XYWl0aW5nIgogICAgICBiaW5kcHJvZ3Jlc3M9Im9uUHJvZ3Jlc3NVcGRhdGUiCiAgICAgIGJpbmR0YXA9Im9uVGFwVmlkZW8iCiAgICA+PC92aWRlbz4KCiAgICA8IS0tIOaaguWBnOaXtuWxleekuuS4reWkruaSreaUvuaMiemSriAtLT4KICAgIDx2aWV3IGNsYXNzPSJjZW50ZXItbGF5ZXIiIHd4OmlmPSJ7eyFwbGF5aW5nfX0iIGJpbmR0YXA9InRvZ2dsZVBsYXkiPgogICAgICA8dmlldyBjbGFzcz0iY2VudGVyLWJ0biI+CiAgICAgICAgPHZpZXcgY2xhc3M9ImNlbnRlci10cmkiPjwvdmlldz4KICAgICAgPC92aWV3PgogICAgPC92aWV3PgoKICAgIDx2aWV3IGNsYXNzPSJjb3JuZXItdGlwIj57e3F1YWxpdHlUZXh0fX0gwrcge3tyYXRlVGV4dH19PC92aWV3PgogIDwvdmlldz4KCiAgPCEtLSA9PT09PT09PT09PT0g6Ieq5a6a5LmJ5o6n5Yi25p2hID09PT09PT09PT09PSAtLT4KICA8dmlldyBjbGFzcz0iY3RybCI+CiAgICA8dmlldyBjbGFzcz0idGltZS1yb3ciPgogICAgICA8dGV4dCBjbGFzcz0idGltZSI+e3tjdXJyZW50VGV4dH19PC90ZXh0PgogICAgICA8c2xpZGVyCiAgICAgICAgY2xhc3M9InNsaWRlciIKICAgICAgICBtaW49IjAiCiAgICAgICAgbWF4PSIxMDAiCiAgICAgICAgdmFsdWU9Int7cGVyY2VudH19IgogICAgICAgIGFjdGl2ZUNvbG9yPSIjN0I2MUZGIgogICAgICAgIGJhY2tncm91bmRDb2xvcj0icmdiYSgyNTUsMjU1LDI1NSwwLjE0KSIKICAgICAgICBibG9jay1jb2xvcj0iI0ZGRkZGRiIKICAgICAgICBibG9jay1zaXplPSIxMiIKICAgICAgICBiaW5kY2hhbmdlPSJvblNlZWsiCiAgICAgIC8+CiAgICAgIDx0ZXh0IGNsYXNzPSJ0aW1lIj57e2R1cmF0aW9uVGV4dH19PC90ZXh0PgogICAgPC92aWV3PgoKICAgIDx2aWV3IGNsYXNzPSJidG4tcm93Ij4KICAgICAgPHZpZXcgY2xhc3M9ImN0cmwtYnRuIiBiaW5kdGFwPSJ0b2dnbGVQbGF5Ij4KICAgICAgICA8dmlldyBjbGFzcz0iaWNvbi1wbGF5IiB3eDppZj0ie3shcGxheWluZ319Ij48L3ZpZXc+CiAgICAgICAgPHZpZXcgY2xhc3M9Imljb24tcGF1c2UiIHd4OmVsc2U+CiAgICAgICAgICA8dmlldyBjbGFzcz0icGF1c2UtYmFyIj48L3ZpZXc+CiAgICAgICAgICA8dmlldyBjbGFzcz0icGF1c2UtYmFyIj48L3ZpZXc+CiAgICAgICAgPC92aWV3PgogICAgICAgIDx0ZXh0IGNsYXNzPSJjdHJsLXRleHQiPnt7cGxheWluZyA/ICfmmoLlgZwnIDogJ+aSreaUvid9fTwvdGV4dD4KICAgICAgPC92aWV3PgoKICAgICAgPHZpZXcgY2xhc3M9ImN0cmwtYnRuIiBiaW5kdGFwPSJvblJhdGVUYXAiPgogICAgICAgIDx0ZXh0IGNsYXNzPSJjdHJsLXZhbHVlIj57e3JhdGVUZXh0fX08L3RleHQ+CiAgICAgICAgPHRleHQgY2xhc3M9ImN0cmwtc3ViIj7lgI3pgJ88L3RleHQ+CiAgICAgIDwvdmlldz4KCiAgICAgIDx2aWV3IGNsYXNzPSJjdHJsLWJ0biIgYmluZHRhcD0ib25RdWFsaXR5VGFwIj4KICAgICAgICA8dGV4dCBjbGFzcz0iY3RybC12YWx1ZSI+e3txdWFsaXR5VGV4dH19PC90ZXh0PgogICAgICAgIDx0ZXh0IGNsYXNzPSJjdHJsLXN1YiI+5riF5pmw5bqmPC90ZXh0PgogICAgICA8L3ZpZXc+CgogICAgICA8dmlldyBjbGFzcz0iY3RybC1idG4iIGJpbmR0YXA9Im9uRnVsbHNjcmVlbiI+CiAgICAgICAgPHZpZXcgY2xhc3M9Imljb24tZnVsbCI+CiAgICAgICAgICA8dmlldyBjbGFzcz0iY29ybmVyIHRsIj48L3ZpZXc+CiAgICAgICAgICA8dmlldyBjbGFzcz0iY29ybmVyIHRyIj48L3ZpZXc+CiAgICAgICAgICA8dmlldyBjbGFzcz0iY29ybmVyIGJsIj48L3ZpZXc+CiAgICAgICAgICA8dmlldyBjbGFzcz0iY29ybmVyIGJyIj48L3ZpZXc+CiAgICAgICAgPC92aWV3PgogICAgICAgIDx0ZXh0IGNsYXNzPSJjdHJsLXN1YiI+5YWo5bGPPC90ZXh0PgogICAgICA8L3ZpZXc+CiAgICA8L3ZpZXc+CiAgPC92aWV3PgoKICA8IS0tID09PT09PT09PT09PSDlvbHniYfkv6Hmga8gPT09PT09PT09PT09IC0tPgogIDx2aWV3IGNsYXNzPSJpbmZvIj4KICAgIDx0ZXh0IGNsYXNzPSJ0aXRsZSI+e3t2aWRlby50aXRsZX19PC90ZXh0PgogICAgPHZpZXcgY2xhc3M9Im1ldGEiPgogICAgICA8dGV4dD57e3ZpZXdzVGV4dH195qyh5pKt5pS+PC90ZXh0PgogICAgICA8dGV4dCBjbGFzcz0iZG90Ij7CtzwvdGV4dD4KICAgICAgPHRleHQ+e3t2aWRlby55ZWFyfX08L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJkb3QiPsK3PC90ZXh0PgogICAgICA8dGV4dD57e3ZpZGVvLnJlZ2lvbn19PC90ZXh0PgogICAgICA8dGV4dCBjbGFzcz0iZG90Ij7CtzwvdGV4dD4KICAgICAgPHRleHQ+e3t2aWRlby5jYXRlZ29yeU5hbWV9fTwvdGV4dD4KICAgIDwvdmlldz4KCiAgICA8dmlldyBjbGFzcz0idGFnLXJvdyI+CiAgICAgIDx0ZXh0IGNsYXNzPSJ0YWciIHd4OmZvcj0ie3t2aWRlby50YWdzfX0iIHd4OmtleT0iKnRoaXMiPnt7aXRlbX19PC90ZXh0PgogICAgICA8dGV4dCBjbGFzcz0ic2NvcmUiPuivhOWIhiB7e3ZpZGVvLnNjb3JlfX08L3RleHQ+CiAgICA8L3ZpZXc+CgogICAgPHZpZXcgY2xhc3M9InN0YXQtcm93Ij4KICAgICAgPHZpZXcgY2xhc3M9InN0YXQge3tsaWtlZCA/ICdzdGF0LWFjdGl2ZScgOiAnJ319IiBiaW5kdGFwPSJ0b2dnbGVMaWtlIj4KICAgICAgICA8dGV4dCBjbGFzcz0ic3RhdC1pY29uIj7imaU8L3RleHQ+CiAgICAgICAgPHRleHQgY2xhc3M9InN0YXQtbGFiZWwiPnt7bGlrZVRleHR9fTwvdGV4dD4KICAgICAgPC92aWV3PgogICAgICA8dmlldyBjbGFzcz0ic3RhdCB7e2lzRmF2ID8gJ3N0YXQtYWN0aXZlJyA6ICcnfX0iIGJpbmR0YXA9InRvZ2dsZUZhdiI+CiAgICAgICAgPHRleHQgY2xhc3M9InN0YXQtaWNvbiI+4piFPC90ZXh0PgogICAgICAgIDx0ZXh0IGNsYXNzPSJzdGF0LWxhYmVsIj57e2lzRmF2ID8gJ+W3suaUtuiXjycgOiAn5pS26JePJ319PC90ZXh0PgogICAgICA8L3ZpZXc+CiAgICAgIDxidXR0b24gY2xhc3M9InN0YXQgc3RhdC1zaGFyZSIgb3Blbi10eXBlPSJzaGFyZSI+CiAgICAgICAgPHRleHQgY2xhc3M9InN0YXQtaWNvbiI+4oaXPC90ZXh0PgogICAgICAgIDx0ZXh0IGNsYXNzPSJzdGF0LWxhYmVsIj7liIbkuqs8L3RleHQ+CiAgICAgIDwvYnV0dG9uPgogICAgPC92aWV3PgogIDwvdmlldz4KCiAgPCEtLSA9PT09PT09PT09PT0g6YCJ6ZuGID09PT09PT09PT09PSAtLT4KICA8dmlldyBjbGFzcz0icGFuZWwiIHd4OmlmPSJ7e3ZpZGVvLmVwaXNvZGVzLmxlbmd0aCA+IDF9fSI+CiAgICA8dmlldyBjbGFzcz0icGFuZWwtaGVhZCI+CiAgICAgIDx0ZXh0IGNsYXNzPSJwYW5lbC10aXRsZSI+6YCJ6ZuGPC90ZXh0PgogICAgICA8dGV4dCBjbGFzcz0icGFuZWwtdGlwIj7lhbEge3t2aWRlby5lcGlzb2Rlcy5sZW5ndGh9fSDpm4Ygwrcg6Ieq5Yqo6L+e5pKtPC90ZXh0PgogICAgPC92aWV3PgogICAgPHNjcm9sbC12aWV3IGNsYXNzPSJlcC1zY3JvbGwiIHNjcm9sbC14PSJ7e3RydWV9fSIgZW5hYmxlLWZsZXg9Int7dHJ1ZX19IiBzaG93LXNjcm9sbGJhcj0ie3tmYWxzZX19Ij4KICAgICAgPHZpZXcKICAgICAgICBjbGFzcz0iZXAge3tpbmRleCA9PT0gZXBpc29kZUluZGV4ID8gJ2VwLWFjdGl2ZScgOiAnJ319IgogICAgICAgIHd4OmZvcj0ie3t2aWRlby5lcGlzb2Rlc319IgogICAgICAgIHd4OmtleT0iaWQiCiAgICAgICAgYmluZHRhcD0ib25FcGlzb2RlVGFwIgogICAgICAgIGRhdGEtaW5kZXg9Int7aW5kZXh9fSIKICAgICAgPgogICAgICAgIDx0ZXh0IGNsYXNzPSJlcC1udW0iPnt7aW5kZXggKyAxfX08L3RleHQ+CiAgICAgICAgPHRleHQgY2xhc3M9ImVwLW5hbWUiPnt7aXRlbS50aXRsZX19PC90ZXh0PgogICAgICA8L3ZpZXc+CiAgICA8L3Njcm9sbC12aWV3PgogIDwvdmlldz4KCiAgPCEtLSA9PT09PT09PT09PT0g566A5LuLID09PT09PT09PT09PSAtLT4KICA8dmlldyBjbGFzcz0icGFuZWwiPgogICAgPHZpZXcgY2xhc3M9InBhbmVsLWhlYWQiPgogICAgICA8dGV4dCBjbGFzcz0icGFuZWwtdGl0bGUiPuWJp+aDheeugOS7izwvdGV4dD4KICAgICAgPHRleHQgY2xhc3M9InBhbmVsLXRpcCI+54mH6ZW/IHt7dmlkZW9EdXJhdGlvbkNOfX08L3RleHQ+CiAgICA8L3ZpZXc+CiAgICA8dGV4dCBjbGFzcz0iZGVzYyB7e2Rlc2NFeHBhbmRlZCA/ICdkZXNjLW9wZW4nIDogJyd9fSI+e3t2aWRlby5kZXNjfX08L3RleHQ+CiAgICA8dmlldyBjbGFzcz0iZGVzYy10b2dnbGUiIGJpbmR0YXA9InRvZ2dsZURlc2MiPgogICAgICA8dGV4dD57e2Rlc2NFeHBhbmRlZCA/ICfmlLbotbcnIDogJ+WxleW8gOWFqOmDqCd9fTwvdGV4dD4KICAgICAgPHZpZXcgY2xhc3M9ImFycm93IHt7ZGVzY0V4cGFuZGVkID8gJ2Fycm93LXVwJyA6ICcnfX0iPjwvdmlldz4KICAgIDwvdmlldz4KICA8L3ZpZXc+CgogIDwhLS0gPT09PT09PT09PT09IOebuOWFs+aOqOiNkCA9PT09PT09PT09PT0gLS0+CiAgPHZpZXcgY2xhc3M9InBhbmVsIj4KICAgIDx2aWV3IGNsYXNzPSJwYW5lbC1oZWFkIj4KICAgICAgPHRleHQgY2xhc3M9InBhbmVsLXRpdGxlIj7nm7jlhbPmjqjojZA8L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJwYW5lbC10aXAiPuagueaNruS9oOeahOingueci+WBj+WlvTwvdGV4dD4KICAgIDwvdmlldz4KICAgIDx2aWV3IGNsYXNzPSJyZWwtbGlzdCI+CiAgICAgIDx2aWV3IGNsYXNzPSJyZWwtaXRlbSIgd3g6Zm9yPSJ7e3JlbGF0ZWR9fSIgd3g6a2V5PSJpZCIgYmluZHRhcD0ib25SZWxhdGVkVGFwIiBkYXRhLWlkPSJ7e2l0ZW0uaWR9fSI+CiAgICAgICAgPGltYWdlIGNsYXNzPSJyZWwtY292ZXIiIHNyYz0ie3tpdGVtLmNvdmVyfX0iIG1vZGU9ImFzcGVjdEZpbGwiIGxhenktbG9hZD0ie3t0cnVlfX0iIC8+CiAgICAgICAgPHZpZXcgY2xhc3M9InJlbC1pbmZvIj4KICAgICAgICAgIDx0ZXh0IGNsYXNzPSJyZWwtdGl0bGUiPnt7aXRlbS50aXRsZX19PC90ZXh0PgogICAgICAgICAgPHRleHQgY2xhc3M9InJlbC1tZXRhIj57e2l0ZW0uZHVyYXRpb25UZXh0fX0gwrcg6K+E5YiGIHt7aXRlbS5zY29yZX19PC90ZXh0PgogICAgICAgIDwvdmlldz4KICAgICAgICA8dmlldyBjbGFzcz0icmVsLXBsYXkiPjx2aWV3IGNsYXNzPSJyZWwtdHJpIj48L3ZpZXc+PC92aWV3PgogICAgICA8L3ZpZXc+CiAgICA8L3ZpZXc+CiAgPC92aWV3PgoKICA8dmlldyBjbGFzcz0iZm9vdGVyLXRpcCI+5YaF5a655LuF55So5LqO6K++56iL5ryU56S6IMK3IOinhueVjOW9semZojwvdmlldz4KPC92aWV3PgoKPGVtcHR5LXN0YXRlIHd4OmVsc2UgdGV4dD0i5b2x54mH5LiN5a2Y5Zyo5oiW5bey5LiL5p62IiBzdWI9Iui/lOWbnummlumhteeci+eci+WFtuS7luWGheWuuSIgLz4K
+<view class="page" wx:if="{{video}}">
+  <!-- ============ 播放器 ============ -->
+  <view class="player">
+    <video
+      id="player"
+      class="video"
+      src="{{src}}"
+      poster="{{poster}}"
+      autoplay="{{autoplay}}"
+      initial-time="{{initialTime}}"
+      controls="{{false}}"
+      show-center-play-btn="{{false}}"
+      show-fullscreen-btn="{{false}}"
+      object-fit="contain"
+      enable-progress-gesture="{{false}}"
+      bindplay="onPlay"
+      bindpause="onPause"
+      bindtimeupdate="onTimeUpdate"
+      bindended="onEnded"
+      binderror="onError"
+      bindloadedmetadata="onLoadedMetadata"
+      bindwaiting="onWaiting"
+      bindprogress="onProgressUpdate"
+      bindtap="onTapVideo"
+    ></video>
+
+    <!-- 暂停时展示中央播放按钮 -->
+    <view class="center-layer" wx:if="{{!playing}}" bindtap="togglePlay">
+      <view class="center-btn">
+        <view class="center-tri"></view>
+      </view>
+    </view>
+
+    <view class="corner-tip">{{qualityText}} · {{rateText}}</view>
+  </view>
+
+  <!-- ============ 自定义控制条 ============ -->
+  <view class="ctrl">
+    <view class="time-row">
+      <text class="time">{{currentText}}</text>
+      <slider
+        class="slider"
+        min="0"
+        max="100"
+        value="{{percent}}"
+        activeColor="#7B61FF"
+        backgroundColor="rgba(255,255,255,0.14)"
+        block-color="#FFFFFF"
+        block-size="12"
+        bindchange="onSeek"
+      />
+      <text class="time">{{durationText}}</text>
+    </view>
+
+    <view class="btn-row">
+      <view class="ctrl-btn" bindtap="togglePlay">
+        <view class="icon-play" wx:if="{{!playing}}"></view>
+        <view class="icon-pause" wx:else>
+          <view class="pause-bar"></view>
+          <view class="pause-bar"></view>
+        </view>
+        <text class="ctrl-text">{{playing ? '暂停' : '播放'}}</text>
+      </view>
+
+      <view class="ctrl-btn" bindtap="onRateTap">
+        <text class="ctrl-value">{{rateText}}</text>
+        <text class="ctrl-sub">倍速</text>
+      </view>
+
+      <view class="ctrl-btn" bindtap="onQualityTap">
+        <text class="ctrl-value">{{qualityText}}</text>
+        <text class="ctrl-sub">清晰度</text>
+      </view>
+
+      <view class="ctrl-btn" bindtap="onFullscreen">
+        <view class="icon-full">
+          <view class="corner tl"></view>
+          <view class="corner tr"></view>
+          <view class="corner bl"></view>
+          <view class="corner br"></view>
+        </view>
+        <text class="ctrl-sub">全屏</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- ============ 影片信息 ============ -->
+  <view class="info">
+    <text class="title">{{video.title}}</text>
+    <view class="meta">
+      <text>{{viewsText}}次播放</text>
+      <text class="dot">·</text>
+      <text>{{video.year}}</text>
+      <text class="dot">·</text>
+      <text>{{video.region}}</text>
+      <text class="dot">·</text>
+      <text>{{video.categoryName}}</text>
+    </view>
+
+    <view class="tag-row">
+      <text class="tag" wx:for="{{video.tags}}" wx:key="*this">{{item}}</text>
+      <text class="score">评分 {{video.score}}</text>
+    </view>
+
+    <view class="stat-row">
+      <view class="stat {{liked ? 'stat-active' : ''}}" bindtap="toggleLike">
+        <text class="stat-icon">♥</text>
+        <text class="stat-label">{{likeText}}</text>
+      </view>
+      <view class="stat {{isFav ? 'stat-active' : ''}}" bindtap="toggleFav">
+        <text class="stat-icon">★</text>
+        <text class="stat-label">{{isFav ? '已收藏' : '收藏'}}</text>
+      </view>
+      <button class="stat stat-share" open-type="share">
+        <text class="stat-icon">↗</text>
+        <text class="stat-label">分享</text>
+      </button>
+    </view>
+  </view>
+
+  <!-- ============ 选集 ============ -->
+  <view class="panel" wx:if="{{video.episodes.length > 1}}">
+    <view class="panel-head">
+      <text class="panel-title">选集</text>
+      <text class="panel-tip">共 {{video.episodes.length}} 集 · 自动连播</text>
+    </view>
+    <scroll-view class="ep-scroll" scroll-x="{{true}}" enable-flex="{{true}}" show-scrollbar="{{false}}">
+      <view
+        class="ep {{index === episodeIndex ? 'ep-active' : ''}}"
+        wx:for="{{video.episodes}}"
+        wx:key="id"
+        bindtap="onEpisodeTap"
+        data-index="{{index}}"
+      >
+        <text class="ep-num">{{index + 1}}</text>
+        <text class="ep-name">{{item.title}}</text>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- ============ 简介 ============ -->
+  <view class="panel">
+    <view class="panel-head">
+      <text class="panel-title">剧情简介</text>
+      <text class="panel-tip">片长 {{videoDurationCN}}</text>
+    </view>
+    <text class="desc {{descExpanded ? 'desc-open' : ''}}">{{video.desc}}</text>
+    <view class="desc-toggle" bindtap="toggleDesc">
+      <text>{{descExpanded ? '收起' : '展开全部'}}</text>
+      <view class="arrow {{descExpanded ? 'arrow-up' : ''}}"></view>
+    </view>
+  </view>
+
+  <!-- ============ 相关推荐 ============ -->
+  <view class="panel">
+    <view class="panel-head">
+      <text class="panel-title">相关推荐</text>
+      <text class="panel-tip">根据你的观看偏好</text>
+    </view>
+    <view class="rel-list">
+      <view class="rel-item" wx:for="{{related}}" wx:key="id" bindtap="onRelatedTap" data-id="{{item.id}}">
+        <image class="rel-cover" src="{{item.cover}}" mode="aspectFill" lazy-load="{{true}}" />
+        <view class="rel-info">
+          <text class="rel-title">{{item.title}}</text>
+          <text class="rel-meta">{{item.durationText}} · 评分 {{item.score}}</text>
+        </view>
+        <view class="rel-play"><view class="rel-tri"></view></view>
+      </view>
+    </view>
+  </view>
+
+  <view class="footer-tip">内容仅用于课程演示 · 视界影院</view>
+</view>
+
+<empty-state wx:else text="影片不存在或已下架" sub="返回首页看看其他内容" />

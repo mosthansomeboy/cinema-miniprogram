@@ -1,1 +1,117 @@
-Y29uc3Qgc3RvcmFnZSA9IHJlcXVpcmUoJy4uLy4uL3V0aWxzL3N0b3JhZ2UnKQpjb25zdCBmbXQgPSByZXF1aXJlKCcuLi8uLi91dGlscy9mb3JtYXQnKQoKUGFnZSh7CiAgZGF0YTogewogICAgdGFiOiAnaGlzdG9yeScsCiAgICBoaXN0b3J5OiBbXSwKICAgIGZhdm9yaXRlczogW10sCiAgICBlbXB0eVRleHQ6ICcnLAogICAgZW1wdHlTdWI6ICcnCiAgfSwKCiAgb25Mb2FkKG9wdGlvbnMpIHsKICAgIGlmIChvcHRpb25zICYmIG9wdGlvbnMudGFiID09PSAnZmF2b3JpdGUnKSB7CiAgICAgIHRoaXMuc2V0RGF0YSh7IHRhYjogJ2Zhdm9yaXRlJyB9KQogICAgfQogIH0sCgogIG9uU2hvdygpIHsKICAgIHRoaXMucmVsb2FkKCkKICB9LAoKICAvKiog6YeN5paw6K+75Y+W5pys5Zyw5pWw5o2u5bm25qC85byP5YyWICovCiAgcmVsb2FkKCkgewogICAgY29uc3QgaGlzdG9yeSA9IHN0b3JhZ2UuZ2V0SGlzdG9yeSgpLm1hcCgoaXRlbSkgPT4gewogICAgICBjb25zdCBwZXJjZW50ID0gaXRlbS5kdXJhdGlvbiA/IE1hdGgubWluKDEwMCwgTWF0aC5yb3VuZCgoaXRlbS5wcm9ncmVzcyAvIGl0ZW0uZHVyYXRpb24pICogMTAwKSkgOiAwCiAgICAgIHJldHVybiB7CiAgICAgICAgdmlkZW9JZDogaXRlbS52aWRlb0lkLAogICAgICAgIHRpdGxlOiBpdGVtLnRpdGxlLAogICAgICAgIGNvdmVyOiBpdGVtLmNvdmVyLAogICAgICAgIGVwaXNvZGVJbmRleDogaXRlbS5lcGlzb2RlSW5kZXggfHwgMCwKICAgICAgICBwZXJjZW50LAogICAgICAgIHByb2dyZXNzVGV4dDogZm10LmZvcm1hdER1cmF0aW9uKGl0ZW0ucHJvZ3Jlc3MpLAogICAgICAgIGR1cmF0aW9uVGV4dDogZm10LmZvcm1hdER1cmF0aW9uKGl0ZW0uZHVyYXRpb24pLAogICAgICAgIHRpbWVUZXh0OiBmbXQuZm9ybWF0UmVsYXRpdmUoaXRlbS51cGRhdGVkQXQpCiAgICAgIH0KICAgIH0pCgogICAgY29uc3QgZmF2b3JpdGVzID0gc3RvcmFnZS5nZXRGYXZvcml0ZXMoKS5tYXAoKGl0ZW0pID0+ICh7CiAgICAgIHZpZGVvSWQ6IGl0ZW0udmlkZW9JZCwKICAgICAgdGl0bGU6IGl0ZW0udGl0bGUsCiAgICAgIGNvdmVyOiBpdGVtLmNvdmVyLAogICAgICBzY29yZTogTnVtYmVyKGl0ZW0uc2NvcmUgfHwgMCkudG9GaXhlZCgxKSwKICAgICAgdGFnVGV4dDogKGl0ZW0udGFncyAmJiBpdGVtLnRhZ3NbMF0pIHx8ICcnLAogICAgICB0aW1lVGV4dDogZm10LmZvcm1hdFJlbGF0aXZlKGl0ZW0uY3JlYXRlZEF0KQogICAgfSkpCgogICAgdGhpcy5zZXREYXRhKHsKICAgICAgaGlzdG9yeSwKICAgICAgZmF2b3JpdGVzLAogICAgICBlbXB0eVRleHQ6IHRoaXMuZGF0YS50YWIgPT09ICdoaXN0b3J5JyA/ICfov5jmsqHmnInop4LnnIvorrDlvZUnIDogJ+i/mOayoeacieaUtuiXj+S7u+S9leW9seeJhycsCiAgICAgIGVtcHR5U3ViOiB0aGlzLmRhdGEudGFiID09PSAnaGlzdG9yeScgPyAn5Y676aaW6aG15oyR5LiA6YOo5byA5aeL55yL5ZCnJyA6ICflnKjmkq3mlL7pobXngrnlh7vmlLbol4/ljbPlj6/liqDlhaUnCiAgICB9KQogIH0sCgogIHN3aXRjaFRhYihlKSB7CiAgICBjb25zdCB0YWIgPSBlLmN1cnJlbnRUYXJnZXQuZGF0YXNldC50YWIKICAgIGlmICh0YWIgPT09IHRoaXMuZGF0YS50YWIpIHJldHVybgogICAgdGhpcy5zZXREYXRhKHsKICAgICAgdGFiLAogICAgICBlbXB0eVRleHQ6IHRhYiA9PT0gJ2hpc3RvcnknID8gJ+i/mOayoeacieingueci+iusOW9lScgOiAn6L+Y5rKh5pyJ5pS26JeP5Lu75L2V5b2x54mHJywKICAgICAgZW1wdHlTdWI6IHRhYiA9PT0gJ2hpc3RvcnknID8gJ+WOu+mmlumhteaMkeS4gOmDqOW8gOWni+eci+WQpycgOiAn5Zyo5pKt5pS+6aG154K55Ye75pS26JeP5Y2z5Y+v5Yqg5YWlJwogICAgfSkKICB9LAoKICAvKiog5omT5byA5pKt5pS+6aG177yI5Y6G5Y+y6K6w5b2V5Lya5bim5LiK6ZuG5pWw77yM5L6/5LqO57ut5pKt77yJICovCiAgb25JdGVtVGFwKGUpIHsKICAgIGNvbnN0IHsgaWQsIGVwIH0gPSBlLmN1cnJlbnRUYXJnZXQuZGF0YXNldAogICAgd3gubmF2aWdhdGVUbyh7IHVybDogYC9wYWdlcy9wbGF5L3BsYXk/aWQ9JHtpZH0mZXA9JHtlcCB8fCAwfWAgfSkKICB9LAoKICAvKiog5Yig6Zmk5Y2V5p2hICovCiAgb25EZWxldGUoZSkgewogICAgY29uc3QgeyBpZCwgdHlwZSB9ID0gZS5jdXJyZW50VGFyZ2V0LmRhdGFzZXQKICAgIHd4LnNob3dNb2RhbCh7CiAgICAgIHRpdGxlOiAn56Gu6K6k5Yig6ZmkJywKICAgICAgY29udGVudDogdHlwZSA9PT0gJ2hpc3RvcnknID8gJ+WIoOmZpOWQjuivpeW9seeJh+eahOingueci+i/m+W6puS5n+S8muS4gOW5tua4hemZpCcgOiAn56Gu5a6a6KaB5Y+W5raI5pS26JeP5ZCXJywKICAgICAgY29uZmlybUNvbG9yOiAnI0ZGNUM3QScsCiAgICAgIHN1Y2Nlc3M6IChyZXMpID0+IHsKICAgICAgICBpZiAoIXJlcy5jb25maXJtKSByZXR1cm4KICAgICAgICBpZiAodHlwZSA9PT0gJ2hpc3RvcnknKSB7CiAgICAgICAgICBzdG9yYWdlLnJlbW92ZUhpc3RvcnkoaWQpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgIGNvbnN0IHRhcmdldCA9IHRoaXMuZGF0YS5mYXZvcml0ZXMuZmluZCgoaXRlbSkgPT4gaXRlbS52aWRlb0lkID09PSBpZCkKICAgICAgICAgIHN0b3JhZ2UudG9nZ2xlRmF2b3JpdGUoeyBpZDogdGFyZ2V0LnZpZGVvSWQgfSkKICAgICAgICB9CiAgICAgICAgdGhpcy5yZWxvYWQoKQogICAgICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiAn5bey5Yig6ZmkJywgaWNvbjogJ25vbmUnIH0pCiAgICAgIH0KICAgIH0pCiAgfSwKCiAgLyoqIOa4heepuuW9k+WJjeWIl+ihqCAqLwogIG9uQ2xlYXJBbGwoKSB7CiAgICBjb25zdCBpc0hpc3RvcnkgPSB0aGlzLmRhdGEudGFiID09PSAnaGlzdG9yeScKICAgIGlmICghKGlzSGlzdG9yeSA/IHRoaXMuZGF0YS5oaXN0b3J5Lmxlbmd0aCA6IHRoaXMuZGF0YS5mYXZvcml0ZXMubGVuZ3RoKSkgcmV0dXJuCiAgICB3eC5zaG93TW9kYWwoewogICAgICB0aXRsZTogaXNIaXN0b3J5ID8gJ+a4heepuuingueci+WOhuWPsicgOiAn5riF56m65pS26JePJywKICAgICAgY29udGVudDogJ+ivpeaTjeS9nOS4jeWPr+aBouWkje+8jOehruWumue7p+e7reWQlycsCiAgICAgIGNvbmZpcm1Db2xvcjogJyNGRjVDN0EnLAogICAgICBzdWNjZXNzOiAocmVzKSA9PiB7CiAgICAgICAgaWYgKCFyZXMuY29uZmlybSkgcmV0dXJuCiAgICAgICAgaWYgKGlzSGlzdG9yeSkgewogICAgICAgICAgc3RvcmFnZS5jbGVhckhpc3RvcnkoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICBzdG9yYWdlLmNsZWFyRmF2b3JpdGVzKCkKICAgICAgICB9CiAgICAgICAgdGhpcy5yZWxvYWQoKQogICAgICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiAn5bey5riF56m6JywgaWNvbjogJ25vbmUnIH0pCiAgICAgIH0KICAgIH0pCiAgfSwKCiAgZ29Ib21lKCkgewogICAgd3guc3dpdGNoVGFiKHsgdXJsOiAnL3BhZ2VzL2luZGV4L2luZGV4JyB9KQogIH0KfSkK
+const storage = require('../../utils/storage')
+const fmt = require('../../utils/format')
+
+Page({
+  data: {
+    tab: 'history',
+    history: [],
+    favorites: [],
+    emptyText: '',
+    emptySub: ''
+  },
+
+  onLoad(options) {
+    if (options && options.tab === 'favorite') {
+      this.setData({ tab: 'favorite' })
+    }
+  },
+
+  onShow() {
+    this.reload()
+  },
+
+  /** 重新读取本地数据并格式化 */
+  reload() {
+    const history = storage.getHistory().map((item) => {
+      const percent = item.duration ? Math.min(100, Math.round((item.progress / item.duration) * 100)) : 0
+      return {
+        videoId: item.videoId,
+        title: item.title,
+        cover: item.cover,
+        episodeIndex: item.episodeIndex || 0,
+        percent,
+        progressText: fmt.formatDuration(item.progress),
+        durationText: fmt.formatDuration(item.duration),
+        timeText: fmt.formatRelative(item.updatedAt)
+      }
+    })
+
+    const favorites = storage.getFavorites().map((item) => ({
+      videoId: item.videoId,
+      title: item.title,
+      cover: item.cover,
+      score: Number(item.score || 0).toFixed(1),
+      tagText: (item.tags && item.tags[0]) || '',
+      timeText: fmt.formatRelative(item.createdAt)
+    }))
+
+    this.setData({
+      history,
+      favorites,
+      emptyText: this.data.tab === 'history' ? '还没有观看记录' : '还没有收藏任何影片',
+      emptySub: this.data.tab === 'history' ? '去首页挑一部开始看吧' : '在播放页点击收藏即可加入'
+    })
+  },
+
+  switchTab(e) {
+    const tab = e.currentTarget.dataset.tab
+    if (tab === this.data.tab) return
+    this.setData({
+      tab,
+      emptyText: tab === 'history' ? '还没有观看记录' : '还没有收藏任何影片',
+      emptySub: tab === 'history' ? '去首页挑一部开始看吧' : '在播放页点击收藏即可加入'
+    })
+  },
+
+  /** 打开播放页（历史记录会带上集数，便于续播） */
+  onItemTap(e) {
+    const { id, ep } = e.currentTarget.dataset
+    wx.navigateTo({ url: `/pages/play/play?id=${id}&ep=${ep || 0}` })
+  },
+
+  /** 删除单条 */
+  onDelete(e) {
+    const { id, type } = e.currentTarget.dataset
+    wx.showModal({
+      title: '确认删除',
+      content: type === 'history' ? '删除后该影片的观看进度也会一并清除' : '确定要取消收藏吗',
+      confirmColor: '#FF5C7A',
+      success: (res) => {
+        if (!res.confirm) return
+        if (type === 'history') {
+          storage.removeHistory(id)
+        } else {
+          const target = this.data.favorites.find((item) => item.videoId === id)
+          storage.toggleFavorite({ id: target.videoId })
+        }
+        this.reload()
+        wx.showToast({ title: '已删除', icon: 'none' })
+      }
+    })
+  },
+
+  /** 清空当前列表 */
+  onClearAll() {
+    const isHistory = this.data.tab === 'history'
+    if (!(isHistory ? this.data.history.length : this.data.favorites.length)) return
+    wx.showModal({
+      title: isHistory ? '清空观看历史' : '清空收藏',
+      content: '该操作不可恢复，确定继续吗',
+      confirmColor: '#FF5C7A',
+      success: (res) => {
+        if (!res.confirm) return
+        if (isHistory) {
+          storage.clearHistory()
+        } else {
+          storage.clearFavorites()
+        }
+        this.reload()
+        wx.showToast({ title: '已清空', icon: 'none' })
+      }
+    })
+  },
+
+  goHome() {
+    wx.switchTab({ url: '/pages/index/index' })
+  }
+})

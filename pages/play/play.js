@@ -1,1 +1,354 @@
-Y29uc3QgdmlkZW9BcGkgPSByZXF1aXJlKCcuLi8uLi9kYXRhL3ZpZGVvcycpCmNvbnN0IHN0b3JhZ2UgPSByZXF1aXJlKCcuLi8uLi91dGlscy9zdG9yYWdlJykKY29uc3QgZm10ID0gcmVxdWlyZSgnLi4vLi4vdXRpbHMvZm9ybWF0JykKCmNvbnN0IFJBVEVTID0gWycwLjc1JywgJzEuMCcsICcxLjI1JywgJzEuNScsICcyLjAnXQpjb25zdCBRVUFMSVRZX0xBQkVMUyA9IFsn6auY5riFIDEwODBQJywgJ+agh+a4hSA0ODBQJ10KY29uc3QgU0FWRV9JTlRFUlZBTCA9IDUwMDAKClBhZ2UoewogIGRhdGE6IHsKICAgIHZpZGVvOiBudWxsLAogICAgZXBpc29kZUluZGV4OiAwLAogICAgZXBpc29kZTogbnVsbCwKCiAgICAvKiDmkq3mlL7lmajnirbmgIEgKi8KICAgIHNyYzogJycsCiAgICBwb3N0ZXI6ICcnLAogICAgYXV0b3BsYXk6IHRydWUsCiAgICBpbml0aWFsVGltZTogMCwKICAgIHBsYXlpbmc6IGZhbHNlLAogICAgY3VycmVudFRpbWU6IDAsCiAgICBkdXJhdGlvbjogMCwKICAgIHBlcmNlbnQ6IDAsCiAgICBjdXJyZW50VGV4dDogJzAwOjAwJywKICAgIGR1cmF0aW9uVGV4dDogJzAwOjAwJywKICAgIHZpZGVvRHVyYXRpb25DTjogJycsCiAgICByYXRlVGV4dDogJzEuMHgnLAogICAgcXVhbGl0eVRleHQ6ICfpq5jmuIUnLAoKICAgIC8qIOS6pOS6kueKtuaAgSAqLwogICAgZGVzY0V4cGFuZGVkOiBmYWxzZSwKICAgIGlzRmF2OiBmYWxzZSwKICAgIGxpa2VkOiBmYWxzZSwKICAgIGxpa2VUZXh0OiAnMCcsCiAgICB2aWV3c1RleHQ6ICcwJywKICAgIHJlc3VtZVRpcDogJycsCgogICAgcmVsYXRlZDogW10KICB9LAoKICBvbkxvYWQob3B0aW9ucykgewogICAgY29uc3QgdmlkZW8gPSB2aWRlb0FwaS5nZXRCeUlkKG9wdGlvbnMuaWQpCiAgICBpZiAoIXZpZGVvKSB7CiAgICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiAn5b2x54mH5LiN5a2Y5ZyoJywgaWNvbjogJ25vbmUnIH0pCiAgICAgIHNldFRpbWVvdXQoKCkgPT4gd3gubmF2aWdhdGVCYWNrKCksIDgwMCkKICAgICAgcmV0dXJuCiAgICB9CgogICAgY29uc3QgZXBpc29kZUluZGV4ID0gZm10LmNsYW1wKE51bWJlcihvcHRpb25zLmVwKSB8fCAwLCAwLCB2aWRlby5lcGlzb2Rlcy5sZW5ndGggLSAxKQogICAgY29uc3QgaGlzdG9yeSA9IHN0b3JhZ2UuZmluZEhpc3RvcnkodmlkZW8uaWQpCiAgICBjb25zdCBjYW5SZXN1bWUgPQogICAgICBoaXN0b3J5ICYmIGhpc3RvcnkucHJvZ3Jlc3MgPiA1ICYmIGhpc3RvcnkuZHVyYXRpb24gJiYgaGlzdG9yeS5kdXJhdGlvbiAtIGhpc3RvcnkucHJvZ3Jlc3MgPiA1CgogICAgd3guc2V0TmF2aWdhdGlvbkJhclRpdGxlKHsgdGl0bGU6IHZpZGVvLnRpdGxlIH0pCgogICAgdGhpcy5zZXREYXRhKHsKICAgICAgdmlkZW8sCiAgICAgIGVwaXNvZGVJbmRleCwKICAgICAgZXBpc29kZTogdmlkZW8uZXBpc29kZXNbZXBpc29kZUluZGV4XSwKICAgICAgc3JjOiB2aWRlby5lcGlzb2Rlc1tlcGlzb2RlSW5kZXhdLnVybCwKICAgICAgcG9zdGVyOiB2aWRlby5jb3ZlciwKICAgICAgaW5pdGlhbFRpbWU6IGNhblJlc3VtZSA/IGhpc3RvcnkucHJvZ3Jlc3MgOiAwLAogICAgICBkdXJhdGlvbjogdmlkZW8uZHVyYXRpb24sCiAgICAgIGR1cmF0aW9uVGV4dDogZm10LmZvcm1hdER1cmF0aW9uKHZpZGVvLmR1cmF0aW9uKSwKICAgICAgdmlkZW9EdXJhdGlvbkNOOiBmbXQuZm9ybWF0RHVyYXRpb25DTih2aWRlby5kdXJhdGlvbiksCiAgICAgIHZpZXdzVGV4dDogZm10LmZvcm1hdENvdW50KHZpZGVvLnZpZXdzKSwKICAgICAgaXNGYXY6IHN0b3JhZ2UuaXNGYXZvcml0ZSh2aWRlby5pZCksCiAgICAgIGxpa2VkOiAhIXd4LmdldFN0b3JhZ2VTeW5jKCdsaWtlXycgKyB2aWRlby5pZCksCiAgICAgIGxpa2VUZXh0OiBmbXQuZm9ybWF0Q291bnQodmlkZW8ubGlrZXMgKyAod3guZ2V0U3RvcmFnZVN5bmMoJ2xpa2VfJyArIHZpZGVvLmlkKSA/IDEgOiAwKSksCiAgICAgIHJlc3VtZVRpcDogY2FuUmVzdW1lID8gYOW3suS4uuS9oOe7reaSreS4iuasoei/m+W6piAke2ZtdC5mb3JtYXREdXJhdGlvbihoaXN0b3J5LnByb2dyZXNzKX1gIDogJycsCiAgICAgIHJlbGF0ZWQ6IHZpZGVvQXBpLmdldFJlbGF0ZWQodmlkZW8sIDQpLm1hcCgoaXRlbSkgPT4gKHsKICAgICAgICBpZDogaXRlbS5pZCwKICAgICAgICB0aXRsZTogaXRlbS50aXRsZSwKICAgICAgICBjb3ZlcjogaXRlbS5jb3ZlciwKICAgICAgICBzY29yZTogTnVtYmVyKGl0ZW0uc2NvcmUpLnRvRml4ZWQoMSksCiAgICAgICAgZHVyYXRpb25UZXh0OiBmbXQuZm9ybWF0RHVyYXRpb25DTihpdGVtLmR1cmF0aW9uKQogICAgICB9KSkKICAgIH0pCgogICAgLy8g6K6w5b2V5LiA5qyh6KeC55yL77yI54K55Ye75Y2z6KeG5Li65bey6KeC55yL77yM6L+b5bqm6ZqP5ZCO55SxIHRpbWV1cGRhdGUg5pu05paw77yJCiAgICBzdG9yYWdlLnVwc2VydEhpc3RvcnkoewogICAgICB2aWRlb0lkOiB2aWRlby5pZCwKICAgICAgdGl0bGU6IHZpZGVvLnRpdGxlLAogICAgICBjb3ZlcjogdmlkZW8uY292ZXIsCiAgICAgIGVwaXNvZGVJbmRleCwKICAgICAgZXBpc29kZVRpdGxlOiB2aWRlby5lcGlzb2Rlc1tlcGlzb2RlSW5kZXhdLnRpdGxlLAogICAgICBwcm9ncmVzczogY2FuUmVzdW1lID8gaGlzdG9yeS5wcm9ncmVzcyA6IDAsCiAgICAgIGR1cmF0aW9uOiB2aWRlby5kdXJhdGlvbgogICAgfSkKCiAgICBpZiAoY2FuUmVzdW1lKSB7CiAgICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiAn5bey57ut5pKt5LiK5qyh6L+b5bqmJywgaWNvbjogJ25vbmUnIH0pCiAgICB9CiAgfSwKCiAgb25TaG93KCkgewogICAgLy8g5LuO5YW25a6D6aG16Z2i6L+U5Zue5pe25ZCM5q2l5pS26JeP54q25oCBCiAgICBpZiAodGhpcy5kYXRhLnZpZGVvKSB7CiAgICAgIHRoaXMuc2V0RGF0YSh7IGlzRmF2OiBzdG9yYWdlLmlzRmF2b3JpdGUodGhpcy5kYXRhLnZpZGVvLmlkKSB9KQogICAgfQogIH0sCgogIG9uVW5sb2FkKCkgewogICAgdGhpcy5zYXZlUHJvZ3Jlc3ModHJ1ZSkKICB9LAoKICBvbkhpZGUoKSB7CiAgICB0aGlzLnNhdmVQcm9ncmVzcyh0cnVlKQogIH0sCgogIC8qIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5pKt5pS+5Zmo5LqL5Lu2IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgZ2V0VmlkZW9Db250ZXh0KCkgewogICAgaWYgKCF0aGlzLl9jdHgpIHsKICAgICAgdGhpcy5fY3R4ID0gd3guY3JlYXRlVmlkZW9Db250ZXh0KCdwbGF5ZXInLCB0aGlzKQogICAgfQogICAgcmV0dXJuIHRoaXMuX2N0eAogIH0sCgogIG9uUGxheSgpIHsKICAgIHRoaXMuc2V0RGF0YSh7IHBsYXlpbmc6IHRydWUgfSkKICB9LAoKICBvblBhdXNlKCkgewogICAgdGhpcy5zZXREYXRhKHsgcGxheWluZzogZmFsc2UgfSkKICAgIHRoaXMuc2F2ZVByb2dyZXNzKHRydWUpCiAgfSwKCiAgLyoqIOaXtumXtOabtOaWsO+8mumpseWKqOi/m+W6puadoSArIOiKgua1geWGmeWFpeaSreaUvui/m+W6piAqLwogIG9uVGltZVVwZGF0ZShlKSB7CiAgICBjb25zdCB7IGN1cnJlbnRUaW1lLCBkdXJhdGlvbiB9ID0gZS5kZXRhaWwKICAgIGNvbnN0IHRvdGFsID0gZHVyYXRpb24gfHwgdGhpcy5kYXRhLmR1cmF0aW9uIHx8IDAKICAgIGNvbnN0IHBlcmNlbnQgPSB0b3RhbCA/IE1hdGgubWluKDEwMCwgKGN1cnJlbnRUaW1lIC8gdG90YWwpICogMTAwKSA6IDAKICAgIHRoaXMuc2V0RGF0YSh7CiAgICAgIGN1cnJlbnRUaW1lLAogICAgICBkdXJhdGlvbjogdG90YWwsCiAgICAgIHBlcmNlbnQsCiAgICAgIGN1cnJlbnRUZXh0OiBmbXQuZm9ybWF0RHVyYXRpb24oY3VycmVudFRpbWUpLAogICAgICBkdXJhdGlvblRleHQ6IGZtdC5mb3JtYXREdXJhdGlvbih0b3RhbCkKICAgIH0pCiAgICBjb25zdCBub3cgPSBEYXRlLm5vdygpCiAgICBpZiAoIXRoaXMuX2xhc3RTYXZlIHx8IG5vdyAtIHRoaXMuX2xhc3RTYXZlID4gU0FWRV9JTlRFUlZBTCkgewogICAgICB0aGlzLl9sYXN0U2F2ZSA9IG5vdwogICAgICBzdG9yYWdlLnVwZGF0ZVByb2dyZXNzKHRoaXMuZGF0YS52aWRlby5pZCwgY3VycmVudFRpbWUsIHRvdGFsKQogICAgfQogIH0sCgogIC8qKiDlhYPmlbDmja7liqDovb3lrozmiJDvvJrlpITnkIbliIfmjaLmuIXmmbDluqblkI7nmoTlrprkvY0gKi8KICBvbkxvYWRlZE1ldGFkYXRhKCkgewogICAgaWYgKHRoaXMuX3BlbmRpbmdTZWVrICYmIHRoaXMuX3BlbmRpbmdTZWVrID4gMCkgewogICAgICBjb25zdCBzZWVrVGFyZ2V0ID0gdGhpcy5fcGVuZGluZ1NlZWsKICAgICAgdGhpcy5fcGVuZGluZ1NlZWsgPSAwCiAgICAgIHRoaXMuZ2V0VmlkZW9Db250ZXh0KCkuc2VlayhzZWVrVGFyZ2V0KQogICAgfQogIH0sCgogIC8qKiDmkq3mlL7nu5PmnZ/vvJroh6rliqjov57mkq3kuIvkuIDpm4YgKi8KICBvbkVuZGVkKCkgewogICAgY29uc3QgeyB2aWRlbywgZXBpc29kZUluZGV4IH0gPSB0aGlzLmRhdGEKICAgIHN0b3JhZ2UudXBkYXRlUHJvZ3Jlc3ModmlkZW8uaWQsIHZpZGVvLmR1cmF0aW9uLCB2aWRlby5kdXJhdGlvbikKICAgIGNvbnN0IG5leHQgPSBlcGlzb2RlSW5kZXggKyAxCiAgICBpZiAobmV4dCA8IHZpZGVvLmVwaXNvZGVzLmxlbmd0aCkgewogICAgICB3eC5zaG93VG9hc3QoeyB0aXRsZTogYOWNs+WwhuaSreaUvuesrCAke25leHQgKyAxfSDpm4ZgLCBpY29uOiAnbm9uZScgfSkKICAgICAgc2V0VGltZW91dCgoKSA9PiB0aGlzLnN3aXRjaEVwaXNvZGUobmV4dCksIDYwMCkKICAgIH0gZWxzZSB7CiAgICAgIHRoaXMuc2V0RGF0YSh7IHBsYXlpbmc6IGZhbHNlIH0pCiAgICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiAn5bey5pKt5pS+5a6M5q+VJywgaWNvbjogJ25vbmUnIH0pCiAgICB9CiAgfSwKCiAgLyoqIOaSreaUvuWHuumUme+8muiHquWKqOWIh+aNouWkh+eUqOe6v+i3ryAqLwogIG9uRXJyb3IoZSkgewogICAgY29uc29sZS53YXJuKCdbdmlkZW8gZXJyb3JdJywgZS5kZXRhaWwpCiAgICBjb25zdCB7IGVwaXNvZGUgfSA9IHRoaXMuZGF0YQogICAgaWYgKGVwaXNvZGUgJiYgZXBpc29kZS5iYWNrdXAgJiYgIXRoaXMuX3VzaW5nQmFja3VwKSB7CiAgICAgIHRoaXMuX3VzaW5nQmFja3VwID0gdHJ1ZQogICAgICB0aGlzLl9wZW5kaW5nU2VlayA9IHRoaXMuZGF0YS5jdXJyZW50VGltZQogICAgICB0aGlzLnNldERhdGEoeyBzcmM6IGVwaXNvZGUuYmFja3VwIH0pCiAgICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiAn5Li757q/6Lev5byC5bi477yM5bey5YiH5o2i5aSH55So57q/6LevJywgaWNvbjogJ25vbmUnIH0pCiAgICAgIHJldHVybgogICAgfQogICAgd3guc2hvd01vZGFsKHsKICAgICAgdGl0bGU6ICfmkq3mlL7lpLHotKUnLAogICAgICBjb250ZW50OiAn5b2T5YmN6KeG6aKR5rqQ5peg5rOV6K6/6Zeu77yM6K+35qOA5p+l572R57uc5oiW5Zyo5bCP56iL5bqP5ZCO5Y+w6YWN572u5ZCI5rOV5Z+f5ZCNJywKICAgICAgc2hvd0NhbmNlbDogZmFsc2UKICAgIH0pCiAgfSwKCiAgb25XYWl0aW5nKCkgewogICAgd3guc2hvd0xvYWRpbmcoeyB0aXRsZTogJ+e8k+WGsuS4rScsIG1hc2s6IGZhbHNlIH0pCiAgfSwKCiAgb25Qcm9ncmVzc1VwZGF0ZSgpIHsKICAgIHd4LmhpZGVMb2FkaW5nKCkKICB9LAoKICAvKiog54K55Ye755S76Z2i77ya5pKt5pS+IC8g5pqC5YGcICovCiAgb25UYXBWaWRlbygpIHsKICAgIHRoaXMudG9nZ2xlUGxheSgpCiAgfSwKCiAgdG9nZ2xlUGxheSgpIHsKICAgIGNvbnN0IGN0eCA9IHRoaXMuZ2V0VmlkZW9Db250ZXh0KCkKICAgIGlmICh0aGlzLmRhdGEucGxheWluZykgewogICAgICBjdHgucGF1c2UoKQogICAgfSBlbHNlIHsKICAgICAgY3R4LnBsYXkoKQogICAgfQogIH0sCgogIC8qKiDmi5bliqjov5vluqbmnaEgKi8KICBvblNlZWsoZSkgewogICAgY29uc3QgdmFsdWUgPSBlLmRldGFpbC52YWx1ZQogICAgY29uc3QgdG90YWwgPSB0aGlzLmRhdGEuZHVyYXRpb24gfHwgMAogICAgdGhpcy5nZXRWaWRlb0NvbnRleHQoKS5zZWVrKCh2YWx1ZSAvIDEwMCkgKiB0b3RhbCkKICAgIHRoaXMuc2V0RGF0YSh7IHBlcmNlbnQ6IHZhbHVlIH0pCiAgfSwKCiAgLyoqIOWIh+aNouWAjemAnyAqLwogIG9uUmF0ZVRhcCgpIHsKICAgIHd4LnNob3dBY3Rpb25TaGVldCh7CiAgICAgIGl0ZW1MaXN0OiBSQVRFUy5tYXAoKHJhdGUpID0+IGAke3JhdGV9eGApLAogICAgICBzdWNjZXNzOiAocmVzKSA9PiB7CiAgICAgICAgY29uc3QgcmF0ZSA9IE51bWJlcihSQVRFU1tyZXMudGFwSW5kZXhdKQogICAgICAgIHRoaXMuZ2V0VmlkZW9Db250ZXh0KCkucGxheWJhY2tSYXRlKHJhdGUpCiAgICAgICAgdGhpcy5zZXREYXRhKHsgcmF0ZVRleHQ6IGAke1JBVEVTW3Jlcy50YXBJbmRleF19eGAgfSkKICAgICAgICB3eC5zaG93VG9hc3QoeyB0aXRsZTogYOW3suWIh+aNoiAke1JBVEVTW3Jlcy50YXBJbmRleF19eGAsIGljb246ICdub25lJyB9KQogICAgICB9CiAgICB9KQogIH0sCgogIC8qKiDliIfmjaLmuIXmmbDluqbvvJrkv53nlZnlvZPliY3mkq3mlL7ov5vluqYgKi8KICBvblF1YWxpdHlUYXAoKSB7CiAgICB3eC5zaG93QWN0aW9uU2hlZXQoewogICAgICBpdGVtTGlzdDogUVVBTElUWV9MQUJFTFMsCiAgICAgIHN1Y2Nlc3M6IChyZXMpID0+IHsKICAgICAgICBpZiAocmVzLnRhcEluZGV4ID09PSB0aGlzLmRhdGEucXVhbGl0eUluZGV4KSByZXR1cm4KICAgICAgICBjb25zdCB7IGVwaXNvZGUsIGN1cnJlbnRUaW1lIH0gPSB0aGlzLmRhdGEKICAgICAgICAvLyDmvJTnpLrmlbDmja7vvJrpq5jmuIXotbDkuLvnur/ot6/vvIzmoIfmuIXotbDlpIfnlKjnur/ot68KICAgICAgICBjb25zdCBuZXh0U3JjID0gcmVzLnRhcEluZGV4ID09PSAwID8gZXBpc29kZS51cmwgOiBlcGlzb2RlLmJhY2t1cCB8fCBlcGlzb2RlLnVybAogICAgICAgIHRoaXMuX3VzaW5nQmFja3VwID0gcmVzLnRhcEluZGV4ICE9PSAwCiAgICAgICAgdGhpcy5fcGVuZGluZ1NlZWsgPSBjdXJyZW50VGltZQogICAgICAgIHRoaXMuc2V0RGF0YSh7CiAgICAgICAgICBxdWFsaXR5SW5kZXg6IHJlcy50YXBJbmRleCwKICAgICAgICAgIHF1YWxpdHlUZXh0OiByZXMudGFwSW5kZXggPT09IDAgPyAn6auY5riFJyA6ICfmoIfmuIUnLAogICAgICAgICAgc3JjOiBuZXh0U3JjLAogICAgICAgICAgYXV0b3BsYXk6IHRydWUKICAgICAgICB9KQogICAgICAgIHd4LnNob3dUb2FzdCh7IHRpdGxlOiBg5bey5YiH5o2iJHtRVUFMSVRZX0xBQkVMU1tyZXMudGFwSW5kZXhdfWAsIGljb246ICdub25lJyB9KQogICAgICB9CiAgICB9KQogIH0sCgogIC8qKiDlhajlsY8gKi8KICBvbkZ1bGxzY3JlZW4oKSB7CiAgICB0aGlzLmdldFZpZGVvQ29udGV4dCgpLnJlcXVlc3RGdWxsc2NyZWVuKHsgZGlyZWN0aW9uOiA5MCB9KQogIH0sCgogIC8qIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g6YCJ6ZuGIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgb25FcGlzb2RlVGFwKGUpIHsKICAgIGNvbnN0IGluZGV4ID0gTnVtYmVyKGUuY3VycmVudFRhcmdldC5kYXRhc2V0LmluZGV4KQogICAgaWYgKGluZGV4ID09PSB0aGlzLmRhdGEuZXBpc29kZUluZGV4KSByZXR1cm4KICAgIHRoaXMuc3dpdGNoRXBpc29kZShpbmRleCkKICB9LAoKICBzd2l0Y2hFcGlzb2RlKGluZGV4KSB7CiAgICBjb25zdCB7IHZpZGVvIH0gPSB0aGlzLmRhdGEKICAgIGNvbnN0IGVwaXNvZGUgPSB2aWRlby5lcGlzb2Rlc1tpbmRleF0KICAgIHRoaXMuX3VzaW5nQmFja3VwID0gZmFsc2UKICAgIHRoaXMuX3BlbmRpbmdTZWVrID0gMAogICAgdGhpcy5zZXREYXRhKHsKICAgICAgZXBpc29kZUluZGV4OiBpbmRleCwKICAgICAgZXBpc29kZSwKICAgICAgc3JjOiBlcGlzb2RlLnVybCwKICAgICAgYXV0b3BsYXk6IHRydWUsCiAgICAgIGluaXRpYWxUaW1lOiAwLAogICAgICBjdXJyZW50VGltZTogMCwKICAgICAgcGVyY2VudDogMCwKICAgICAgY3VycmVudFRleHQ6ICcwMDowMCcKICAgIH0pCiAgICBzdG9yYWdlLnVwc2VydEhpc3RvcnkoewogICAgICB2aWRlb0lkOiB2aWRlby5pZCwKICAgICAgdGl0bGU6IHZpZGVvLnRpdGxlLAogICAgICBjb3ZlcjogdmlkZW8uY292ZXIsCiAgICAgIGVwaXNvZGVJbmRleDogaW5kZXgsCiAgICAgIGVwaXNvZGVUaXRsZTogZXBpc29kZS50aXRsZSwKICAgICAgcHJvZ3Jlc3M6IDAsCiAgICAgIGR1cmF0aW9uOiB2aWRlby5kdXJhdGlvbgogICAgfSkKICAgIHd4LnBhZ2VTY3JvbGxUbyh7IHNjcm9sbFRvcDogMCwgZHVyYXRpb246IDIwMCB9KQogIH0sCgogIC8qIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5Lqk5LqSIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgdG9nZ2xlRGVzYygpIHsKICAgIHRoaXMuc2V0RGF0YSh7IGRlc2NFeHBhbmRlZDogIXRoaXMuZGF0YS5kZXNjRXhwYW5kZWQgfSkKICB9LAoKICB0b2dnbGVGYXYoKSB7CiAgICBjb25zdCB7IHZpZGVvIH0gPSB0aGlzLmRhdGEKICAgIGNvbnN0IGFkZGVkID0gc3RvcmFnZS50b2dnbGVGYXZvcml0ZSh2aWRlbykKICAgIHRoaXMuc2V0RGF0YSh7IGlzRmF2OiBhZGRlZCB9KQogICAgd3guc2hvd1RvYXN0KHsgdGl0bGU6IGFkZGVkID8gJ+W3suWKoOWFpeaUtuiXjycgOiAn5bey5Y+W5raI5pS26JePJywgaWNvbjogJ25vbmUnIH0pCiAgfSwKCiAgdG9nZ2xlTGlrZSgpIHsKICAgIGNvbnN0IHsgdmlkZW8sIGxpa2VkIH0gPSB0aGlzLmRhdGEKICAgIGNvbnN0IG5leHQgPSAhbGlrZWQKICAgIHd4LnNldFN0b3JhZ2VTeW5jKCdsaWtlXycgKyB2aWRlby5pZCwgbmV4dCkKICAgIHRoaXMuc2V0RGF0YSh7CiAgICAgIGxpa2VkOiBuZXh0LAogICAgICBsaWtlVGV4dDogZm10LmZvcm1hdENvdW50KHZpZGVvLmxpa2VzICsgKG5leHQgPyAxIDogMCkpCiAgICB9KQogICAgd3gudmlicmF0ZVNob3J0KHsgdHlwZTogJ2xpZ2h0JyB9KQogIH0sCgogIG9uUmVsYXRlZFRhcChlKSB7CiAgICBjb25zdCBpZCA9IGUuY3VycmVudFRhcmdldC5kYXRhc2V0LmlkCiAgICBpZiAoaWQgPT09IHRoaXMuZGF0YS52aWRlby5pZCkgcmV0dXJuCiAgICB3eC5yZWRpcmVjdFRvKHsgdXJsOiBgL3BhZ2VzL3BsYXkvcGxheT9pZD0ke2lkfWAgfSkKICB9LAoKICAvKiog5L+d5a2Y6L+b5bqm77yIZm9yY2U9dHJ1ZSDml7bnq4vljbPlhpnlhaXvvIzlkKbliJnkvp3otZboioLmtYHvvIkgKi8KICBzYXZlUHJvZ3Jlc3MoZm9yY2UpIHsKICAgIGNvbnN0IHsgdmlkZW8sIGN1cnJlbnRUaW1lLCBkdXJhdGlvbiB9ID0gdGhpcy5kYXRhCiAgICBpZiAoIXZpZGVvKSByZXR1cm4KICAgIGlmIChmb3JjZSB8fCBEYXRlLm5vdygpIC0gKHRoaXMuX2xhc3RTYXZlIHx8IDApID4gU0FWRV9JTlRFUlZBTCkgewogICAgICBzdG9yYWdlLnVwZGF0ZVByb2dyZXNzKHZpZGVvLmlkLCBjdXJyZW50VGltZSwgZHVyYXRpb24pCiAgICAgIHRoaXMuX2xhc3RTYXZlID0gRGF0ZS5ub3coKQogICAgfQogIH0sCgogIG9uU2hhcmVBcHBNZXNzYWdlKCkgewogICAgY29uc3QgeyB2aWRlbywgZXBpc29kZUluZGV4IH0gPSB0aGlzLmRhdGEKICAgIGlmICghdmlkZW8pIHsKICAgICAgcmV0dXJuIHsgdGl0bGU6ICfop4bnlYzlvbHpmaInLCBwYXRoOiAnL3BhZ2VzL2luZGV4L2luZGV4JyB9CiAgICB9CiAgICByZXR1cm4gewogICAgICB0aXRsZTogYCR7dmlkZW8udGl0bGV9IMK3ICR7dmlkZW8uZXBpc29kZXNbZXBpc29kZUluZGV4XS50aXRsZX1gLAogICAgICBwYXRoOiBgL3BhZ2VzL3BsYXkvcGxheT9pZD0ke3ZpZGVvLmlkfSZlcD0ke2VwaXNvZGVJbmRleH1gLAogICAgICBpbWFnZVVybDogdmlkZW8uY292ZXIKICAgIH0KICB9LAoKICBvblNoYXJlVGltZWxpbmUoKSB7CiAgICBjb25zdCB7IHZpZGVvIH0gPSB0aGlzLmRhdGEKICAgIHJldHVybiB7CiAgICAgIHRpdGxlOiB2aWRlbyA/IHZpZGVvLnRpdGxlIDogJ+inhueVjOW9semZoicsCiAgICAgIHF1ZXJ5OiB2aWRlbyA/IGBpZD0ke3ZpZGVvLmlkfWAgOiAnJywKICAgICAgaW1hZ2VVcmw6IHZpZGVvID8gdmlkZW8uY292ZXIgOiAnJwogICAgfQogIH0KfSkK
+const videoApi = require('../../data/videos')
+const storage = require('../../utils/storage')
+const fmt = require('../../utils/format')
+
+const RATES = ['0.75', '1.0', '1.25', '1.5', '2.0']
+const QUALITY_LABELS = ['高清 1080P', '标清 480P']
+const SAVE_INTERVAL = 5000
+
+Page({
+  data: {
+    video: null,
+    episodeIndex: 0,
+    episode: null,
+
+    /* 播放器状态 */
+    src: '',
+    poster: '',
+    autoplay: true,
+    initialTime: 0,
+    playing: false,
+    currentTime: 0,
+    duration: 0,
+    percent: 0,
+    currentText: '00:00',
+    durationText: '00:00',
+    videoDurationCN: '',
+    rateText: '1.0x',
+    qualityText: '高清',
+
+    /* 交互状态 */
+    descExpanded: false,
+    isFav: false,
+    liked: false,
+    likeText: '0',
+    viewsText: '0',
+    resumeTip: '',
+
+    related: []
+  },
+
+  onLoad(options) {
+    const video = videoApi.getById(options.id)
+    if (!video) {
+      wx.showToast({ title: '影片不存在', icon: 'none' })
+      setTimeout(() => wx.navigateBack(), 800)
+      return
+    }
+
+    const episodeIndex = fmt.clamp(Number(options.ep) || 0, 0, video.episodes.length - 1)
+    const history = storage.findHistory(video.id)
+    const canResume =
+      history && history.progress > 5 && history.duration && history.duration - history.progress > 5
+
+    wx.setNavigationBarTitle({ title: video.title })
+
+    this.setData({
+      video,
+      episodeIndex,
+      episode: video.episodes[episodeIndex],
+      src: video.episodes[episodeIndex].url,
+      poster: video.cover,
+      initialTime: canResume ? history.progress : 0,
+      duration: video.duration,
+      durationText: fmt.formatDuration(video.duration),
+      videoDurationCN: fmt.formatDurationCN(video.duration),
+      viewsText: fmt.formatCount(video.views),
+      isFav: storage.isFavorite(video.id),
+      liked: !!wx.getStorageSync('like_' + video.id),
+      likeText: fmt.formatCount(video.likes + (wx.getStorageSync('like_' + video.id) ? 1 : 0)),
+      resumeTip: canResume ? `已为你续播上次进度 ${fmt.formatDuration(history.progress)}` : '',
+      related: videoApi.getRelated(video, 4).map((item) => ({
+        id: item.id,
+        title: item.title,
+        cover: item.cover,
+        score: Number(item.score).toFixed(1),
+        durationText: fmt.formatDurationCN(item.duration)
+      }))
+    })
+
+    // 记录一次观看（点击即视为已观看，进度随后由 timeupdate 更新）
+    storage.upsertHistory({
+      videoId: video.id,
+      title: video.title,
+      cover: video.cover,
+      episodeIndex,
+      episodeTitle: video.episodes[episodeIndex].title,
+      progress: canResume ? history.progress : 0,
+      duration: video.duration
+    })
+
+    if (canResume) {
+      wx.showToast({ title: '已续播上次进度', icon: 'none' })
+    }
+  },
+
+  onShow() {
+    // 从其它页面返回时同步收藏状态
+    if (this.data.video) {
+      this.setData({ isFav: storage.isFavorite(this.data.video.id) })
+    }
+  },
+
+  onUnload() {
+    this.saveProgress(true)
+  },
+
+  onHide() {
+    this.saveProgress(true)
+  },
+
+  /* ------------------------- 播放器事件 ------------------------- */
+
+  getVideoContext() {
+    if (!this._ctx) {
+      this._ctx = wx.createVideoContext('player', this)
+    }
+    return this._ctx
+  },
+
+  onPlay() {
+    this.setData({ playing: true })
+  },
+
+  onPause() {
+    this.setData({ playing: false })
+    this.saveProgress(true)
+  },
+
+  /** 时间更新：驱动进度条 + 节流写入播放进度 */
+  onTimeUpdate(e) {
+    const { currentTime, duration } = e.detail
+    const total = duration || this.data.duration || 0
+    const percent = total ? Math.min(100, (currentTime / total) * 100) : 0
+    this.setData({
+      currentTime,
+      duration: total,
+      percent,
+      currentText: fmt.formatDuration(currentTime),
+      durationText: fmt.formatDuration(total)
+    })
+    const now = Date.now()
+    if (!this._lastSave || now - this._lastSave > SAVE_INTERVAL) {
+      this._lastSave = now
+      storage.updateProgress(this.data.video.id, currentTime, total)
+    }
+  },
+
+  /** 元数据加载完成：处理切换清晰度后的定位 */
+  onLoadedMetadata() {
+    if (this._pendingSeek && this._pendingSeek > 0) {
+      const seekTarget = this._pendingSeek
+      this._pendingSeek = 0
+      this.getVideoContext().seek(seekTarget)
+    }
+  },
+
+  /** 播放结束：自动连播下一集 */
+  onEnded() {
+    const { video, episodeIndex } = this.data
+    storage.updateProgress(video.id, video.duration, video.duration)
+    const next = episodeIndex + 1
+    if (next < video.episodes.length) {
+      wx.showToast({ title: `即将播放第 ${next + 1} 集`, icon: 'none' })
+      setTimeout(() => this.switchEpisode(next), 600)
+    } else {
+      this.setData({ playing: false })
+      wx.showToast({ title: '已播放完毕', icon: 'none' })
+    }
+  },
+
+  /** 播放出错：自动切换备用线路 */
+  onError(e) {
+    console.warn('[video error]', e.detail)
+    const { episode } = this.data
+    if (episode && episode.backup && !this._usingBackup) {
+      this._usingBackup = true
+      this._pendingSeek = this.data.currentTime
+      this.setData({ src: episode.backup })
+      wx.showToast({ title: '主线路异常，已切换备用线路', icon: 'none' })
+      return
+    }
+    wx.showModal({
+      title: '播放失败',
+      content: '当前视频源无法访问，请检查网络或在小程序后台配置合法域名',
+      showCancel: false
+    })
+  },
+
+  onWaiting() {
+    wx.showLoading({ title: '缓冲中', mask: false })
+  },
+
+  onProgressUpdate() {
+    wx.hideLoading()
+  },
+
+  /** 点击画面：播放 / 暂停 */
+  onTapVideo() {
+    this.togglePlay()
+  },
+
+  togglePlay() {
+    const ctx = this.getVideoContext()
+    if (this.data.playing) {
+      ctx.pause()
+    } else {
+      ctx.play()
+    }
+  },
+
+  /** 拖动进度条 */
+  onSeek(e) {
+    const value = e.detail.value
+    const total = this.data.duration || 0
+    this.getVideoContext().seek((value / 100) * total)
+    this.setData({ percent: value })
+  },
+
+  /** 切换倍速 */
+  onRateTap() {
+    wx.showActionSheet({
+      itemList: RATES.map((rate) => `${rate}x`),
+      success: (res) => {
+        const rate = Number(RATES[res.tapIndex])
+        this.getVideoContext().playbackRate(rate)
+        this.setData({ rateText: `${RATES[res.tapIndex]}x` })
+        wx.showToast({ title: `已切换 ${RATES[res.tapIndex]}x`, icon: 'none' })
+      }
+    })
+  },
+
+  /** 切换清晰度：保留当前播放进度 */
+  onQualityTap() {
+    wx.showActionSheet({
+      itemList: QUALITY_LABELS,
+      success: (res) => {
+        if (res.tapIndex === this.data.qualityIndex) return
+        const { episode, currentTime } = this.data
+        // 演示数据：高清走主线路，标清走备用线路
+        const nextSrc = res.tapIndex === 0 ? episode.url : episode.backup || episode.url
+        this._usingBackup = res.tapIndex !== 0
+        this._pendingSeek = currentTime
+        this.setData({
+          qualityIndex: res.tapIndex,
+          qualityText: res.tapIndex === 0 ? '高清' : '标清',
+          src: nextSrc,
+          autoplay: true
+        })
+        wx.showToast({ title: `已切换${QUALITY_LABELS[res.tapIndex]}`, icon: 'none' })
+      }
+    })
+  },
+
+  /** 全屏 */
+  onFullscreen() {
+    this.getVideoContext().requestFullscreen({ direction: 90 })
+  },
+
+  /* ------------------------- 选集 ------------------------- */
+
+  onEpisodeTap(e) {
+    const index = Number(e.currentTarget.dataset.index)
+    if (index === this.data.episodeIndex) return
+    this.switchEpisode(index)
+  },
+
+  switchEpisode(index) {
+    const { video } = this.data
+    const episode = video.episodes[index]
+    this._usingBackup = false
+    this._pendingSeek = 0
+    this.setData({
+      episodeIndex: index,
+      episode,
+      src: episode.url,
+      autoplay: true,
+      initialTime: 0,
+      currentTime: 0,
+      percent: 0,
+      currentText: '00:00'
+    })
+    storage.upsertHistory({
+      videoId: video.id,
+      title: video.title,
+      cover: video.cover,
+      episodeIndex: index,
+      episodeTitle: episode.title,
+      progress: 0,
+      duration: video.duration
+    })
+    wx.pageScrollTo({ scrollTop: 0, duration: 200 })
+  },
+
+  /* ------------------------- 交互 ------------------------- */
+
+  toggleDesc() {
+    this.setData({ descExpanded: !this.data.descExpanded })
+  },
+
+  toggleFav() {
+    const { video } = this.data
+    const added = storage.toggleFavorite(video)
+    this.setData({ isFav: added })
+    wx.showToast({ title: added ? '已加入收藏' : '已取消收藏', icon: 'none' })
+  },
+
+  toggleLike() {
+    const { video, liked } = this.data
+    const next = !liked
+    wx.setStorageSync('like_' + video.id, next)
+    this.setData({
+      liked: next,
+      likeText: fmt.formatCount(video.likes + (next ? 1 : 0))
+    })
+    wx.vibrateShort({ type: 'light' })
+  },
+
+  onRelatedTap(e) {
+    const id = e.currentTarget.dataset.id
+    if (id === this.data.video.id) return
+    wx.redirectTo({ url: `/pages/play/play?id=${id}` })
+  },
+
+  /** 保存进度（force=true 时立即写入，否则依赖节流） */
+  saveProgress(force) {
+    const { video, currentTime, duration } = this.data
+    if (!video) return
+    if (force || Date.now() - (this._lastSave || 0) > SAVE_INTERVAL) {
+      storage.updateProgress(video.id, currentTime, duration)
+      this._lastSave = Date.now()
+    }
+  },
+
+  onShareAppMessage() {
+    const { video, episodeIndex } = this.data
+    if (!video) {
+      return { title: '视界影院', path: '/pages/index/index' }
+    }
+    return {
+      title: `${video.title} · ${video.episodes[episodeIndex].title}`,
+      path: `/pages/play/play?id=${video.id}&ep=${episodeIndex}`,
+      imageUrl: video.cover
+    }
+  },
+
+  onShareTimeline() {
+    const { video } = this.data
+    return {
+      title: video ? video.title : '视界影院',
+      query: video ? `id=${video.id}` : '',
+      imageUrl: video ? video.cover : ''
+    }
+  }
+})

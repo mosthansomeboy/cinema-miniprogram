@@ -1,1 +1,81 @@
-PHZpZXcgY2xhc3M9InBhZ2UiPgogIDwhLS0g55So5oi35Y2h54mHIC0tPgogIDx2aWV3IGNsYXNzPSJwcm9maWxlIj4KICAgIDx2aWV3IGNsYXNzPSJhdmF0YXIiPgogICAgICA8dGV4dCBjbGFzcz0iYXZhdGFyLXRleHQiPuW9sTwvdGV4dD4KICAgIDwvdmlldz4KICAgIDx2aWV3IGNsYXNzPSJwcm9maWxlLWluZm8iPgogICAgICA8dGV4dCBjbGFzcz0ibmlja25hbWUiPuW9sei/tyDCtyDop4bnlYzkvJrlkZg8L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJwcm9maWxlLXN1YiI+5bey5L2/55SoIHt7ZGF5c319IOWkqSDCtyDntK/orqHop4LnnIsge3t3YXRjaE1pbnV0ZXN9fSDliIbpkp88L3RleHQ+CiAgICA8L3ZpZXc+CiAgICA8dmlldyBjbGFzcz0idmlwLXRhZyI+VklQPC92aWV3PgogIDwvdmlldz4KCiAgPCEtLSDmlbDmja7nu5/orqEgLS0+CiAgPHZpZXcgY2xhc3M9InN0YXRzIj4KICAgIDx2aWV3IGNsYXNzPSJzdGF0LWl0ZW0iIGJpbmR0YXA9ImdvRmF2b3JpdGVzIj4KICAgICAgPHRleHQgY2xhc3M9InN0YXQtbnVtIj57e2ZhdkNvdW50fX08L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJzdGF0LWxhYmVsIj7mlLbol488L3RleHQ+CiAgICA8L3ZpZXc+CiAgICA8dmlldyBjbGFzcz0ic3RhdC1saW5lIj48L3ZpZXc+CiAgICA8dmlldyBjbGFzcz0ic3RhdC1pdGVtIiBiaW5kdGFwPSJnb0hpc3RvcnkiPgogICAgICA8dGV4dCBjbGFzcz0ic3RhdC1udW0iPnt7aGlzdG9yeUNvdW50fX08L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJzdGF0LWxhYmVsIj7op4LnnIvorrDlvZU8L3RleHQ+CiAgICA8L3ZpZXc+CiAgICA8dmlldyBjbGFzcz0ic3RhdC1saW5lIj48L3ZpZXc+CiAgICA8dmlldyBjbGFzcz0ic3RhdC1pdGVtIj4KICAgICAgPHRleHQgY2xhc3M9InN0YXQtbnVtIj57e2RheXN9fTwvdGV4dD4KICAgICAgPHRleHQgY2xhc3M9InN0YXQtbGFiZWwiPuS9v+eUqOWkqeaVsDwvdGV4dD4KICAgIDwvdmlldz4KICA8L3ZpZXc+CgogIDwhLS0g5Yqf6IO95YiX6KGoIC0tPgogIDx2aWV3IGNsYXNzPSJtZW51Ij4KICAgIDx2aWV3IGNsYXNzPSJtZW51LWl0ZW0iIGJpbmR0YXA9ImdvRmF2b3JpdGVzIj4KICAgICAgPHZpZXcgY2xhc3M9Im1lbnUtaWNvbiBpY29uLWZhdiI+4piFPC92aWV3PgogICAgICA8dGV4dCBjbGFzcz0ibWVudS10ZXh0Ij7miJHnmoTmlLbol488L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJtZW51LXZhbHVlIj57e2ZhdkNvdW50fX08L3RleHQ+CiAgICAgIDx2aWV3IGNsYXNzPSJtZW51LWFycm93Ij48L3ZpZXc+CiAgICA8L3ZpZXc+CiAgICA8dmlldyBjbGFzcz0ibWVudS1pdGVtIiBiaW5kdGFwPSJnb0hpc3RvcnkiPgogICAgICA8dmlldyBjbGFzcz0ibWVudS1pY29uIGljb24taGlzdG9yeSI+4oa7PC92aWV3PgogICAgICA8dGV4dCBjbGFzcz0ibWVudS10ZXh0Ij7op4LnnIvljoblj7I8L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJtZW51LXZhbHVlIj57e2hpc3RvcnlDb3VudH19PC90ZXh0PgogICAgICA8dmlldyBjbGFzcz0ibWVudS1hcnJvdyI+PC92aWV3PgogICAgPC92aWV3PgogICAgPHZpZXcgY2xhc3M9Im1lbnUtaXRlbSIgYmluZHRhcD0iY2xlYXJDYWNoZSI+CiAgICAgIDx2aWV3IGNsYXNzPSJtZW51LWljb24gaWNvbi1jYWNoZSI+4pajPC92aWV3PgogICAgICA8dGV4dCBjbGFzcz0ibWVudS10ZXh0Ij7muIXpmaTnvJPlrZg8L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJtZW51LXZhbHVlIj57e2NhY2hlU2l6ZX19PC90ZXh0PgogICAgICA8dmlldyBjbGFzcz0ibWVudS1hcnJvdyI+PC92aWV3PgogICAgPC92aWV3PgogIDwvdmlldz4KCiAgPHZpZXcgY2xhc3M9Im1lbnUiPgogICAgPHZpZXcgY2xhc3M9Im1lbnUtaXRlbSIgYmluZHRhcD0iZmVlZGJhY2siPgogICAgICA8dmlldyBjbGFzcz0ibWVudS1pY29uIGljb24tbXNnIj4/PC92aWV3PgogICAgICA8dGV4dCBjbGFzcz0ibWVudS10ZXh0Ij7mhI/op4Hlj43ppog8L3RleHQ+CiAgICAgIDx2aWV3IGNsYXNzPSJtZW51LWFycm93Ij48L3ZpZXc+CiAgICA8L3ZpZXc+CiAgICA8dmlldyBjbGFzcz0ibWVudS1pdGVtIiBiaW5kdGFwPSJhYm91dCI+CiAgICAgIDx2aWV3IGNsYXNzPSJtZW51LWljb24gaWNvbi1hYm91dCI+aTwvdmlldz4KICAgICAgPHRleHQgY2xhc3M9Im1lbnUtdGV4dCI+5YWz5LqO6KeG55WM5b2x6ZmiPC90ZXh0PgogICAgICA8dGV4dCBjbGFzcz0ibWVudS12YWx1ZSI+dnt7dmVyc2lvbn19PC90ZXh0PgogICAgICA8dmlldyBjbGFzcz0ibWVudS1hcnJvdyI+PC92aWV3PgogICAgPC92aWV3PgogIDwvdmlldz4KCiAgPCEtLSDliIbkuqsgLS0+CiAgPGJ1dHRvbiBjbGFzcz0ic2hhcmUtY2FyZCIgb3Blbi10eXBlPSJzaGFyZSI+CiAgICA8dmlldyBjbGFzcz0ic2hhcmUtaWNvbiI+PHZpZXcgY2xhc3M9InNoYXJlLXRyaSI+PC92aWV3Pjwvdmlldz4KICAgIDx2aWV3IGNsYXNzPSJzaGFyZS10ZXh0Ij4KICAgICAgPHRleHQgY2xhc3M9InNoYXJlLXRpdGxlIj7miorop4bnlYzlvbHpmaLliIbkuqvnu5nmnIvlj4s8L3RleHQ+CiAgICAgIDx0ZXh0IGNsYXNzPSJzaGFyZS1zdWIiPuS4gOi1t+WPkeeOsOWlveeci+eahOeJh+WtkDwvdGV4dD4KICAgIDwvdmlldz4KICA8L2J1dHRvbj4KCiAgPHZpZXcgY2xhc3M9ImZvb3RlciI+CiAgICA8dGV4dCBjbGFzcz0iZm9vdGVyLXRleHQiPuinhueVjOW9semZoiB2e3t2ZXJzaW9ufX08L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0iZm9vdGVyLXN1YiI+5b6u5L+h5bCP56iL5bqPIMK3IOivvueoi+iuvuiuoeS9nOWTgTwvdGV4dD4KICA8L3ZpZXc+Cjwvdmlldz4K
+<view class="page">
+  <!-- 用户卡片 -->
+  <view class="profile">
+    <view class="avatar">
+      <text class="avatar-text">影</text>
+    </view>
+    <view class="profile-info">
+      <text class="nickname">影迷 · 视界会员</text>
+      <text class="profile-sub">已使用 {{days}} 天 · 累计观看 {{watchMinutes}} 分钟</text>
+    </view>
+    <view class="vip-tag">VIP</view>
+  </view>
+
+  <!-- 数据统计 -->
+  <view class="stats">
+    <view class="stat-item" bindtap="goFavorites">
+      <text class="stat-num">{{favCount}}</text>
+      <text class="stat-label">收藏</text>
+    </view>
+    <view class="stat-line"></view>
+    <view class="stat-item" bindtap="goHistory">
+      <text class="stat-num">{{historyCount}}</text>
+      <text class="stat-label">观看记录</text>
+    </view>
+    <view class="stat-line"></view>
+    <view class="stat-item">
+      <text class="stat-num">{{days}}</text>
+      <text class="stat-label">使用天数</text>
+    </view>
+  </view>
+
+  <!-- 功能列表 -->
+  <view class="menu">
+    <view class="menu-item" bindtap="goFavorites">
+      <view class="menu-icon icon-fav">★</view>
+      <text class="menu-text">我的收藏</text>
+      <text class="menu-value">{{favCount}}</text>
+      <view class="menu-arrow"></view>
+    </view>
+    <view class="menu-item" bindtap="goHistory">
+      <view class="menu-icon icon-history">↻</view>
+      <text class="menu-text">观看历史</text>
+      <text class="menu-value">{{historyCount}}</text>
+      <view class="menu-arrow"></view>
+    </view>
+    <view class="menu-item" bindtap="clearCache">
+      <view class="menu-icon icon-cache">▣</view>
+      <text class="menu-text">清除缓存</text>
+      <text class="menu-value">{{cacheSize}}</text>
+      <view class="menu-arrow"></view>
+    </view>
+  </view>
+
+  <view class="menu">
+    <view class="menu-item" bindtap="feedback">
+      <view class="menu-icon icon-msg">?</view>
+      <text class="menu-text">意见反馈</text>
+      <view class="menu-arrow"></view>
+    </view>
+    <view class="menu-item" bindtap="about">
+      <view class="menu-icon icon-about">i</view>
+      <text class="menu-text">关于视界影院</text>
+      <text class="menu-value">v{{version}}</text>
+      <view class="menu-arrow"></view>
+    </view>
+  </view>
+
+  <!-- 分享 -->
+  <button class="share-card" open-type="share">
+    <view class="share-icon"><view class="share-tri"></view></view>
+    <view class="share-text">
+      <text class="share-title">把视界影院分享给朋友</text>
+      <text class="share-sub">一起发现好看的片子</text>
+    </view>
+  </button>
+
+  <view class="footer">
+    <text class="footer-text">视界影院 v{{version}}</text>
+    <text class="footer-sub">微信小程序 · 课程设计作品</text>
+  </view>
+</view>
